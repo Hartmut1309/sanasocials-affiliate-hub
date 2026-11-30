@@ -1,7 +1,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Microsoft Clarity: SanaSocials Affiliate Hub (v8.46) -->
-<script>(function(){var p=location.pathname.replace(/^[/]+|[/]+$/g,'')||'home';(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zjdp9juhj6");var C=function(){window.clarity.apply(null,arguments)},E=function(n){C('event',n)};C('set','page',p);C('set','entry',(location.hash||'#top').slice(1)||'top');document.addEventListener('click',function(e){var t=e.target;if(!t||!t.closest)return;var b=t.closest('button');if(b){var k=b.className||'',o=b.getAttribute('data-card')||((b.closest('[id^="offer-"]')||{}).id)||'';if(/mxcopy/.test(k))E('copy_matrix');else if(/copyall/.test(k))E('copy_all');else if(/copy/.test(k))E('copy_link');if(/copy/.test(k)&&o)E('copy_'+o);var f=b.getAttribute('data-f');if(f)E('filter_'+f);var g=b.getAttribute('data-go');if(g)E(g.replace('lang-','lane_'));}var s=t.closest('summary');if(s&&s.parentNode&&s.parentNode.classList.contains('fgroup')&&!s.parentNode.open)E((s.parentNode.id||'faq_topic').replace('faq-','faq_'));var a=t.closest('a');if(!a)return;var u=a.href||'',hn=a.hostname||'',pa=a.pathname||'';if(/^mailto:/.test(u))E('mail_click');else if(hn===location.hostname){if(/^[/]offers[/]/.test(pa))E('affpage_click');else if(/^[/]claims[/]/.test(pa))E('claims_click');else if(/^[/]tracking[/]/.test(pa))E('tracking_click');}else if(/digistore24|checkout-ds24/.test(hn))E('ds24_click');else if(/(drive|docs)[.]google[.]com$/.test(hn))E('drive_click');else if(hn==='t.me')E('telegram_click');else if(hn)E('out_click');},true);var seen=0;document.addEventListener('change',function(e){var t=e.target;if(!seen&&t&&(t.id==='affTop'||t.id==='affMain')&&t.value&&t.value.trim()){seen=1;E('id_entered')}},true);})();</script>
+<script>(function(){var p=location.pathname.replace(/^[/]+|[/]+$/g,'')||'home';(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zjdp9juhj6");var C=function(){window.clarity.apply(null,arguments)},E=function(n){C('event',n)};C('set','page',p);C('set','entry',(location.hash||'#top').slice(1)||'top');document.addEventListener('click',function(e){var t=e.target;if(!t||!t.closest)return;var b=t.closest('button');if(b){var k=b.className||'',o=b.getAttribute('data-card')||((b.closest('[id^="offer-"]')||{}).id)||'';if(/barcopy/.test(k))E('copy_bar');else if(/ixcopy/.test(k))E('copy_index');else if(/mxcopy/.test(k))E('copy_matrix');else if(/copyall/.test(k))E('copy_all');else if(/copy/.test(k))E('copy_link');if(/copy/.test(k)&&o)E('copy_'+o);var f=b.getAttribute('data-f');if(f)E('filter_'+f);var g=b.getAttribute('data-go');if(g)E(g.replace('lang-','lane_'));}var s=t.closest('summary');if(s&&s.parentNode&&s.parentNode.classList.contains('fgroup')&&!s.parentNode.open)E((s.parentNode.id||'faq_topic').replace('faq-','faq_'));var a=t.closest('a');if(!a)return;var u=a.href||'',hn=a.hostname||'',pa=a.pathname||'';if(/^mailto:/.test(u))E('mail_click');else if(hn===location.hostname){if(/^[/]offers[/]/.test(pa))E('affpage_click');else if(/^[/]claims[/]/.test(pa))E('claims_click');else if(/^[/]tracking[/]/.test(pa))E('tracking_click');}else if(/digistore24|checkout-ds24/.test(hn))E('ds24_click');else if(/(drive|docs)[.]google[.]com$/.test(hn))E('drive_click');else if(hn==='t.me')E('telegram_click');else if(hn)E('out_click');},true);var seen=0;document.addEventListener('change',function(e){var t=e.target;if(!seen&&t&&(t.id==='affTop'||t.id==='affMain'||t.id==='affBar')&&t.value&&t.value.trim()){seen=1;E('id_entered')}},true);})();</script>
 <meta property="og:site_name" content="SanaSocials Affiliate Hub">
 <meta property="og:title" content="SanaSocials Affiliate Hub — 17 Doctor-Fronted Offers, 65–75% RevShare">
 <meta property="og:description" content="17 doctor-fronted offers in German, French and US markets. 65–75% RevShare or CPA €120–150. All your links in one click.">
@@ -1042,6 +1042,54 @@
     .card header>.bottle.wide,.langsec .card header>.bottle.wide{height:auto;width:100%;max-width:100%}
     .card header>.badge{flex:1 1 120px;max-width:max-content;white-space:normal;align-self:center}
   }
+  /* v8.50 (30.11.2026): offer bar never wraps while closed (translated pages shifted the page) */
+  .rail:not(.open) .rpill,.rail:not(.open) .rgrp{white-space:nowrap}
+  /* v8.50: offer index in the first screen (the three market panels list every offer with its own Copy links button) */
+  .markets.ix{grid-template-columns:2fr 1fr 1fr;align-items:start;margin:16px 0 8px}
+  .ixm{padding:13px 15px 12px;gap:8px}
+  .ixm[data-mk="de"]{--mk:var(--m-de);--mk-t:var(--de-txt)}
+  .ixm[data-mk="fr"]{--mk:var(--m-fr);--mk-t:var(--fr-txt)}
+  .ixm[data-mk="en"]{--mk:var(--m-en);--mk-t:var(--en-txt)}
+  .ixm{border-color:color-mix(in srgb,var(--mk) 38%,var(--line2));
+    background:linear-gradient(var(--mk),var(--mk)) top/100% 5px no-repeat,
+    linear-gradient(180deg,color-mix(in srgb,var(--mk) 8%,var(--card)),var(--card) 75%)}
+  .ixhead{display:flex;flex-direction:column;gap:4px;color:var(--mut)}
+  .ixhead:hover{text-decoration:none}
+  .ixhead:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+  .ixhead i{color:var(--mk-t)}
+  .ixlist{list-style:none;margin:2px 0 0;padding:0;display:grid;grid-template-columns:1fr;column-gap:16px}
+  .ixm[data-mk="de"] .ixlist{grid-template-columns:1fr 1fr}
+  .ixlist li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:5px 0;border-top:1px solid color-mix(in srgb,var(--mk) 18%,var(--line))}
+  .ixname{display:inline-flex;align-items:center;gap:8px;min-width:0;font-weight:800;font-size:15px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ixname i{flex:0 0 auto;font-style:normal;font-family:var(--mono);font-size:12px;font-weight:700;width:22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:color-mix(in srgb,var(--mk) 14%,var(--card));color:var(--mk-t);letter-spacing:0}
+  .ixcopy.btn.small{flex:0 0 auto;padding:5px 11px;font-size:13px;border-radius:999px;border-color:color-mix(in srgb,var(--mk) 55%,var(--line2));color:var(--mk-t);background:var(--card)}
+  .ixcopy.btn.small:hover{background:var(--mk);border-color:var(--mk);color:#fff}
+  .ixhead .ixarr{font-size:inherit;font-weight:inherit}
+  .ixfoot{margin:0 0 4px;font-size:15px;color:var(--dim)}
+  .ixfoot a{font-weight:800}
+  @media(max-width:1099px){.markets.ix{grid-template-columns:1fr 1fr}.ixm[data-mk="de"]{grid-column:1/-1}}
+  @media(max-width:640px){
+    .markets.ix{grid-template-columns:1fr;gap:8px}
+    .ixm[data-mk="de"] .ixlist{grid-template-columns:1fr}
+    .ixhead span{font-size:13.5px}
+    .ixlist li{padding:3px 0}
+    .ixname{font-size:14.5px}
+    .ixcopy.btn.small{padding:3px 10px;font-size:12.5px}
+    .ixhead{gap:2px}
+    .ixhead b{font-size:19px}
+  }
+  /* v8.50: phone copy bar (ID + Copy all links) at the bottom of the screen; replaces "Your links" on phones */
+  .idbar{display:none}
+  @media(max-width:640px){
+    .fab,.fab.show{display:none}
+    .idbar{position:fixed;left:0;right:0;bottom:0;z-index:80;display:none;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;
+      padding:9px 12px calc(9px + env(safe-area-inset-bottom));background:var(--bg);border-top:1.5px solid var(--line2);box-shadow:0 -10px 24px -14px rgba(10,18,32,.45)}
+    .idbar.show{display:grid}
+    .idbar input{min-width:0;height:42px;border:1.5px solid var(--line2);border-radius:10px;padding:0 12px;font-family:var(--mono);font-size:16px;background:var(--card);color:var(--ink)}
+    .idbar .btn{height:42px;white-space:nowrap}
+    .toast{bottom:84px}
+    body{padding-bottom:72px}
+  }
 </style>
 
 
@@ -1121,11 +1169,41 @@
     <p class="srcnote">Digistore24 Food Supplements data read 25 November 2026: 54 supplement offers with statistics. Anyone can check the figures in the <a href="https://www.digistore24-app.com/app/en/affiliate/account/marketplace/all" target="_blank" rel="noopener">Digistore24 affiliate marketplace</a>. Ask Stefan Richter at <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a> for the current EPC on any offer and its time window.</p>
     <div class="herocta"><button class="btn primary" type="button" id="ctaId">Enter your Digistore24 ID to copy all links</button><a class="btn opcta" href="#apply">Apply for volume CPA terms &rarr;</a></div>
     <p class="lede"><strong>17 live offers across German, French and English markets</strong> on Digistore24. Earn <strong>65&ndash;75% RevShare</strong> through the whole funnel, including the thank-you page, or <strong>€120&ndash;150 CPA</strong> for proven volume.</p>
-    <div class="markets" aria-label="Language markets">
-      <a class="mk" href="#lang-de"><b>German</b><span>Germany &middot; Austria &middot; Switzerland &middot; Liechtenstein &middot; Luxembourg</span><i>11 offers</i></a>
-      <a class="mk" href="#lang-fr"><b>French</b><span>France &middot; Belgium &middot; Switzerland &middot; Luxembourg</span><i>4 offers</i></a>
-      <a class="mk" href="#lang-en"><b>English</b><span>United States &middot; Canada &middot; United Kingdom &middot; worldwide (outside the EU) from our US fulfillment center</span><i>2 offers</i></a>
+    <div class="markets ix" aria-label="All offers by market">
+      <div class="mk ixm" data-mk="de">
+        <a class="ixhead" href="#lang-de"><b>German</b><span>Germany &middot; Austria &middot; Switzerland &middot; Liechtenstein &middot; Luxembourg</span><i>11 offers <span class="ixarr" aria-hidden="true">&darr;</span></i></a>
+        <ul class="ixlist" aria-label="German offers">
+        <li><a class="ixname" href="#offer-1" style="--catc:var(--c-weight)"><i>1</i>SlimSana</a><button class="btn small ixcopy" type="button" data-card="offer-1" aria-label="Copy the SlimSana links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-2" style="--catc:var(--c-weight)"><i>2</i>KetoSana</a><button class="btn small ixcopy" type="button" data-card="offer-2" aria-label="Copy the KetoSana links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-3" style="--catc:var(--c-weight)"><i>3</i>MetaboSana</a><button class="btn small ixcopy" type="button" data-card="offer-3" aria-label="Copy the MetaboSana links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-4" style="--catc:var(--c-gut)"><i>4</i>CleanseSana</a><button class="btn small ixcopy" type="button" data-card="offer-4" aria-label="Copy the CleanseSana links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-5" style="--catc:var(--c-blood)"><i>5</i>GlucoSana</a><button class="btn small ixcopy" type="button" data-card="offer-5" aria-label="Copy the GlucoSana links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-6" style="--catc:var(--c-nerve)"><i>6</i>NerveSana</a><button class="btn small ixcopy" type="button" data-card="offer-6" aria-label="Copy the NerveSana links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-7" style="--catc:var(--c-men)"><i>7</i>VigorSana</a><button class="btn small ixcopy" type="button" data-card="offer-7" aria-label="Copy the VigorSana links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-11" style="--catc:var(--c-men)"><i>8</i>HeroSana</a><button class="btn small ixcopy" type="button" data-card="offer-11" aria-label="Copy the HeroSana links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-8" style="--catc:var(--c-bundle)"><i>9</i>VitaSana</a><button class="btn small ixcopy" type="button" data-card="offer-8" aria-label="Copy the VitaSana links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-9" style="--catc:var(--c-blood)"><i>10</i>GlucoTrust</a><button class="btn small ixcopy" type="button" data-card="offer-9" aria-label="Copy the GlucoTrust links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-17" style="--catc:var(--c-nerve)"><i>11</i>PeakPeaceSana</a><button class="btn small ixcopy" type="button" data-card="offer-17" aria-label="Copy the PeakPeaceSana links">Copy links</button></li>
+        </ul>
+      </div>
+      <div class="mk ixm" data-mk="fr">
+        <a class="ixhead" href="#lang-fr"><b>French</b><span>France &middot; Belgium &middot; Switzerland &middot; Luxembourg</span><i>4 offers <span class="ixarr" aria-hidden="true">&darr;</span></i></a>
+        <ul class="ixlist" aria-label="French offers">
+        <li><a class="ixname" href="#offer-10" style="--catc:var(--c-weight)"><i>12</i>SlimSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-10" aria-label="Copy the SlimSana FR links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-12" style="--catc:var(--c-gut)"><i>13</i>FloraVitaSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-12" aria-label="Copy the FloraVitaSana FR links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-14" style="--catc:var(--c-men)"><i>14</i>VigorSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-14" aria-label="Copy the VigorSana FR links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-15" style="--catc:var(--c-weight)"><i>15</i>LigneSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-15" aria-label="Copy the LigneSana FR links">Copy links</button></li>
+        </ul>
+      </div>
+      <div class="mk ixm" data-mk="en">
+        <a class="ixhead" href="#lang-en"><b>English</b><span>United States &middot; Canada &middot; United Kingdom &middot; worldwide (outside the EU) from our US fulfillment center</span><i>2 offers <span class="ixarr" aria-hidden="true">&darr;</span></i></a>
+        <ul class="ixlist" aria-label="US offers">
+        <li><a class="ixname" href="#offer-13" style="--catc:var(--c-weight)"><i>16</i>KetoSana US</a><button class="btn small ixcopy" type="button" data-card="offer-13" aria-label="Copy the KetoSana US links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-16" style="--catc:var(--c-gut)"><i>17</i>CleanseSana US</a><button class="btn small ixcopy" type="button" data-card="offer-16" aria-label="Copy the CleanseSana US links">Copy links</button></li>
+        </ul>
+      </div>
     </div>
+    <p class="ixfoot">Every <b>Copy links</b> button copies all links of that offer with your ID. Questions about traffic sources, tracking or claims? <a href="#faq">Read the FAQ &rarr;</a></p>
     <p class="quoteline">Enter your Digistore24 ID once &mdash; <b>every link on this page becomes yours.</b></p>
 
     <div class="genpanel" id="generator">
@@ -2402,7 +2480,7 @@
 
 <footer>
   <div class="wrap">
-    <div><b>SanaSocials Affiliate Hub</b> · v8.49 · run by the SanaSocials partner team · affiliate manager: <b>Stefan Richter</b> · <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a></div>
+    <div><b>SanaSocials Affiliate Hub</b> · v8.50 · run by the SanaSocials partner team · affiliate manager: <b>Stefan Richter</b> · <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a></div>
     <nav class="legallinks" aria-label="Hub pages">
       <a href="tracking/">Tracking Guide</a>
       <a href="claims/">Claims Center</a>
@@ -2420,6 +2498,7 @@
   </nav>
 </div>
 
+<div class="idbar" id="idbar" role="region" aria-label="Your Digistore24 ID and all links"><input id="affBar" placeholder="Your Digistore24 ID" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Your Digistore24 affiliate ID"><button class="btn primary small barcopy" id="copyAllBar" type="button">Copy all links</button></div>
 <div class="toast" id="toast" role="status" aria-live="polite">Copied</div>
 <div class="fab" id="fab"><button id="fabBtn" type="button">↑ Your links</button></div>
 
@@ -2441,11 +2520,11 @@
   function hasId(){return clean(affMain.value)!=='';}
   function needId(){
     showToast('Enter your Digistore24 ID first \u2014 otherwise the links are untracked');
-    try{affMain.focus();affMain.select();}catch(e){}
+    try{var ib=document.getElementById('idbar'),fb=(ib&&ib.classList.contains('show')&&getComputedStyle(ib).display!=='none')?document.getElementById('affBar'):affMain;fb.focus();fb.select();}catch(e){}
   }
   function syncCopyGate(){
     var ok=hasId();
-    document.querySelectorAll('.copy,.copyall,.mxcopy,#copyAllTop,#copyAllMain').forEach(function(b){
+    document.querySelectorAll('.copy,.copyall,.mxcopy,.ixcopy,#copyAllTop,#copyAllMain,#copyAllBar').forEach(function(b){
       b.classList.toggle('needsid',!ok);
       b.setAttribute('aria-disabled',ok?'false':'true');
       b.title=ok?'':'Enter your Digistore24 ID above to activate your links';
@@ -2461,18 +2540,19 @@
     try{localStorage.setItem('pnq_aff',affMain.value);localStorage.setItem('pnq_cam',camMain.value);}catch(e){}
     syncCopyGate();
   }
-  var affStart=document.getElementById('affStart');
+  var affStart=document.getElementById('affStart'),affBar=document.getElementById('affBar');
   function sync(src){
-    [affTop,affMain,affStart].forEach(function(el){if(el&&el!==src&&el.value!==src.value)el.value=src.value;});
+    [affTop,affMain,affStart,affBar].forEach(function(el){if(el&&el!==src&&el.value!==src.value)el.value=src.value;});
     render();
   }
   affTop.addEventListener('input',function(){sync(affTop);});
   affMain.addEventListener('input',function(){sync(affMain);});
   if(affStart)affStart.addEventListener('input',function(){sync(affStart);});
+  if(affBar)affBar.addEventListener('input',function(){sync(affBar);});
   camMain.addEventListener('input',render);
   try{
     var sa=localStorage.getItem('pnq_aff'),sc=localStorage.getItem('pnq_cam');
-    if(sa){affMain.value=sa;affTop.value=sa;if(affStart)affStart.value=sa;}
+    if(sa){affMain.value=sa;affTop.value=sa;if(affStart)affStart.value=sa;if(affBar)affBar.value=sa;}
     if(sc){camMain.value=sc;}
   }catch(e){}
 
@@ -2509,7 +2589,7 @@
     });
     copyText(lines.join('\n'),name+' links copied');
   }
-  document.querySelectorAll('.mxcopy').forEach(function(btn){
+  document.querySelectorAll('.mxcopy,.ixcopy').forEach(function(btn){
     btn.addEventListener('click',function(){
       if(!hasId()){needId();return;}
       var card=document.getElementById(btn.getAttribute('data-card'));
@@ -2538,6 +2618,7 @@
   }
   document.getElementById('copyAllTop').addEventListener('click',copyEverything);
   document.getElementById('copyAllMain').addEventListener('click',copyEverything);
+  var copyAllBar=document.getElementById('copyAllBar');if(copyAllBar)copyAllBar.addEventListener('click',copyEverything);
 
   /* filters */
   var chips=document.querySelectorAll('.chip'),cards=document.querySelectorAll('.card'),
@@ -2660,9 +2741,10 @@
   }
 
   /* floating pill */
-  var fab=document.getElementById('fab');
+  var fab=document.getElementById('fab'),idbar=document.getElementById('idbar');
   window.addEventListener('scroll',function(){
     fab.classList.toggle('show',window.scrollY>700);
+    if(idbar)idbar.classList.toggle('show',window.scrollY>700);
   },{passive:true});
   document.getElementById('fabBtn').addEventListener('click',function(){
     document.getElementById('generator').scrollIntoView({behavior:'smooth'});
