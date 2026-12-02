@@ -1107,6 +1107,14 @@
   .mx6 .mxth div:nth-child(5){background:var(--m-en);color:var(--m-en-ink)}
   .mx6 .mxth div:nth-child(6){background:var(--m-fr);color:#fff}
   /* v8.56 (02.12.2026): Clarity events copy_all_main and copy_all_top (tracker only) */
+  /* v8.57 (02.12.2026): phones, All markets: first 4 German, 2 US, 2 French offers, then a "Show the other N" button */
+  .lanemore{display:none}
+  @media(max-width:700px){
+    .langsec.cutting .card.cut{display:none!important}
+    .langsec.cutting .lanemore{display:block;margin:6px 0 10px}
+    .lanemorebtn{cursor:pointer;width:100%;border-radius:999px;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);padding:13px 20px;font-size:15px;font-weight:700;line-height:1.3}
+    .lanemorebtn span{font-size:12px;margin-left:4px}
+  }
 </style>
 
 
@@ -2595,7 +2603,7 @@
 
 <footer>
   <div class="wrap">
-    <div><b>SanaSocials Affiliate Hub</b> · v8.56 · run by the SanaSocials partner team · affiliate manager: <b>Stefan Richter</b> · <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a></div>
+    <div><b>SanaSocials Affiliate Hub</b> · v8.57 · run by the SanaSocials partner team · affiliate manager: <b>Stefan Richter</b> · <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a></div>
     <nav class="legallinks" aria-label="Hub pages">
       <a href="tracking/">Tracking Guide</a>
       <a href="claims/">Claims Center</a>
@@ -2965,5 +2973,46 @@
       var w=window.open(go,'_blank');if(w){try{w.opener=null}catch(x){}}else{location.href=go}
     }
   });
+})();
+</script>
+<script>
+/* v8.57 (02.12.2026): phones, All markets: first 4 German, 2 US, 2 French offers, then a "Show the other N" button.
+   CSS hides .cut cards only below 700px, so desktop is unchanged. Hidden cards stay in the page (copy-all copies all). */
+(function(){
+  var keep={'lang-de':4,'lang-en':2,'lang-fr':2},names={'lang-de':'German','lang-en':'US','lang-fr':'French'};
+  var secs=[].slice.call(document.querySelectorAll('.langsec'));
+  function ev(n){try{if(window.clarity)window.clarity('event',n);}catch(e){}}
+  function open(sec){if(sec&&sec.classList)sec.classList.remove('cutting');}
+  secs.forEach(function(sec){
+    var k=keep[sec.id];if(!k)return;
+    var cards=[].slice.call(sec.querySelectorAll('.card'));
+    if(cards.length<=k)return;
+    var last=cards[k-1];
+    cards.slice(k).forEach(function(c){c.classList.add('cut');});
+    var w=document.createElement('div');w.className='lanemore';
+    var b=document.createElement('button');b.type='button';b.className='lanemorebtn';
+    b.innerHTML='Show the other '+(cards.length-k)+' '+names[sec.id]+' offers <span aria-hidden="true">&#9662;</span>';
+    w.appendChild(b);last.parentNode.insertBefore(w,last.nextSibling);
+    sec.classList.add('cutting');
+    b.addEventListener('click',function(){open(sec);ev('lane_more_'+sec.id.slice(5));});
+  });
+  function openFor(el){
+    if(!el||!el.closest)return;
+    var sec=el.classList&&el.classList.contains('langsec')?null:el.closest('.langsec');
+    if(sec&&el.closest('.card.cut'))open(sec);
+  }
+  /* runs before the page's own scroll handler (capture), so the target is visible when it scrolls */
+  document.addEventListener('click',function(e){
+    var t=e.target;if(!t||!t.closest)return;
+    var a=t.closest('a[href^="#"]');
+    if(a){var id=a.getAttribute('href').slice(1);if(id)openFor(document.getElementById(id));}
+    var tb=t.closest('[data-tab],[data-go]');
+    if(tb){var v=tb.getAttribute('data-tab')||tb.getAttribute('data-go');if(v&&v!=='all')open(document.getElementById(v));}
+    var ch=t.closest('.chip');
+    if(ch&&ch.getAttribute('data-f')&&ch.getAttribute('data-f')!=='all')secs.forEach(open);
+  },true);
+  /* a deep link that opened a single market (tab set on load): show that whole market */
+  if(secs.some(function(x){return x.hidden;}))secs.forEach(function(x){if(!x.hidden)open(x);});
+  if(location.hash){try{openFor(document.getElementById(decodeURIComponent(location.hash.slice(1))));}catch(e){}}
 })();
 </script>
