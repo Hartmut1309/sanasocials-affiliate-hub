@@ -3,8 +3,8 @@
 <!-- Microsoft Clarity: SanaSocials Affiliate Hub (v8.46) -->
 <script>(function(){var p=location.pathname.replace(/^[/]+|[/]+$/g,'')||'home';(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zjdp9juhj6");var C=function(){window.clarity.apply(null,arguments)},E=function(n){C('event',n)};C('set','page',p);C('set','entry',(location.hash||'#top').slice(1)||'top');document.addEventListener('click',function(e){var t=e.target;if(!t||!t.closest)return;var b=t.closest('button');if(b){if(b.id==='copyAllMain')E('copy_all_main');else if(b.id==='copyAllTop')E('copy_all_top');var k=b.className||'',o=b.getAttribute('data-card')||((b.closest('[id^="offer-"]')||{}).id)||'';if(/barcopy/.test(k))E('copy_bar');else if(/ixcopy/.test(k))E('copy_index');else if(/mxcopy/.test(k))E('copy_matrix');else if(/copyall/.test(k))E('copy_all');else if(/copy/.test(k))E('copy_link');if(/copy/.test(k)&&o)E('copy_'+o);var f=b.getAttribute('data-f');if(f)E('filter_'+f);var g=b.getAttribute('data-go');if(g)E(g.replace('lang-','lane_'));}var s=t.closest('summary');if(s&&s.parentNode&&s.parentNode.classList.contains('fgroup')&&!s.parentNode.open)E((s.parentNode.id||'faq_topic').replace('faq-','faq_'));var a=t.closest('a');if(!a)return;var u=a.href||'',hn=a.hostname||'',pa=a.pathname||'';if(/^mailto:/.test(u))E('mail_click');else if(hn===location.hostname){if(/^[/]offers[/]/.test(pa))E('affpage_click');else if(/^[/]claims[/]/.test(pa))E('claims_click');else if(/^[/]tracking[/]/.test(pa))E('tracking_click');}else if(/digistore24|checkout-ds24/.test(hn))E('ds24_click');else if(/(drive|docs)[.]google[.]com$/.test(hn))E('drive_click');else if(hn==='t.me')E('telegram_click');else if(hn)E('out_click');},true);var seen=0;document.addEventListener('change',function(e){var t=e.target;if(!seen&&t&&(t.id==='affTop'||t.id==='affMain'||t.id==='affBar')&&t.value&&t.value.trim()){seen=1;E('id_entered')}},true);})();</script>
 <meta property="og:site_name" content="SanaSocials Affiliate Hub">
-<meta property="og:title" content="SanaSocials Affiliate Hub — 19 Doctor-Fronted Offers, 65–75% RevShare">
-<meta property="og:description" content="19 doctor-fronted offers in German, US and French markets. 65–75% RevShare or CPA €120–150. All your links in one click.">
+<meta property="og:title" content="SanaSocials Affiliate Hub — 20 Doctor-Fronted Offers, 65–75% RevShare">
+<meta property="og:description" content="20 doctor-fronted offers in German, US and French markets. 65–75% RevShare or CPA €120–150. All your links in one click.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://affiliate-hub.sana-socials.com/">
 <meta property="og:image" content="https://affiliate-hub.sana-socials.com/og-sanasocials-v10-3.jpg">
@@ -14,8 +14,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="SanaSocials Affiliate Hub: 19 supplement offers in 3 markets (11 German, 4 US, 4 French offers) in front of Berlin, New York and Paris. German KetoSana $35.42 per cart visitor, #1 of 56 supplements on Digistore24; the most popular supplement earns only $5.61 (3 Dec 2026). 65–75% RevShare, whole funnel. CPA US $140–180, EU €120–150. Out-earn the most popular supplements. Top 3 cart conversions, MetaboSana refunds 0.82%, Google and Bing brand bidding">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="SanaSocials Affiliate Hub — 19 Doctor-Fronted Offers, 65–75% RevShare">
-<meta name="twitter:description" content="19 doctor-fronted offers in German, US and French markets. 65–75% RevShare or CPA €120–150. All your links in one click.">
+<meta name="twitter:title" content="SanaSocials Affiliate Hub — 20 Doctor-Fronted Offers, 65–75% RevShare">
+<meta name="twitter:description" content="20 doctor-fronted offers in German, US and French markets. 65–75% RevShare or CPA €120–150. All your links in one click.">
 <meta name="twitter:image" content="https://affiliate-hub.sana-socials.com/og-sanasocials-v10-3.jpg">
 <meta name="twitter:image:alt" content="SanaSocials Affiliate Hub: 19 supplement offers in 3 markets (11 German, 4 US, 4 French offers) in front of Berlin, New York and Paris. German KetoSana $35.42 per cart visitor, #1 of 56 supplements on Digistore24; the most popular supplement earns only $5.61 (3 Dec 2026). 65–75% RevShare, whole funnel. CPA US $140–180, EU €120–150. Out-earn the most popular supplements. Top 3 cart conversions, MetaboSana refunds 0.82%, Google and Bing brand bidding">
 <meta name="description" content="Doctor-fronted supplement offers for affiliates in three language markets: German (Germany, Austria, Switzerland, Liechtenstein, Luxembourg), French (France, Belgium, Switzerland, Luxembourg) and English (United States, Canada, United Kingdom and worldwide outside the EU). Live Digistore24 affiliate-link generator.">
@@ -690,6 +690,14 @@
   @media(min-width:1320px) and (max-width:1379px){.opbtn{display:none}}
   @media(min-width:701px) and (max-width:1029px){.navlinks{display:none}}
   @media(min-width:1030px) and (max-width:1229px),(min-width:701px) and (max-width:739px){.brand small{display:none}}
+  /* v8.60 top bar: one line at every width, theme switch always on screen (measured 701-2400 px) */
+  @media(min-width:701px){
+    .topbar .wrap>*{flex-shrink:0}
+    .topbar .wrap>.navlinks{flex:0 1 auto;min-width:0;flex-wrap:wrap;row-gap:0;height:22px;line-height:22px;overflow:hidden}
+  }
+  @media(min-width:481px) and (max-width:1859px){.frpill .fp-l{display:none}.frpill .fp-s{display:inline}}
+  @media(min-width:701px) and (max-width:1679px){.brand small{display:none}}
+  @media(min-width:701px) and (max-width:1399px){.opbtn{display:none}}
   .rrow button.rgrp,.rrow button.rgrp:first-child,.rrow.on button.rgrp{font-size:13.5px}
   .rail.stuck .rrow button.rgrp{font-size:13px}
   @media(max-width:700px){
@@ -1121,6 +1129,7 @@
   .mx6 .mxth div:nth-child(5){background:var(--m-en);color:var(--m-en-ink)}
   .mx6 .mxth div:nth-child(6){background:var(--m-fr);color:#fff}
   /* v8.56 (02.12.2026): Clarity events copy_all_main and copy_all_top (tracker only) */
+  /* v8.60 (03.12.2026): VigorSana US live (offer 20, display 16; French 17-20), 20 offers; top bar fits one line at every width again, theme switch always on screen (French pill short below 1860 px, subtitle from 1680 px, Apply as operator from 1400 px, menu links drop out whole) */
   /* v8.59 (03.12.2026): direct checkout links per bottle option on 17 offers, French Offers pill in the top bar, rule 6 + FAQ allow checkout links */
   /* v8.58 (03.12.2026): marketplace read 03.12.: KetoSana #1 of 56 at $35.42, most popular $5.61 */
   /* v8.57 (02.12.2026): phones, All markets: first 4 German, 2 US, 2 French offers, then a "Show the other N" button */
@@ -1168,7 +1177,7 @@
 
 <nav class="rail stuck" id="rail" aria-label="Jump to offer">
   <div class="wrap">
-    <button class="railtoggle" id="railToggle" type="button" aria-expanded="false">Jump to an offer <em>German &middot; US &middot; French &middot; 19 offers</em><svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+    <button class="railtoggle" id="railToggle" type="button" aria-expanded="false">Jump to an offer <em>German &middot; US &middot; French &middot; 20 offers</em><svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
     <div class="rrow" data-m="de"><button class="rgrp" type="button" data-tab="lang-de">German offers</button>
       <a class="rpill" style="--catc:var(--c-weight)" href="#offer-1"><i>1</i> SlimSana</a>
       <a class="rpill" style="--catc:var(--c-weight)" href="#offer-2"><i>2</i> KetoSana</a>
@@ -1187,19 +1196,20 @@
       <a class="rpill" style="--catc:var(--c-gut)" href="#offer-16"><i>13</i> CleanseSana US</a>
       <a class="rpill" style="--catc:var(--c-weight)" href="#offer-18"><i>14</i> MetaboSana US</a>
       <a class="rpill" style="--catc:var(--c-weight)" href="#offer-19"><i>15</i> SlimSana US</a>
+      <a class="rpill" style="--catc:var(--c-men)" href="#offer-20"><i>16</i> VigorSana US</a>
     </div>
     <div class="rrow" data-m="fr"><button class="rgrp" type="button" data-tab="lang-fr">French offers</button>
-      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-10"><i>16</i> SlimSana FR</a>
-      <a class="rpill" style="--catc:var(--c-gut)" href="#offer-12"><i>17</i> FloraVitaSana FR</a>
-      <a class="rpill" style="--catc:var(--c-men)" href="#offer-14"><i>18</i> VigorSana FR</a>
-      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-15"><i>19</i> LigneSana FR</a>
+      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-10"><i>17</i> SlimSana FR</a>
+      <a class="rpill" style="--catc:var(--c-gut)" href="#offer-12"><i>18</i> FloraVitaSana FR</a>
+      <a class="rpill" style="--catc:var(--c-men)" href="#offer-14"><i>19</i> VigorSana FR</a>
+      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-15"><i>20</i> LigneSana FR</a>
     </div>
   </div>
 </nav>
 
 <header class="hero">
   <div class="wrap">
-    <div class="flagpill">● <b>19 offers live</b>&nbsp;· German, English and French&nbsp;&nbsp;·&nbsp;&nbsp;updated December 2, 2026</div>
+    <div class="flagpill">● <b>20 offers live</b>&nbsp;· German, English and French&nbsp;&nbsp;·&nbsp;&nbsp;updated December 2, 2026</div>
     <div class="eyebrow">The most popular Digistore24 supplement earns <b>$5.61</b></div>
     <h1>KetoSana Earns $35.42 per Cart Visitor &mdash; #1 of 56 Supplements on the Official Digistore24 Marketplace</h1>
     <p class="h1sub">A real Harvard-trained doctor out front &mdash; unlike typical Digistore24 and ClickBank offers</p>
@@ -1212,7 +1222,7 @@
     </div>
     <p class="srcnote">Digistore24 Food Supplements data read 3 December 2026: 56 supplement offers with statistics. Anyone can check the figures in the <a href="https://www.digistore24-app.com/app/en/affiliate/account/marketplace/all" target="_blank" rel="noopener">Digistore24 affiliate marketplace</a>. Ask Stefan Richter at <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a> for the current EPC on any offer and its time window.</p>
     <div class="herocta"><button class="btn primary" type="button" id="ctaId">Enter your Digistore24 ID to copy all links</button><a class="btn opcta" href="#apply">Apply for volume CPA terms &rarr;</a></div>
-    <p class="lede"><strong>19 live offers across German, English and French markets</strong> on Digistore24. Earn <strong>65&ndash;75% RevShare</strong> through the whole funnel, including the thank-you page, or <strong>€120&ndash;150 CPA</strong> for proven volume.</p>
+    <p class="lede"><strong>20 live offers across German, English and French markets</strong> on Digistore24. Earn <strong>65&ndash;75% RevShare</strong> through the whole funnel, including the thank-you page, or <strong>€120&ndash;150 CPA</strong> for proven volume.</p>
     <div class="markets ix" aria-label="All offers by market">
       <div class="mk ixm" data-mk="de">
         <a class="ixhead" href="#lang-de"><b>German</b><span>Germany &middot; Austria &middot; Switzerland &middot; Liechtenstein &middot; Luxembourg</span><i>11 offers <span class="ixarr" aria-hidden="true">&darr;</span></i></a>
@@ -1231,21 +1241,22 @@
         </ul>
       </div>
       <div class="mk ixm" data-mk="en">
-        <a class="ixhead" href="#lang-en"><b>English</b><span>United States &middot; Canada &middot; United Kingdom &middot; worldwide (outside the EU) from our US fulfillment center</span><i>4 offers <span class="ixarr" aria-hidden="true">&darr;</span></i></a>
+        <a class="ixhead" href="#lang-en"><b>English</b><span>United States &middot; Canada &middot; United Kingdom &middot; worldwide (outside the EU) from our US fulfillment center</span><i>5 offers <span class="ixarr" aria-hidden="true">&darr;</span></i></a>
         <ul class="ixlist" aria-label="US offers">
         <li><a class="ixname" href="#offer-13" style="--catc:var(--c-weight)"><i>12</i>KetoSana US</a><button class="btn small ixcopy" type="button" data-card="offer-13" aria-label="Copy the KetoSana US links">Copy links</button></li>
         <li><a class="ixname" href="#offer-16" style="--catc:var(--c-gut)"><i>13</i>CleanseSana US</a><button class="btn small ixcopy" type="button" data-card="offer-16" aria-label="Copy the CleanseSana US links">Copy links</button></li>
         <li><a class="ixname" href="#offer-18" style="--catc:var(--c-weight)"><i>14</i>MetaboSana US</a><button class="btn small ixcopy" type="button" data-card="offer-18" aria-label="Copy the MetaboSana US links">Copy links</button></li>
         <li><a class="ixname" href="#offer-19" style="--catc:var(--c-weight)"><i>15</i>SlimSana US</a><button class="btn small ixcopy" type="button" data-card="offer-19" aria-label="Copy the SlimSana US links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-20" style="--catc:var(--c-men)"><i>16</i>VigorSana US</a><button class="btn small ixcopy" type="button" data-card="offer-20" aria-label="Copy the VigorSana US links">Copy links</button></li>
         </ul>
       </div>
       <div class="mk ixm" data-mk="fr">
         <a class="ixhead" href="#lang-fr"><b>French</b><span>France &middot; Belgium &middot; Switzerland &middot; Luxembourg</span><i>4 offers <span class="ixarr" aria-hidden="true">&darr;</span></i></a>
         <ul class="ixlist" aria-label="French offers">
-        <li><a class="ixname" href="#offer-10" style="--catc:var(--c-weight)"><i>16</i>SlimSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-10" aria-label="Copy the SlimSana FR links">Copy links</button></li>
-        <li><a class="ixname" href="#offer-12" style="--catc:var(--c-gut)"><i>17</i>FloraVitaSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-12" aria-label="Copy the FloraVitaSana FR links">Copy links</button></li>
-        <li><a class="ixname" href="#offer-14" style="--catc:var(--c-men)"><i>18</i>VigorSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-14" aria-label="Copy the VigorSana FR links">Copy links</button></li>
-        <li><a class="ixname" href="#offer-15" style="--catc:var(--c-weight)"><i>19</i>LigneSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-15" aria-label="Copy the LigneSana FR links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-10" style="--catc:var(--c-weight)"><i>17</i>SlimSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-10" aria-label="Copy the SlimSana FR links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-12" style="--catc:var(--c-gut)"><i>18</i>FloraVitaSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-12" aria-label="Copy the FloraVitaSana FR links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-14" style="--catc:var(--c-men)"><i>19</i>VigorSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-14" aria-label="Copy the VigorSana FR links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-15" style="--catc:var(--c-weight)"><i>20</i>LigneSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-15" aria-label="Copy the LigneSana FR links">Copy links</button></li>
         </ul>
       </div>
     </div>
@@ -1269,14 +1280,14 @@
       <div class="ss-kick">Start in three steps</div>
       <ol class="ss-steps">
         <li class="ss-step"><i>1</i><div class="ss-body"><b>Enter your Digistore24 ID in the panel above</b><span class="ss-note">Every link on this page becomes yours. <a href="https://www.digistore24.com" target="_blank" rel="noopener">No account yet? It&rsquo;s free.</a></span></div></li>
-        <li class="ss-step"><i>2</i><div class="ss-body"><b>Click the market you want to promote</b><div class="ss-mk"><button type="button" data-go="lang-de">German <span aria-hidden="true">&darr;</span></button><button type="button" data-go="lang-en">US <span aria-hidden="true">&darr;</span></button><button type="button" data-go="lang-fr">French <span aria-hidden="true">&darr;</span></button></div><span class="ss-note">One click takes you straight to that market&rsquo;s offers. Just browsing? Scroll on &mdash; all 19 offers are below.</span></div></li>
+        <li class="ss-step"><i>2</i><div class="ss-body"><b>Click the market you want to promote</b><div class="ss-mk"><button type="button" data-go="lang-de">German <span aria-hidden="true">&darr;</span></button><button type="button" data-go="lang-en">US <span aria-hidden="true">&darr;</span></button><button type="button" data-go="lang-fr">French <span aria-hidden="true">&darr;</span></button></div><span class="ss-note">One click takes you straight to that market&rsquo;s offers. Just browsing? Scroll on &mdash; all 20 offers are below.</span></div></li>
         <li class="ss-step"><i>3</i><div class="ss-body"><b>Copy your first link</b><span class="ss-note">Cold video traffic &rarr; <b>VSL</b> (German offers only for now) &middot; traffic that reads &rarr; <b>PDP</b> &middot; warm traffic &rarr; <b>DTC</b>. <b>Email marketing is not allowed by default &mdash; only possible with our prior written permission.</b> Every link row on an offer card has its own Copy button &mdash; or use the <a href="#quicklinks">quick links by market</a>.</span></div></li>
       </ol>
     </div>
 
     <div class="mxwrap rev" id="quicklinks">
-      <div class="mxhead"><b>183 million people across six European countries, more than half the US population</b><span class="mxchips"><span class="mxchip">Pick your niche, pick your market, copy your links</span><span class="mxchip">19 live offers in German, US English and French</span><span class="mxchip">65–75% RevShare through the whole funnel</span><span class="mxchip">€120–150 CPA on 13 offers</span><span class="mxchip">60-day money-back guarantee</span><span class="mxchip">EPC on request</span></span></div>
-      <div class="mxopp" role="list" aria-label="Market opportunity by market"><div class="mxo" data-m="German" role="listitem"><b class="mxo-t"><span class="mxo-mk">German-speaking Europe</span><span class="mxo-h">Europe’s wealthiest language market</span></b><ul><li><strong>More than 100 million</strong> German speakers</li><li><strong>About €4.3 billion</strong> spent on supplements in Germany from September 2024 to September 2025, and <strong>51%</strong> of Germans over 16 took at least one supplement in the last twelve months</li><li><strong>11</strong> German-language supplement offers in Digistore24’s Shipping Products → Food Supplements section, <strong>10 of them are ours and on this offer hub</strong></li><li>Germany’s Meta CPM averaged <strong>about 28% below</strong> the global baseline across all industries over the 13 months to July 2026</li></ul></div><div class="mxo" data-m="US" role="listitem"><b class="mxo-t"><span class="mxo-mk">United States</span><span class="mxo-h">The crowded benchmark</span></b><ul><li><strong>More than 120</strong> English-language supplement offers on Digistore24, about 126 in total, <strong>2 of them are ours and on this offer hub</strong></li><li>United States Meta CPM averaged <strong>about 13.8% above</strong> the global median and United States Meta CPC <strong>about 13% above</strong> the global median across all industries over the 13 months to July 2026</li><li><strong>KetoSana US, CleanseSana US, MetaboSana US and SlimSana US are live</strong>: all four are editions of our German top offers, with checkout in US dollars and fulfillment from our US fulfillment center</li></ul></div><div class="mxo" data-m="French" role="listitem"><b class="mxo-t"><span class="mxo-mk">France and French-speaking Europe</span><span class="mxo-h">€3 billion market with limited marketplace supply</span></b><ul><li>France’s supplement market passed <strong>€3 billion</strong> for the first time in 2025, up 2.6%, and <strong>61%</strong> of French adults take supplements</li><li><strong>8</strong> French-language supplement offers in Digistore24’s Shipping Products → Food Supplements section, <strong>4 of them are ours and on this offer hub</strong></li><li>France’s Meta CPM averaged <strong>about 39% of</strong> the global benchmark and France’s Meta CPC averaged <strong>about 40% below</strong> the global median across all industries over the 13 months to July 2026</li></ul></div></div>
+      <div class="mxhead"><b>183 million people across six European countries, more than half the US population</b><span class="mxchips"><span class="mxchip">Pick your niche, pick your market, copy your links</span><span class="mxchip">20 live offers in German, US English and French</span><span class="mxchip">65–75% RevShare through the whole funnel</span><span class="mxchip">€120–150 CPA on 13 offers</span><span class="mxchip">60-day money-back guarantee</span><span class="mxchip">EPC on request</span></span></div>
+      <div class="mxopp" role="list" aria-label="Market opportunity by market"><div class="mxo" data-m="German" role="listitem"><b class="mxo-t"><span class="mxo-mk">German-speaking Europe</span><span class="mxo-h">Europe’s wealthiest language market</span></b><ul><li><strong>More than 100 million</strong> German speakers</li><li><strong>About €4.3 billion</strong> spent on supplements in Germany from September 2024 to September 2025, and <strong>51%</strong> of Germans over 16 took at least one supplement in the last twelve months</li><li><strong>11</strong> German-language supplement offers in Digistore24’s Shipping Products → Food Supplements section, <strong>10 of them are ours and on this offer hub</strong></li><li>Germany’s Meta CPM averaged <strong>about 28% below</strong> the global baseline across all industries over the 13 months to July 2026</li></ul></div><div class="mxo" data-m="US" role="listitem"><b class="mxo-t"><span class="mxo-mk">United States</span><span class="mxo-h">The crowded benchmark</span></b><ul><li><strong>More than 120</strong> English-language supplement offers on Digistore24, about 126 in total, <strong>2 of them are ours and on this offer hub</strong></li><li>United States Meta CPM averaged <strong>about 13.8% above</strong> the global median and United States Meta CPC <strong>about 13% above</strong> the global median across all industries over the 13 months to July 2026</li><li><strong>KetoSana US, CleanseSana US, MetaboSana US, SlimSana US and VigorSana US are live</strong>: all five are editions of our German top offers, with checkout in US dollars and fulfillment from our US fulfillment center</li></ul></div><div class="mxo" data-m="French" role="listitem"><b class="mxo-t"><span class="mxo-mk">France and French-speaking Europe</span><span class="mxo-h">€3 billion market with limited marketplace supply</span></b><ul><li>France’s supplement market passed <strong>€3 billion</strong> for the first time in 2025, up 2.6%, and <strong>61%</strong> of French adults take supplements</li><li><strong>8</strong> French-language supplement offers in Digistore24’s Shipping Products → Food Supplements section, <strong>4 of them are ours and on this offer hub</strong></li><li>France’s Meta CPM averaged <strong>about 39% of</strong> the global benchmark and France’s Meta CPC averaged <strong>about 40% below</strong> the global median across all industries over the 13 months to July 2026</li></ul></div></div>
       <div class="mxgrid mx6" role="table" aria-label="Offers by niche and market">
         <div class="mxrow mxth" role="row"><div role="columnheader">Niche</div><div role="columnheader">Offer</div><div role="columnheader">Why send traffic here</div><div role="columnheader">German<small>Native German funnels · German-speaking Europe</small></div><div role="columnheader">US<small>Checkout in US dollars · ships from our US fulfillment center</small></div><div role="columnheader">French<small>Written in French, not translated · France, Belgium, Switzerland, Luxembourg</small></div></div>
         <div class="mxrow" role="row"><div class="mxn2" role="cell"><span class="mxniche" style="--catc:var(--c-weight)">Keto Weight Loss</span></div><div class="mxp" role="rowheader">KetoSana</div><div class="mxd" role="cell"><span><strong>Our #1 offer by orders</strong>. German-made keto drops, a three-lock keto story, <strong>€222 AOV</strong>, Meta leads and Google performing well.</span></div><div class="mxc" role="cell" data-m="German"><div class="mxl"><a href="#offer-2">KetoSana</a><em>Meta leads · Google performing well</em></div><button class="btn small mxcopy" type="button" data-card="offer-2">Copy links</button></div><div class="mxc" role="cell" data-m="US"><div class="mxl"><a href="#offer-13">KetoSana US</a><em>$69–294 checkout · PDP and DTC page live</em></div><button class="btn small mxcopy" type="button" data-card="offer-13">Copy links</button></div><div class="mxc" role="cell" data-m="French"><div class="mxl"><a href="#offer-15">LigneSana FR</a><em>French edition of KetoSana · €69–294 orders</em></div><button class="btn small mxcopy" type="button" data-card="offer-15">Copy links</button></div></div>
@@ -1286,7 +1297,7 @@
         <div class="mxrow" role="row"><div class="mxn2" role="cell"><span class="mxniche" style="--catc:var(--c-blood)">Blood Sugar</span></div><div class="mxp" role="rowheader">GlucoTrust</div><div class="mxd" role="cell"><span><strong>ClickBank’s all-time best blood-sugar offer</strong>, localized for more than 100 million German speakers, with <strong>€249 AOV</strong> (≈ $272), four funnel formats and a refreshed swipe library. The German edition runs EU-wide plus Switzerland, Liechtenstein, Norway and Iceland.</span></div><div class="mxc" role="cell" data-m="German"><div class="mxl"><a href="#offer-9">GlucoTrust German</a><em>€249 AOV · EU-wide plus Switzerland, Liechtenstein, Norway and Iceland</em></div><button class="btn small mxcopy" type="button" data-card="offer-9">Copy links</button></div><div class="mxc mxnone" role="cell" data-m="US">&mdash;</div><div class="mxc mxnone" role="cell" data-m="French">&mdash;</div></div>
         <div class="mxrow" role="row"><div class="mxn2" role="cell"><span class="mxniche" style="--catc:var(--c-blood)">Blood Sugar</span></div><div class="mxp" role="rowheader">GlucoSana</div><div class="mxd" role="cell"><span>Built on the GlucoTrust German playbook: a doctor’s 17-year Glucose Prison story for high-intent buyers 40+ who failed mainstream solutions, with <strong>€176 AOV</strong>.</span></div><div class="mxc" role="cell" data-m="German"><div class="mxl"><a href="#offer-5">GlucoSana</a><em>Doctor credibility · cross-sells into SlimSana and MetaboSana</em></div><button class="btn small mxcopy" type="button" data-card="offer-5">Copy links</button></div><div class="mxc mxsoon" role="cell" data-m="US"><span class="mxn">GlucoSana US</span><em>Coming early December</em></div><div class="mxc mxsoon" role="cell" data-m="French"><span class="mxn">GlucoSana FR</span><em>Coming early December</em></div></div>
         <div class="mxrow" role="row"><div class="mxn2" role="cell"><span class="mxniche" style="--catc:var(--c-nerve)">Nerve Health</span></div><div class="mxp" role="rowheader">NerveSana</div><div class="mxd" role="cell"><span>The Ikaria anomaly hook explains why 90-year-old Greeks have healthier nerves than 40-year-old Germans, backed by 32 peer-reviewed studies. It speaks to <strong>8.3M German neuropathy sufferers</strong>. <strong>€157 AOV</strong> from high-intent buyers 40+.</span></div><div class="mxc" role="cell" data-m="German"><div class="mxl"><a href="#offer-6">NerveSana</a><em>Facebook 40+ audiences convert strongly</em></div><button class="btn small mxcopy" type="button" data-card="offer-6">Copy links</button></div><div class="mxc mxsoon" role="cell" data-m="US"><span class="mxn">NerveSana US</span><em>Coming soon</em></div><div class="mxc mxsoon" role="cell" data-m="French"><span class="mxn">NeuroSana FR</span><em>Coming early December</em></div></div>
-        <div class="mxrow" role="row"><div class="mxn2" role="cell"><span class="mxniche" style="--catc:var(--c-men)">Men’s Health</span></div><div class="mxp" role="rowheader">VigorSana</div><div class="mxd" role="cell"><span>A fresh Bio-Energetic Leak angle for men 40+ seeking a private purchase. Four-phase protocol, no blue-pill positioning and <strong>€189 AOV</strong>.</span></div><div class="mxc" role="cell" data-m="German"><div class="mxl"><a href="#offer-7">VigorSana</a><em>Private purchase · fresh angle versus tired T-boosters</em></div><button class="btn small mxcopy" type="button" data-card="offer-7">Copy links</button></div><div class="mxc mxsoon" role="cell" data-m="US"><span class="mxn">VigorSana US</span><em>Coming soon</em></div><div class="mxc" role="cell" data-m="French"><div class="mxl"><a href="#offer-14">VigorSana FR</a><em>€69–294 orders · French upsell chain inside your commission</em></div><button class="btn small mxcopy" type="button" data-card="offer-14">Copy links</button></div></div>
+        <div class="mxrow" role="row"><div class="mxn2" role="cell"><span class="mxniche" style="--catc:var(--c-men)">Men’s Health</span></div><div class="mxp" role="rowheader">VigorSana</div><div class="mxd" role="cell"><span>A fresh Bio-Energetic Leak angle for men 40+ seeking a private purchase. Four-phase protocol, no blue-pill positioning and <strong>€189 AOV</strong>.</span></div><div class="mxc" role="cell" data-m="German"><div class="mxl"><a href="#offer-7">VigorSana</a><em>Private purchase · fresh angle versus tired T-boosters</em></div><button class="btn small mxcopy" type="button" data-card="offer-7">Copy links</button></div><div class="mxc" role="cell" data-m="US"><div class="mxl"><a href="#offer-20">VigorSana US</a><em>$69–294 checkout · upsells inside your commission</em></div><button class="btn small mxcopy" type="button" data-card="offer-20">Copy links</button></div><div class="mxc" role="cell" data-m="French"><div class="mxl"><a href="#offer-14">VigorSana FR</a><em>€69–294 orders · French upsell chain inside your commission</em></div><button class="btn small mxcopy" type="button" data-card="offer-14">Copy links</button></div></div>
         <div class="mxrow" role="row"><div class="mxn2" role="cell"><span class="mxniche" style="--catc:var(--c-men)">Men’s Vitality</span></div><div class="mxp" role="rowheader">HeroSana Caliber</div><div class="mxd" role="cell"><span>A new daily gummy for men 25–67, built on EU-authorised nutrient claims, with 2-, 4- or 8-jar options, monthly subscription, from €49 per jar and <strong>€138–392 orders</strong>.</span></div><div class="mxc" role="cell" data-m="German"><div class="mxl"><a href="#offer-11">HeroSana</a><em>New since 13 October 2026 · CPA on request</em></div><button class="btn small mxcopy" type="button" data-card="offer-11">Copy links</button></div><div class="mxc mxnone" role="cell" data-m="US">&mdash;</div><div class="mxc mxnone" role="cell" data-m="French">&mdash;</div></div>
         <div class="mxrow" role="row"><div class="mxn2" role="cell"><span class="mxniche" style="--catc:var(--c-nerve)">Daily Ritual</span></div><div class="mxp" role="rowheader">PeakPeaceSana</div><div class="mxd" role="cell"><span>A morning-and-evening routine your ad can show in one picture: one-time purchase, <strong>no subscription</strong>, six EU-authorised claims ready to copy and <strong>€139–449 orders</strong>. <strong>Germany, Austria and Switzerland only</strong>.</span></div><div class="mxc" role="cell" data-m="German"><div class="mxl"><a href="#offer-17">PeakPeaceSana</a><em>€1,025.90: the most one buyer can spend through the whole funnel, not a typical order</em></div><button class="btn small mxcopy" type="button" data-card="offer-17">Copy links</button></div><div class="mxc mxnone" role="cell" data-m="US">&mdash;</div><div class="mxc mxnone" role="cell" data-m="French">&mdash;</div></div>
         <div class="mxrow" role="row"><div class="mxn2" role="cell"><span class="mxniche" style="--catc:var(--c-bundle)">Wellness System</span></div><div class="mxp" role="rowheader">VitaSana Collection</div><div class="mxd" role="cell"><span><strong>One link sells eight products</strong>. Buyers pick by their biggest pain point, so the cross-sell reads as guidance. <strong>€245+ AOV</strong>, built for list owners and content publishers.</span></div><div class="mxc" role="cell" data-m="German"><div class="mxl"><a href="#offer-8">VitaSana</a><em>Eight products, one commission stream · list and content traffic</em></div><button class="btn small mxcopy" type="button" data-card="offer-8">Copy links</button></div><div class="mxc mxnone" role="cell" data-m="US">&mdash;</div><div class="mxc mxnone" role="cell" data-m="French">&mdash;</div></div>
@@ -1299,22 +1310,22 @@
 <main class="wrap">
 
   <div class="filters" role="toolbar" aria-label="Filter offers by category" id="cards">
-    <button class="chip" aria-pressed="true" data-f="all" type="button">All offers · 19</button>
+    <button class="chip" aria-pressed="true" data-f="all" type="button">All offers · 20</button>
     <button class="chip" aria-pressed="false" data-f="weight" type="button" style="--catc:var(--c-weight)"><span class="dot"></span>Weight Loss</button>
     <button class="chip" aria-pressed="false" data-f="blood" type="button" style="--catc:var(--c-blood)"><span class="dot"></span>Blood Sugar</button>
     <button class="chip" aria-pressed="false" data-f="gut" type="button" style="--catc:var(--c-gut)"><span class="dot"></span>Detox &amp; Gut</button>
     <button class="chip" aria-pressed="false" data-f="nerve" type="button" style="--catc:var(--c-nerve)"><span class="dot"></span>Nerve Health</button>
     <button class="chip" aria-pressed="false" data-f="men" type="button" style="--catc:var(--c-men)"><span class="dot"></span>Men's Health</button>
-    <span class="count" id="countLabel">Showing 19 of 19</span>
+    <span class="count" id="countLabel">Showing 20 of 20</span>
   </div>
   <p class="langline"><b>You don&rsquo;t need to speak German or French.</b> The German funnels are built natively for German-speaking buyers &mdash; not translated US pages &mdash; and swipes and angles come translated for you. Pick the language market that fits your traffic and point your proven creatives at it. <em>The language barrier is the moat</em> &mdash; it kept your competitors out, not you.</p>
 
   <p class="fmtline"><b>The funnel formats, and what each one is for.</b> <b>VSL</b> = video sales letter page &middot; <b>PDP</b> = long-form product detail page (text sales page) &middot; <b>DTC</b> = direct-to-cart page: the 1-, 2-, 3- and 6-bottle options and prices only, no sales content &mdash; built for warm traffic and affiliates running their own pre-sell or advertorial (email lists: only possible with our prior written permission). The <b>VSL</b>, <b>PDP</b> and <b>DTC</b> rows each come in two bundle sets: <b>1&middot;3&middot;6</b> bottles (single-bottle entry price) and <b>2&middot;3&middot;6</b> bottles (2-bottle entry, higher starting order value). HeroSana Caliber gummies come in jars instead: <b>2&middot;4&middot;8</b> jars plus a monthly subscription. Not every offer carries every format &mdash; the rows on each card are the ones that are live today. Every format carries your <code>aff</code> and <code>cam</code> parameters through to Digistore24 checkout. The <b>Direct checkout links</b> under each card skip our pages and open the Digistore24 order form for one bottle option.</p>
-  <p class="tabhint" id="markets-hint">Click a market to see only its offers &mdash; or stay on <b>All markets</b> and scroll through all 19.</p>
+  <p class="tabhint" id="markets-hint">Click a market to see only its offers &mdash; or stay on <b>All markets</b> and scroll through all 20.</p>
   <div class="tabbar" role="tablist" aria-label="Offer markets" id="markets-tabs">
-    <button class="tab" type="button" role="tab" data-tab="all" aria-selected="true"><b>All markets</b><span>19 offers &middot; German, US and French</span><em class="tabgo"><i class="go">Show all offers</i><i class="go-s">Show all</i><i class="is">&#10003; Showing all offers</i><i class="is-s">&#10003; Showing</i></em></button>
+    <button class="tab" type="button" role="tab" data-tab="all" aria-selected="true"><b>All markets</b><span>20 offers &middot; German, US and French</span><em class="tabgo"><i class="go">Show all offers</i><i class="go-s">Show all</i><i class="is">&#10003; Showing all offers</i><i class="is-s">&#10003; Showing</i></em></button>
     <button class="tab" type="button" role="tab" data-tab="lang-de" aria-selected="false"><b>German offers</b><span>11 offers &middot; Germany, Austria, Switzerland, Liechtenstein, Luxembourg</span><em class="tabgo"><i class="go">Show only German offers &rarr;</i><i class="go-s">Show German &rarr;</i><i class="is">&#10003; Showing German offers</i><i class="is-s">&#10003; Showing</i></em></button>
-    <button class="tab" type="button" role="tab" data-tab="lang-en" aria-selected="false"><b>US offers</b><span>4 offers &middot; United States, Canada, United Kingdom, worldwide (outside the EU)</span><em class="tabgo"><i class="go">Show only US offers &rarr;</i><i class="go-s">Show US &rarr;</i><i class="is">&#10003; Showing US offers</i><i class="is-s">&#10003; Showing</i></em></button>
+    <button class="tab" type="button" role="tab" data-tab="lang-en" aria-selected="false"><b>US offers</b><span>5 offers &middot; United States, Canada, United Kingdom, worldwide (outside the EU)</span><em class="tabgo"><i class="go">Show only US offers &rarr;</i><i class="go-s">Show US &rarr;</i><i class="is">&#10003; Showing US offers</i><i class="is-s">&#10003; Showing</i></em></button>
     <button class="tab" type="button" role="tab" data-tab="lang-fr" aria-selected="false"><b>French offers</b><span>4 offers &middot; France, Belgium, Switzerland, Luxembourg</span><em class="tabgo"><i class="go">Show only French offers &rarr;</i><i class="go-s">Show French &rarr;</i><i class="is">&#10003; Showing French offers</i><i class="is-s">&#10003; Showing</i></em></button>
   </div>
   <section class="langsec" id="lang-de" aria-labelledby="lang-de-h">
@@ -1727,7 +1738,7 @@
           <li>Privacy + desperation = conversions</li>
         </ul>
         <div class="aud">
-          <div><span>Geo</span><b>Germany, Austria, Switzerland, Liechtenstein, Luxembourg + German speakers across the EU &middot; French edition: <a href="#offer-14">VigorSana FR</a></b></div>
+          <div><span>Geo</span><b>Germany, Austria, Switzerland, Liechtenstein, Luxembourg + German speakers across the EU &middot; English edition: <a href="#offer-20">VigorSana US</a> &middot; French edition: <a href="#offer-14">VigorSana FR</a></b></div>
           <div><span>Segment</span><b>Men 40–65, energy &amp; performance loss</b></div>
         </div>
         <div class="linkrows" id="links-offer-7">
@@ -1960,7 +1971,7 @@
 
   <section class="langsec" id="lang-en" aria-labelledby="lang-en-h">
     <div class="langhead rev">
-      <div class="eyebrow">English-language offers &middot; 4 offers, 3 more on the way</div>
+      <div class="eyebrow">English-language offers &middot; 5 offers, 2 more on the way</div>
       <h2 id="lang-en-h">United States &middot; Canada &middot; United Kingdom &middot; worldwide (outside the EU)</h2>
       <p>The United States and Canada first &mdash; and the rest of the world outside the EU, because English-language orders ship from our US fulfillment center. The checkout charges in US dollars. KetoSana and CleanseSana are the first English offers; more of the product family follows.</p>
     </div>
@@ -2008,7 +2019,7 @@
           <div class="lrow"><div class="tag">Checkout<span class="sub">3 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/729025?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
           <div class="lrow"><div class="tag">Checkout<span class="sub">6 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/729026?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
         </div>
-        <p class="fmtline" style="border-left-color:var(--c-weight);margin:12px 0 4px;font-size:13.5px"><b>Read this before you scale.</b> This offer is for English-speaking traffic. For German-speaking traffic use the German <a href="#offer-2" style="text-decoration:underline"><b>KetoSana</b></a> (#2) offer; for French-speaking traffic use <a href="#offer-15" style="text-decoration:underline"><b>LigneSana FR</b></a> (#15). The VSL goes on this card as soon as its English video is live. For US traffic, disclose your affiliation the FTC way and make no specific weight-loss result promises. It is the US edition of KetoSana; <b>ask Stefan for its current EPC</b>.</p>
+        <p class="fmtline" style="border-left-color:var(--c-weight);margin:12px 0 4px;font-size:13.5px"><b>Read this before you scale.</b> This offer is for English-speaking traffic. For German-speaking traffic use the German <a href="#offer-2" style="text-decoration:underline"><b>KetoSana</b></a> (#2) offer; for French-speaking traffic use <a href="#offer-15" style="text-decoration:underline"><b>LigneSana FR</b></a> (#20). The VSL goes on this card as soon as its English video is live. For US traffic, disclose your affiliation the FTC way and make no specific weight-loss result promises. It is the US edition of KetoSana; <b>ask Stefan for its current EPC</b>.</p>
         <div class="resources">
           <a class="offerpage" href="https://myketosana.com/en/ketosana-affiliate-page-ds24" target="_blank" rel="noopener">KetoSana US Affiliate Page ↗</a>
           <a class="bottles" href="https://drive.google.com/drive/folders/1TEkLhanbmczlddNoZwsCwvmt2tqtV2ae" target="_blank" rel="noopener">KetoSana US Bottle Mockups ↗</a>
@@ -2062,7 +2073,7 @@
           <div class="lrow"><div class="tag">Checkout<span class="sub">3 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/765036?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
           <div class="lrow"><div class="tag">Checkout<span class="sub">6 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/765037?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
         </div>
-        <p class="fmtline" style="border-left-color:var(--c-gut);margin:12px 0 4px;font-size:13.5px"><b>Read this before you scale.</b> This offer is for English-speaking traffic. For German-speaking traffic use the German <a href="#offer-4" style="text-decoration:underline"><b>CleanseSana</b></a> (#4) offer; for French-speaking traffic use <a href="#offer-12" style="text-decoration:underline"><b>FloraVitaSana FR</b></a> (#13). The VSL goes on this card as soon as its English video is live. Present CleanseSana as a dietary supplement for gut health and digestive comfort: no disease, cure or treatment claims, no weight-loss promises, no promise to detox or cleanse the body, and disclose your affiliation the FTC way. It is the US edition of CleanseSana; <b>ask Stefan for its current EPC</b>.</p>
+        <p class="fmtline" style="border-left-color:var(--c-gut);margin:12px 0 4px;font-size:13.5px"><b>Read this before you scale.</b> This offer is for English-speaking traffic. For German-speaking traffic use the German <a href="#offer-4" style="text-decoration:underline"><b>CleanseSana</b></a> (#4) offer; for French-speaking traffic use <a href="#offer-12" style="text-decoration:underline"><b>FloraVitaSana FR</b></a> (#18). The VSL goes on this card as soon as its English video is live. Present CleanseSana as a dietary supplement for gut health and digestive comfort: no disease, cure or treatment claims, no weight-loss promises, no promise to detox or cleanse the body, and disclose your affiliation the FTC way. It is the US edition of CleanseSana; <b>ask Stefan for its current EPC</b>.</p>
         <div class="resources">
           <a class="offerpage" href="https://mycleansesana.com/en/cleansesana-affiliate-page-ds24" target="_blank" rel="noopener">CleanseSana US Affiliate Page ↗</a>
           <a class="bottles" href="https://drive.google.com/drive/folders/1nNzGAZ-Hegb8r9TdBY8l6GL5lRkI9gXj" target="_blank" rel="noopener">CleanseSana US Bottle Mockups ↗</a>
@@ -2170,7 +2181,7 @@
           <div class="lrow"><div class="tag">Checkout<span class="sub">3 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780335?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
           <div class="lrow"><div class="tag">Checkout<span class="sub">6 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780336?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
         </div>
-        <p class="fmtline" style="border-left-color:var(--c-weight);margin:12px 0 4px;font-size:13.5px"><b>Read this before you scale.</b> This offer is for English-speaking traffic. For German-speaking traffic use the German <a href="#offer-1" style="text-decoration:underline"><b>SlimSana</b></a> (#1) offer; for French-speaking traffic use <a href="#offer-10" style="text-decoration:underline"><b>SlimSana FR</b></a> (#12). The VSL goes on this card as soon as its English video is live. Present SlimSana as a dietary supplement: no disease, cure or treatment claims (this includes diabetes, blood sugar and medication claims), no specific weight-loss results (no pounds, no time frames, no before-and-after claims), no comparison with prescription drugs or weight-loss injections, and disclose your affiliation the FTC way. It is the US edition of SlimSana; <b>ask Stefan for its current EPC</b>.</p>
+        <p class="fmtline" style="border-left-color:var(--c-weight);margin:12px 0 4px;font-size:13.5px"><b>Read this before you scale.</b> This offer is for English-speaking traffic. For German-speaking traffic use the German <a href="#offer-1" style="text-decoration:underline"><b>SlimSana</b></a> (#1) offer; for French-speaking traffic use <a href="#offer-10" style="text-decoration:underline"><b>SlimSana FR</b></a> (#17). The VSL goes on this card as soon as its English video is live. Present SlimSana as a dietary supplement: no disease, cure or treatment claims (this includes diabetes, blood sugar and medication claims), no specific weight-loss results (no pounds, no time frames, no before-and-after claims), no comparison with prescription drugs or weight-loss injections, and disclose your affiliation the FTC way. It is the US edition of SlimSana; <b>ask Stefan for its current EPC</b>.</p>
         <div class="resources">
           <a class="offerpage" href="https://myslimsana.com/en/slimsana-affiliate-page-ds24" target="_blank" rel="noopener">SlimSana US Affiliate Page ↗</a>
           <a class="bottles" href="https://drive.google.com/drive/folders/1zpPaOJ81XwzhzrboIVlWp9PezOOpGdQZ" target="_blank" rel="noopener">SlimSana US Bottle Mockups ↗</a>
@@ -2180,7 +2191,61 @@
         </div>
       </div>
     </article>
-    <div class="soon rev" id="us-soon" style="--catc:var(--c-weight)"><b>Three more US offers on the way.</b> Coming soon: VigorSana US and NerveSana US. Coming early December: GlucoSana US. RevShare is the same 65&ndash;75% through the whole funnel. <a href="#pipeline">Get on the early list &rarr;</a></div>
+
+    <!-- 16 · VigorSana US (id offer-20) -->
+    <article data-open="https://myvigorsana.com/en/vigorsana-affiliate-page-ds24" class="card rev" data-cat="men" id="offer-20" style="--catc:var(--c-men)">
+      <header>
+        <div class="rank">16</div>
+        <div class="hgroup">
+          <div class="eyebrow2"><b>VigorSana US</b> &middot; Men's Health &middot; English-language funnel &middot; United States, Canada, United Kingdom, worldwide (outside the EU)</div>
+          <h3><a class="h3a" href="https://myvigorsana.com/en/vigorsana-affiliate-page-ds24" target="_blank" rel="noopener">VigorSana &mdash; Our Men's-Health Offer, Now in English &mdash; Checkout in US Dollars</a></h3>
+          <p class="subhead">The US edition of VigorSana: the same doctor, sales pages in US English, a 60-day money-back guarantee &mdash; and orders shipped from our US fulfillment center.</p>
+        </div>
+        <img class="bottle" width="160" height="320" src="img/vigorsana-us.png" alt="VigorSana bottle, English label" loading="lazy" onerror="this.style.display='none'">
+        <span class="badge green">New Market &middot; English</span>
+      </header>
+      <div class="kpis">
+        <div class="kpi"><b class="na">Very promising</b><span>New-market edition &middot; no public stats yet &middot; EPC: ask Stefan</span></div>
+        <div class="kpi"><b>$69&ndash;294</b><span>Order &middot; 1&ndash;6 bottles</span></div>
+        <div class="kpi"><b>65&ndash;75%</b><span>RevShare</span></div>
+        <div class="kpi"><b>$140&ndash;180</b><span>CPA &middot; on request, by volume</span></div>
+        <div class="kpi"><b>40+</b><span>Men</span></div>
+      </div>
+      <div class="body">
+        <p class="pitch"><strong>A men's-health offer with a real doctor out front</strong> &mdash; now for English-language buyers. A Harvard-trained, genuinely well-known doctor &mdash; 17+ years in US practice, featured on ABC, NBC, FOX &mdash; explains the &ldquo;Bio-Energetic Leak&rdquo; he sees behind fading energy in men over 40, and the daily capsule routine built around it. Checkout in US dollars, orders shipped from our US fulfillment center, 60-day money-back guarantee.</p>
+        <ul class="hooks">
+          <li>Checkout in <b>US dollars</b> &mdash; $69 to $294</li>
+          <li>Upsells VigorSana, GlucoSana, CleanseSana and CurcumaSana &mdash; all inside your commission</li>
+          <li>PDP and DTC page, each in 1&middot;3&middot;6 and 2&middot;3&middot;6</li>
+        </ul>
+        <div class="aud">
+          <div><span>Geo</span><b>United States and Canada first &middot; English-language traffic in the United Kingdom and worldwide (outside the EU) from our US fulfillment center</b></div>
+          <div><span>Segment</span><b>Men 40+ &middot; energy and vitality</b></div>
+        </div>
+        <div class="linkrows" id="links-offer-20">
+          <div class="lrow"><div class="tag">PDP 1&middot;3&middot;6</div><div class="url" data-link="https://myvigorsana.com/en/vigorsana-pdp-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">PDP 2&middot;3&middot;6</div><div class="url" data-link="https://myvigorsana.com/en/vigorsana-pdp-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">DTC 1&middot;3&middot;6</div><div class="url" data-link="https://myvigorsana.com/en/vigorsana-bb-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">DTC 2&middot;3&middot;6</div><div class="url" data-link="https://myvigorsana.com/en/vigorsana-dtc-bb-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+        </div>
+        <div class="ckgroup" aria-label="VigorSana US: direct checkout links">
+          <div class="ckhead">Direct checkout links<span>Digistore24 order form, one link per bottle option</span></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">1 bottle</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780436?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">2 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780441?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">3 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780438?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">6 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780440?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+        </div>
+        <p class="fmtline" style="border-left-color:var(--c-men);margin:12px 0 4px;font-size:13.5px"><b>Read this before you scale.</b> This offer is for English-speaking traffic. For German-speaking traffic use the German <a href="#offer-7" style="text-decoration:underline"><b>VigorSana</b></a> (#7) offer; for French-speaking traffic use <a href="#offer-14" style="text-decoration:underline"><b>VigorSana FR</b></a> (#19). The VSL goes on this card as soon as its English video is live. Present VigorSana as a dietary supplement: no disease, cure or treatment claims (this includes erectile dysfunction, testosterone and prescription-drug claims), no promises of specific results, no comparison with Viagra or other prescription drugs, and disclose your affiliation the FTC way. It is the US edition of VigorSana; <b>ask Stefan for its current EPC</b>.</p>
+        <div class="resources">
+          <a class="offerpage" href="https://myvigorsana.com/en/vigorsana-affiliate-page-ds24" target="_blank" rel="noopener">VigorSana US Affiliate Page ↗</a>
+          <a class="bottles" href="https://drive.google.com/drive/folders/16b-Erua-OsuuLVRWfmtg7KWH1pR_CRpv" target="_blank" rel="noopener">VigorSana US Bottle Mockups ↗</a>
+        </div>
+        <div class="cardfoot">
+          <button class="btn small copyall" type="button">Copy this offer's links</button>
+        </div>
+      </div>
+    </article>
+    <div class="soon rev" id="us-soon" style="--catc:var(--c-weight)"><b>Two more US offers on the way.</b> Coming soon: NerveSana US. Coming early December: GlucoSana US. RevShare is the same 65&ndash;75% through the whole funnel. <a href="#pipeline">Get on the early list &rarr;</a></div>
   </div>
   </section>
 
@@ -2194,7 +2259,7 @@
     <!-- 11 · SlimSana FR (id offer-10) -->
     <article data-open="#links-offer-10" class="card rev" data-cat="weight" id="offer-10" style="--catc:var(--c-weight)">
       <header>
-        <div class="rank">16</div>
+        <div class="rank">17</div>
         <div class="hgroup">
           <div class="eyebrow2"><b>SlimSana FR</b> &middot; Weight Loss &middot; French-language funnel &middot; France, Belgium, Switzerland, Luxembourg</div>
           <h3><a class="h3a" href="#links-offer-10">SlimSana &mdash; Our German Weight-Loss Funnel, Rebuilt in French &mdash; Not Translated</a></h3>
@@ -2249,7 +2314,7 @@
     <!-- 12 · FloraVitaSana FR (id offer-12) -->
     <article data-open="https://mycleansesana.com/fr/floravitasana-affiliate-page-ds24" class="card rev" data-cat="gut" id="offer-12" style="--catc:var(--c-gut)">
       <header>
-        <div class="rank">17</div>
+        <div class="rank">18</div>
         <div class="hgroup">
           <div class="eyebrow2"><b>FloraVitaSana FR</b> &middot; Gut Health &middot; French-language funnel &middot; France, Belgium, Switzerland, Luxembourg</div>
           <h3><a class="h3a" href="https://mycleansesana.com/fr/floravitasana-affiliate-page-ds24" target="_blank" rel="noopener">FloraVitaSana &mdash; The French Edition of CleanseSana &mdash; Under Its Own French Name</a></h3>
@@ -2305,7 +2370,7 @@
     <!-- 13 · VigorSana FR (id offer-14) -->
     <article data-open="https://myvigorsana.com/fr/vigorsana-affiliate-page-ds24" class="card rev" data-cat="men" id="offer-14" style="--catc:var(--c-men)">
       <header>
-        <div class="rank">18</div>
+        <div class="rank">19</div>
         <div class="hgroup">
           <div class="eyebrow2"><b>VigorSana FR</b> &middot; Men's Health &middot; French-language funnel &middot; France, Belgium, Switzerland, Luxembourg</div>
           <h3><a class="h3a" href="https://myvigorsana.com/fr/vigorsana-affiliate-page-ds24" target="_blank" rel="noopener">VigorSana &mdash; Our German Men's Health Funnel, Now in French &mdash; for Men Over 40</a></h3>
@@ -2361,7 +2426,7 @@
     <!-- 14 · LigneSana FR (id offer-15) -->
     <article data-open="https://myketosana.com/fr/lignesana-affiliate-page-ds24" class="card rev" data-cat="weight" id="offer-15" style="--catc:var(--c-weight)">
       <header>
-        <div class="rank">19</div>
+        <div class="rank">20</div>
         <div class="hgroup">
           <div class="eyebrow2"><b>LigneSana FR</b> &middot; Keto Weight Loss support &middot; French-language funnel &middot; France, Belgium, Switzerland, Luxembourg</div>
           <h3><a class="h3a" href="https://myketosana.com/fr/lignesana-affiliate-page-ds24" target="_blank" rel="noopener">LigneSana &mdash; The French Edition of KetoSana, Our Best-Selling Offer &mdash; Under Its Own French Name</a></h3>
@@ -2422,7 +2487,7 @@
       <div class="eyebrow" style="color:var(--gold)">In Production — Next Up</div>
       <h3>Coming next: be first when the funnels go live</h3>
       <ul>
-        <li><b>Coming soon:</b> VigorSana US and NerveSana US</li>
+        <li><b>Coming soon:</b> NerveSana US</li>
         <li><b>Coming early December:</b> GlucoSana US, MetaboSana FR, GlucoSana FR and NeuroSana FR</li>
       </ul>
     </div>
@@ -2647,7 +2712,7 @@
         <div class="faqs">
           <details><summary>How do I join?</summary><p>Register for a free affiliate account at digistore24.com, then enter your Digistore24 ID at the top of this page. Every link across the hub automatically uses your ID, and one account covers all our offers.</p></details>
           <details><summary>Is there a minimum budget or volume?</summary><p>No. There is no minimum budget or volume required to start. Volume only becomes relevant when you want to discuss better commission terms.</p></details>
-          <details><summary>Which offer should I start with?</summary><p>For German traffic, start with <b>KetoSana</b> or <b>CleanseSana</b>. Both have a VSL, a PDP and a DTC page. KetoSana generated the most orders across our program over the last 90 days. CleanseSana has the newest VSL angle. Then consider MetaboSana for science-focused audiences, SlimSana for broad weight-loss volume, and VitaSana Collection if you run email lists. For French traffic, choose SlimSana FR or FloraVitaSana FR. For English traffic, choose KetoSana US, CleanseSana US, MetaboSana US or SlimSana US.</p></details>
+          <details><summary>Which offer should I start with?</summary><p>For German traffic, start with <b>KetoSana</b> or <b>CleanseSana</b>. Both have a VSL, a PDP and a DTC page. KetoSana generated the most orders across our program over the last 90 days. CleanseSana has the newest VSL angle. Then consider MetaboSana for science-focused audiences, SlimSana for broad weight-loss volume, and VitaSana Collection if you run email lists. For French traffic, choose SlimSana FR or FloraVitaSana FR. For English traffic, choose KetoSana US, CleanseSana US, MetaboSana US, SlimSana US or VigorSana US.</p></details>
           <details><summary>Do I need to speak German or French?</summary><p>No. The German and French funnels are written for local buyers, and translated swipes and angles are provided for you. You focus on media buying and send your proven creatives to the right language market. English-language traffic goes to the English offers.</p></details>
           <details><summary>Can I work with you outside Digistore24?</summary><p>No. Our affiliate program runs through Digistore24, which tracks every sale, pays your commission and handles VAT.</p></details>
         </div>
@@ -2738,7 +2803,7 @@
 
 <footer>
   <div class="wrap">
-    <div><b>SanaSocials Affiliate Hub</b> · v8.59 · run by the SanaSocials partner team · affiliate manager: <b>Stefan Richter</b> · <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a></div>
+    <div><b>SanaSocials Affiliate Hub</b> · v8.60 · run by the SanaSocials partner team · affiliate manager: <b>Stefan Richter</b> · <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a></div>
     <nav class="legallinks" aria-label="Hub pages">
       <a href="tracking/">Tracking Guide</a>
       <a href="claims/">Claims Center</a>
