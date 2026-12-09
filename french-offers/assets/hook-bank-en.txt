@@ -1,5 +1,5 @@
 Sana Products French Offers: English hook bank for your French ads
-Version 3 December 2026 · affiliate-hub.sana-socials.com/french-offers/
+Version 9 December 2026 · affiliate-hub.sana-socials.com/french-offers/
 
 Starting points checked against the French label rules. Translate them into French for your ads.
 Keep every health statement to the exact French wording in french-claims-sheet.txt.
@@ -36,3 +36,11 @@ FloraVitaSana FR (gut health, fibre capsules: sells on routine and ingredients)
  4. What's in it: the ingredients of one small capsule, explained.
  5. Most wellness habits need willpower. This one only needs a meal.
  6. One capsule with a meal: the French edition of a German daily routine.
+
+MetaboSana FR (metabolism, 35+, authorised zinc and chromium claims)
+ 1. Zinc contributes to normal macronutrient metabolism. That line is on the French label.
+ 2. Zinc, chromium, green tea and alpha-lipoic acid: what each one is, in one capsule.
+ 3. Chromium contributes to the maintenance of normal blood glucose levels. Quoted from the label.
+ 4. Past 35, the simple daily routines are the ones people keep. Here is one.
+ 5. Why do so many metabolism ads never say what is actually in the capsule?
+ 6. The French edition of a German metabolism offer, on a French label.
