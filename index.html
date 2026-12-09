@@ -1141,6 +1141,10 @@
     .lanemorebtn{cursor:pointer;width:100%;border-radius:999px;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);padding:13px 20px;font-size:15px;font-weight:700;line-height:1.3}
     .lanemorebtn span{font-size:12px;margin-left:4px}
   }
+  /* v8.65 (09.12.2026): one product order in all three markets; "Coming soon" in rail, index and matrix */
+  .ixlist li.ixsoon{justify-content:flex-start}
+  .ixlist li.ixsoon a{display:inline-block;border:1.25px dashed var(--line2);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700;color:var(--dim);text-decoration:none;white-space:normal}
+  .ixlist li.ixsoon a:hover{color:var(--ink)}
   /* v8.64 (09.12.2026): MetaboSana FR live (offer 23, display 23, French 19-23), 23 offers */
   /* v8.63 (08.12.2026): NerveSana US live (offer 22, display 18; French 19-22), 22 offers */
   /* v8.62 (05.12.2026): phone bar from the first screen; "Most copied" strip; dead-click texts become links (Clarity sixth read); Clarity only on the live domain */
@@ -1216,25 +1220,27 @@
       <a class="rpill" style="--catc:var(--c-nerve)" href="#offer-6"><i>6</i> NerveSana</a>
       <a class="rpill" style="--catc:var(--c-men)" href="#offer-7"><i>7</i> VigorSana</a>
       <a class="rpill" style="--catc:var(--c-men)" href="#offer-11"><i>8</i> HeroSana</a>
-      <a class="rpill" style="--catc:var(--c-bundle)" href="#offer-8"><i>9</i> VitaSana</a>
-      <a class="rpill" style="--catc:var(--c-blood)" href="#offer-9"><i>10</i> GlucoTrust</a>
-      <a class="rpill" style="--catc:var(--c-nerve)" href="#offer-17"><i>11</i> PeakPeaceSana</a>
+      <a class="rpill" style="--catc:var(--c-nerve)" href="#offer-17"><i>9</i> PeakPeaceSana</a>
+      <a class="rpill" style="--catc:var(--c-bundle)" href="#offer-8"><i>10</i> VitaSana</a>
+      <a class="rpill" style="--catc:var(--c-blood)" href="#offer-9"><i>11</i> GlucoTrust</a>
     </div>
     <div class="rrow" data-m="en"><button class="rgrp" type="button" data-tab="lang-en">US offers</button>
-      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-13"><i>12</i> KetoSana US</a>
-      <a class="rpill" style="--catc:var(--c-gut)" href="#offer-16"><i>13</i> CleanseSana US</a>
+      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-19"><i>12</i> SlimSana US</a>
+      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-13"><i>13</i> KetoSana US</a>
       <a class="rpill" style="--catc:var(--c-weight)" href="#offer-18"><i>14</i> MetaboSana US</a>
-      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-19"><i>15</i> SlimSana US</a>
-      <a class="rpill" style="--catc:var(--c-men)" href="#offer-20"><i>16</i> VigorSana US</a>
-      <a class="rpill" style="--catc:var(--c-blood)" href="#offer-21"><i>17</i> GlucoSana US</a>
-      <a class="rpill" style="--catc:var(--c-nerve)" href="#offer-22"><i>18</i> NerveSana US</a>
+      <a class="rpill" style="--catc:var(--c-gut)" href="#offer-16"><i>15</i> CleanseSana US</a>
+      <a class="rpill" style="--catc:var(--c-blood)" href="#offer-21"><i>16</i> GlucoSana US</a>
+      <a class="rpill" style="--catc:var(--c-nerve)" href="#offer-22"><i>17</i> NerveSana US</a>
+      <a class="rpill" style="--catc:var(--c-men)" href="#offer-20"><i>18</i> VigorSana US</a>
+      <span class="soongrp">Coming soon: <a class="rpill soonpill" href="#us-soon">HeroSana US</a> <a class="rpill soonpill" href="#us-soon">PeakPeaceSana US</a></span>
     </div>
     <div class="rrow" data-m="fr"><button class="rgrp" type="button" data-tab="lang-fr">French offers</button>
       <a class="rpill" style="--catc:var(--c-weight)" href="#offer-10"><i>19</i> SlimSana FR</a>
-      <a class="rpill" style="--catc:var(--c-gut)" href="#offer-12"><i>20</i> FloraVitaSana FR</a>
-      <a class="rpill" style="--catc:var(--c-men)" href="#offer-14"><i>21</i> VigorSana FR</a>
-      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-15"><i>22</i> LigneSana FR</a>
-      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-23"><i>23</i> MetaboSana FR</a>
+      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-15"><i>20</i> LigneSana FR</a>
+      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-23"><i>21</i> MetaboSana FR</a>
+      <a class="rpill" style="--catc:var(--c-gut)" href="#offer-12"><i>22</i> FloraVitaSana FR</a>
+      <a class="rpill" style="--catc:var(--c-men)" href="#offer-14"><i>23</i> VigorSana FR</a>
+      <span class="soongrp">Coming soon: <a class="rpill soonpill" href="#fr-soon">GlucoSana FR</a> <a class="rpill soonpill" href="#fr-soon">NeuroSana FR</a> <a class="rpill soonpill" href="#fr-soon">HeroSana FR</a> <a class="rpill soonpill" href="#fr-soon">PeakPeaceSana FR</a></span>
     </div>
   </div>
 </nav>
@@ -1275,31 +1281,33 @@
         <li><a class="ixname" href="#offer-6" style="--catc:var(--c-nerve)"><i>6</i>NerveSana</a><button class="btn small ixcopy" type="button" data-card="offer-6" aria-label="Copy the NerveSana links">Copy links</button></li>
         <li><a class="ixname" href="#offer-7" style="--catc:var(--c-men)"><i>7</i>VigorSana</a><button class="btn small ixcopy" type="button" data-card="offer-7" aria-label="Copy the VigorSana links">Copy links</button></li>
         <li><a class="ixname" href="#offer-11" style="--catc:var(--c-men)"><i>8</i>HeroSana</a><button class="btn small ixcopy" type="button" data-card="offer-11" aria-label="Copy the HeroSana links">Copy links</button></li>
-        <li><a class="ixname" href="#offer-8" style="--catc:var(--c-bundle)"><i>9</i>VitaSana</a><button class="btn small ixcopy" type="button" data-card="offer-8" aria-label="Copy the VitaSana links">Copy links</button></li>
-        <li><a class="ixname" href="#offer-9" style="--catc:var(--c-blood)"><i>10</i>GlucoTrust</a><button class="btn small ixcopy" type="button" data-card="offer-9" aria-label="Copy the GlucoTrust links">Copy links</button></li>
-        <li><a class="ixname" href="#offer-17" style="--catc:var(--c-nerve)"><i>11</i>PeakPeaceSana</a><button class="btn small ixcopy" type="button" data-card="offer-17" aria-label="Copy the PeakPeaceSana links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-17" style="--catc:var(--c-nerve)"><i>9</i>PeakPeaceSana</a><button class="btn small ixcopy" type="button" data-card="offer-17" aria-label="Copy the PeakPeaceSana links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-8" style="--catc:var(--c-bundle)"><i>10</i>VitaSana</a><button class="btn small ixcopy" type="button" data-card="offer-8" aria-label="Copy the VitaSana links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-9" style="--catc:var(--c-blood)"><i>11</i>GlucoTrust</a><button class="btn small ixcopy" type="button" data-card="offer-9" aria-label="Copy the GlucoTrust links">Copy links</button></li>
         </ul>
       </div>
       <div class="mk ixm" data-mk="en">
         <a class="ixhead" href="#lang-en"><b>English</b><span>United States &middot; Canada &middot; United Kingdom &middot; worldwide (outside the EU) from our US fulfillment center</span><i>7 offers <span class="ixarr" aria-hidden="true">&darr;</span></i></a>
         <ul class="ixlist" aria-label="US offers">
-        <li><a class="ixname" href="#offer-13" style="--catc:var(--c-weight)"><i>12</i>KetoSana US</a><button class="btn small ixcopy" type="button" data-card="offer-13" aria-label="Copy the KetoSana US links">Copy links</button></li>
-        <li><a class="ixname" href="#offer-16" style="--catc:var(--c-gut)"><i>13</i>CleanseSana US</a><button class="btn small ixcopy" type="button" data-card="offer-16" aria-label="Copy the CleanseSana US links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-19" style="--catc:var(--c-weight)"><i>12</i>SlimSana US</a><button class="btn small ixcopy" type="button" data-card="offer-19" aria-label="Copy the SlimSana US links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-13" style="--catc:var(--c-weight)"><i>13</i>KetoSana US</a><button class="btn small ixcopy" type="button" data-card="offer-13" aria-label="Copy the KetoSana US links">Copy links</button></li>
         <li><a class="ixname" href="#offer-18" style="--catc:var(--c-weight)"><i>14</i>MetaboSana US</a><button class="btn small ixcopy" type="button" data-card="offer-18" aria-label="Copy the MetaboSana US links">Copy links</button></li>
-        <li><a class="ixname" href="#offer-19" style="--catc:var(--c-weight)"><i>15</i>SlimSana US</a><button class="btn small ixcopy" type="button" data-card="offer-19" aria-label="Copy the SlimSana US links">Copy links</button></li>
-        <li><a class="ixname" href="#offer-20" style="--catc:var(--c-men)"><i>16</i>VigorSana US</a><button class="btn small ixcopy" type="button" data-card="offer-20" aria-label="Copy the VigorSana US links">Copy links</button></li>
-        <li><a class="ixname" href="#offer-21" style="--catc:var(--c-blood)"><i>17</i>GlucoSana US</a><button class="btn small ixcopy" type="button" data-card="offer-21" aria-label="Copy the GlucoSana US links">Copy links</button></li>
-        <li><a class="ixname" href="#offer-22" style="--catc:var(--c-nerve)"><i>18</i>NerveSana US</a><button class="btn small ixcopy" type="button" data-card="offer-22" aria-label="Copy the NerveSana US links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-16" style="--catc:var(--c-gut)"><i>15</i>CleanseSana US</a><button class="btn small ixcopy" type="button" data-card="offer-16" aria-label="Copy the CleanseSana US links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-21" style="--catc:var(--c-blood)"><i>16</i>GlucoSana US</a><button class="btn small ixcopy" type="button" data-card="offer-21" aria-label="Copy the GlucoSana US links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-22" style="--catc:var(--c-nerve)"><i>17</i>NerveSana US</a><button class="btn small ixcopy" type="button" data-card="offer-22" aria-label="Copy the NerveSana US links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-20" style="--catc:var(--c-men)"><i>18</i>VigorSana US</a><button class="btn small ixcopy" type="button" data-card="offer-20" aria-label="Copy the VigorSana US links">Copy links</button></li>
+        <li class="ixsoon"><a href="#us-soon">Coming soon: HeroSana US and PeakPeaceSana US</a></li>
         </ul>
       </div>
       <div class="mk ixm" data-mk="fr">
         <a class="ixhead" href="#lang-fr"><b>French</b><span>France &middot; Belgium &middot; Switzerland &middot; Luxembourg</span><i>5 offers <span class="ixarr" aria-hidden="true">&darr;</span></i></a>
         <ul class="ixlist" aria-label="French offers">
         <li><a class="ixname" href="#offer-10" style="--catc:var(--c-weight)"><i>19</i>SlimSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-10" aria-label="Copy the SlimSana FR links">Copy links</button></li>
-        <li><a class="ixname" href="#offer-12" style="--catc:var(--c-gut)"><i>20</i>FloraVitaSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-12" aria-label="Copy the FloraVitaSana FR links">Copy links</button></li>
-        <li><a class="ixname" href="#offer-14" style="--catc:var(--c-men)"><i>21</i>VigorSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-14" aria-label="Copy the VigorSana FR links">Copy links</button></li>
-        <li><a class="ixname" href="#offer-15" style="--catc:var(--c-weight)"><i>22</i>LigneSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-15" aria-label="Copy the LigneSana FR links">Copy links</button></li>
-        <li><a class="ixname" href="#offer-23" style="--catc:var(--c-weight)"><i>23</i>MetaboSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-23" aria-label="Copy the MetaboSana FR links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-15" style="--catc:var(--c-weight)"><i>20</i>LigneSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-15" aria-label="Copy the LigneSana FR links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-23" style="--catc:var(--c-weight)"><i>21</i>MetaboSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-23" aria-label="Copy the MetaboSana FR links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-12" style="--catc:var(--c-gut)"><i>22</i>FloraVitaSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-12" aria-label="Copy the FloraVitaSana FR links">Copy links</button></li>
+        <li><a class="ixname" href="#offer-14" style="--catc:var(--c-men)"><i>23</i>VigorSana FR</a><button class="btn small ixcopy" type="button" data-card="offer-14" aria-label="Copy the VigorSana FR links">Copy links</button></li>
+        <li class="ixsoon"><a href="#fr-soon">Coming soon: GlucoSana FR, NeuroSana FR, HeroSana FR and PeakPeaceSana FR</a></li>
         </ul>
       </div>
     </div>
@@ -1341,8 +1349,8 @@
         <div class="mxrow" role="row"><div class="mxn2" role="cell"><span class="mxniche" style="--catc:var(--c-blood)">Blood Sugar</span></div><div class="mxp" role="rowheader">GlucoSana</div><div class="mxd" role="cell"><span>Built on the GlucoTrust German playbook: a doctor’s 17-year Glucose Prison story for high-intent buyers 40+ who failed mainstream solutions, with <strong>€176 AOV</strong>.</span></div><div class="mxc" role="cell" data-m="German"><div class="mxl"><a href="#offer-5">GlucoSana</a><em>Doctor credibility · cross-sells into SlimSana and MetaboSana</em></div><button class="btn small mxcopy" type="button" data-card="offer-5">Copy links</button></div><div class="mxc" role="cell" data-m="US"><div class="mxl"><a href="#offer-21">GlucoSana US</a><em>$69–294 checkout · upsells inside your commission</em></div><button class="btn small mxcopy" type="button" data-card="offer-21">Copy links</button></div><div class="mxc mxsoon" role="cell" data-m="French"><span class="mxn">GlucoSana FR</span><em>Coming soon</em></div></div>
         <div class="mxrow" role="row"><div class="mxn2" role="cell"><span class="mxniche" style="--catc:var(--c-nerve)">Nerve Health</span></div><div class="mxp" role="rowheader">NerveSana</div><div class="mxd" role="cell"><span>The Ikaria anomaly hook explains why 90-year-old Greeks have healthier nerves than 40-year-old Germans, backed by 32 peer-reviewed studies. It speaks to <strong>8.3M German neuropathy sufferers</strong>. <strong>€157 AOV</strong> from high-intent buyers 40+.</span></div><div class="mxc" role="cell" data-m="German"><div class="mxl"><a href="#offer-6">NerveSana</a><em>Facebook 40+ audiences convert strongly</em></div><button class="btn small mxcopy" type="button" data-card="offer-6">Copy links</button></div><div class="mxc" role="cell" data-m="US"><div class="mxl"><a href="#offer-22">NerveSana US</a><em>$69–294 checkout · upsells inside your commission</em></div><button class="btn small mxcopy" type="button" data-card="offer-22">Copy links</button></div><div class="mxc mxsoon" role="cell" data-m="French"><span class="mxn">NeuroSana FR</span><em>Coming soon</em></div></div>
         <div class="mxrow" role="row"><div class="mxn2" role="cell"><span class="mxniche" style="--catc:var(--c-men)">Men’s Health</span></div><div class="mxp" role="rowheader">VigorSana</div><div class="mxd" role="cell"><span>A fresh Bio-Energetic Leak angle for men 40+ seeking a private purchase. Four-phase protocol, no blue-pill positioning and <strong>€189 AOV</strong>.</span></div><div class="mxc" role="cell" data-m="German"><div class="mxl"><a href="#offer-7">VigorSana</a><em>Private purchase · fresh angle versus tired T-boosters</em></div><button class="btn small mxcopy" type="button" data-card="offer-7">Copy links</button></div><div class="mxc" role="cell" data-m="US"><div class="mxl"><a href="#offer-20">VigorSana US</a><em>$69–294 checkout · upsells inside your commission</em></div><button class="btn small mxcopy" type="button" data-card="offer-20">Copy links</button></div><div class="mxc" role="cell" data-m="French"><div class="mxl"><a href="#offer-14">VigorSana FR</a><em>€69–294 orders · French upsell chain inside your commission</em></div><button class="btn small mxcopy" type="button" data-card="offer-14">Copy links</button></div></div>
-        <div class="mxrow" role="row"><div class="mxn2" role="cell"><span class="mxniche" style="--catc:var(--c-men)">Men’s Vitality</span></div><div class="mxp" role="rowheader">HeroSana Caliber</div><div class="mxd" role="cell"><span>A new daily gummy for men 25–67, built on EU-authorised nutrient claims, with 2-, 4- or 8-jar options, monthly subscription, from €49 per jar and <strong>€138–392 orders</strong>.</span></div><div class="mxc" role="cell" data-m="German"><div class="mxl"><a href="#offer-11">HeroSana</a><em>New since 13 October 2026 · CPA on request</em></div><button class="btn small mxcopy" type="button" data-card="offer-11">Copy links</button></div><div class="mxc mxnone" role="cell" data-m="US">&mdash;</div><div class="mxc mxnone" role="cell" data-m="French">&mdash;</div></div>
-        <div class="mxrow" role="row"><div class="mxn2" role="cell"><span class="mxniche" style="--catc:var(--c-nerve)">Daily Ritual</span></div><div class="mxp" role="rowheader">PeakPeaceSana</div><div class="mxd" role="cell"><span>A morning-and-evening routine your ad can show in one picture: one-time purchase, <strong>no subscription</strong>, six EU-authorised claims ready to copy and <strong>€139–449 orders</strong>. <strong>Germany, Austria and Switzerland only</strong>.</span></div><div class="mxc" role="cell" data-m="German"><div class="mxl"><a href="#offer-17">PeakPeaceSana</a><em>€1,025.90: the most one buyer can spend through the whole funnel, not a typical order</em></div><button class="btn small mxcopy" type="button" data-card="offer-17">Copy links</button></div><div class="mxc mxnone" role="cell" data-m="US">&mdash;</div><div class="mxc mxnone" role="cell" data-m="French">&mdash;</div></div>
+        <div class="mxrow" role="row"><div class="mxn2" role="cell"><span class="mxniche" style="--catc:var(--c-men)">Men’s Vitality</span></div><div class="mxp" role="rowheader">HeroSana Caliber</div><div class="mxd" role="cell"><span>A new daily gummy for men 25–67, built on EU-authorised nutrient claims, with 2-, 4- or 8-jar options, monthly subscription, from €49 per jar and <strong>€138–392 orders</strong>.</span></div><div class="mxc" role="cell" data-m="German"><div class="mxl"><a href="#offer-11">HeroSana</a><em>New since 13 October 2026 · CPA on request</em></div><button class="btn small mxcopy" type="button" data-card="offer-11">Copy links</button></div><div class="mxc mxsoon" role="cell" data-m="US"><span class="mxn">HeroSana US</span><em>Coming soon</em></div><div class="mxc mxsoon" role="cell" data-m="French"><span class="mxn">HeroSana FR</span><em>Coming soon</em></div></div>
+        <div class="mxrow" role="row"><div class="mxn2" role="cell"><span class="mxniche" style="--catc:var(--c-nerve)">Daily Ritual</span></div><div class="mxp" role="rowheader">PeakPeaceSana</div><div class="mxd" role="cell"><span>A morning-and-evening routine your ad can show in one picture: one-time purchase, <strong>no subscription</strong>, six EU-authorised claims ready to copy and <strong>€139–449 orders</strong>. <strong>Germany, Austria and Switzerland only</strong>.</span></div><div class="mxc" role="cell" data-m="German"><div class="mxl"><a href="#offer-17">PeakPeaceSana</a><em>€1,025.90: the most one buyer can spend through the whole funnel, not a typical order</em></div><button class="btn small mxcopy" type="button" data-card="offer-17">Copy links</button></div><div class="mxc mxsoon" role="cell" data-m="US"><span class="mxn">PeakPeaceSana US</span><em>Coming soon</em></div><div class="mxc mxsoon" role="cell" data-m="French"><span class="mxn">PeakPeaceSana FR</span><em>Coming soon</em></div></div>
         <div class="mxrow" role="row"><div class="mxn2" role="cell"><span class="mxniche" style="--catc:var(--c-bundle)">Wellness System</span></div><div class="mxp" role="rowheader">VitaSana Collection</div><div class="mxd" role="cell"><span><strong>One link sells eight products</strong>. Buyers pick by their biggest pain point, so the cross-sell reads as guidance. <strong>€245+ AOV</strong>, built for list owners and content publishers.</span></div><div class="mxc" role="cell" data-m="German"><div class="mxl"><a href="#offer-8">VitaSana</a><em>Eight products, one commission stream · list and content traffic</em></div><button class="btn small mxcopy" type="button" data-card="offer-8">Copy links</button></div><div class="mxc mxnone" role="cell" data-m="US">&mdash;</div><div class="mxc mxnone" role="cell" data-m="French">&mdash;</div></div>
       </div>
       <p class="mxsrc">Sources: <a href="https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tps00001?lang=EN&amp;geo=DE&amp;geo=AT&amp;geo=CH&amp;geo=LI&amp;geo=LU&amp;geo=FR&amp;geo=BE&amp;sinceTimePeriod=2024" target="_blank" rel="noopener">Eurostat (population, 1 January 2026)</a> · <a href="https://www.census.gov/newsroom/press-releases/2026/population-growth-slows.html" target="_blank" rel="noopener">US Census Bureau (1 July 2025)</a> · <a href="https://www.lebensmittelverband.de/en/media/media-releases?tx_sitep%61ckage_pressreleasedetail%5Baction%5D=detail&amp;tx_sitep%61ckage_pressreleasedetail%5Bcontroller%5D=PressRelease&amp;tx_sitep%61ckage_pressreleasedetail%5Bpressrelease%5D=140724&amp;cHash=05fd9f5e63cd5964c1a2ab8097f30a53" target="_blank" rel="noopener">Lebensmittelverband Deutschland (25 June 2026)</a> · <a href="https://cdn.ikk-classic.de/exporter/16846-pm-ikk-classic-nahrungsergaenzungsmittel.pdf" target="_blank" rel="noopener">Forsa for IKK classic (October 2024)</a> · <a href="https://www.synadiet.org/sante-mentale-numerique-pouvoir-dachat-complements-alimentaires-la-sante-du-quotidien-devient-une-priorite-pour-les-francais/" target="_blank" rel="noopener">Synadiet (12 February 2026)</a> · SuperAds Meta CPM/CPC benchmarks (<a href="https://www.superads.ai/facebook-ads-costs/cpm-cost-per-mille/germany" target="_blank" rel="noopener">Germany</a>, <a href="https://www.superads.ai/facebook-ads-costs/cpm-cost-per-mille/france" target="_blank" rel="noopener">France</a> and <a href="https://www.superads.ai/facebook-ads-costs/cpm-cost-per-mille/united-states" target="_blank" rel="noopener">United States</a>; 13 months to July 2026) · Digistore24 marketplace (our count, 24 November 2026) · <a href="https://www.worlddata.info/languages/german.php" target="_blank" rel="noopener">worlddata.info (accessed 24 November 2026)</a></p>
@@ -1459,7 +1467,6 @@
         </div>
       </div>
     </article>
-
     <!-- 2 · KetoSana -->
     <article data-open="offers/ketosana/" class="card rev" data-cat="weight" id="offer-2" style="--catc:var(--c-weight)">
       <header>
@@ -1518,7 +1525,6 @@
         </div>
       </div>
     </article>
-
     <!-- 3 · MetaboSana -->
     <article data-open="offers/metabosana/" class="card rev" data-cat="weight" id="offer-3" style="--catc:var(--c-weight)">
       <header>
@@ -1577,7 +1583,6 @@
         </div>
       </div>
     </article>
-
     <!-- 4 · CleanseSana -->
     <article data-open="offers/cleansesana/" class="card rev" data-cat="gut" id="offer-4" style="--catc:var(--c-gut)">
       <header>
@@ -1637,7 +1642,6 @@
         </div>
       </div>
     </article>
-
     <!-- 5 · GlucoSana -->
     <article data-open="offers/glucosana/" class="card rev" data-cat="blood" id="offer-5" style="--catc:var(--c-blood)">
       <header>
@@ -1695,7 +1699,6 @@
         </div>
       </div>
     </article>
-
     <!-- 6 · NerveSana -->
     <article data-open="offers/nervesana/" class="card rev" data-cat="nerve" id="offer-6" style="--catc:var(--c-nerve)">
       <header>
@@ -1753,7 +1756,6 @@
         </div>
       </div>
     </article>
-
     <!-- 7 · VigorSana -->
     <article data-open="offers/vigorsana/" class="card rev" data-cat="men" id="offer-7" style="--catc:var(--c-men)">
       <header>
@@ -1812,7 +1814,6 @@
         </div>
       </div>
     </article>
-
     <!-- 8 · HeroSana Caliber (id offer-11) -->
     <article data-open="#links-offer-11" class="card rev" data-cat="men" id="offer-11" style="--catc:var(--c-men)">
       <header>
@@ -1862,107 +1863,10 @@
         </div>
       </div>
     </article>
-
-    <!-- 9 · VitaSana Collection (id offer-8) -->
-    <article data-open="offers/vitasana-collection/" class="card rev" data-cat="bundle" id="offer-8" style="--catc:var(--c-bundle)">
-      <header>
-        <div class="rank">9</div>
-        <div class="hgroup">
-          <div class="eyebrow2"><b>VitaSana Collection</b> &middot; VIP Wellness System &middot; 8 Products &middot; German-language funnel</div>
-          <h3><a class="h3a" href="offers/vitasana-collection/" target="_blank" rel="noopener">VitaSana Collection &mdash; The Self-Selecting Funnel That Turns One Sale Into &euro;245+ AOV Automatically</a></h3>
-          <p class="subhead">Buyers pick their next transformation by their biggest pain point, and you earn 65&ndash;75% across the whole VIP Wellness System.</p>
-        </div>
-        <img class="bottle wide" width="1053" height="320" src="img/vitasana-collection.png" alt="VitaSana Collection bottle" loading="lazy" onerror="this.style.display='none'">
-        <span class="badge">Lifetime-Customer Machine</span>
-      </header>
-      <div class="kpis">
-        <div class="kpi"><b class="na">On request</b><span>EPC &middot; ask Stefan</span></div>
-        <div class="kpi"><b>&euro;245+</b><span>AOV</span></div>
-        <div class="kpi"><b>65&ndash;75%</b><span>RevShare, whole system</span></div>
-        <div class="kpi"><b>&euro;120&ndash;150</b><span>CPA &middot; proven volume</span></div>
-        <div class="kpi"><b>8</b><span>Products, one funnel</span></div>
-      </div>
-      <div class="body">
-        <p class="pitch">The complete <strong>&ldquo;clinic protocol&rdquo; VIP Wellness System</strong>: SlimSana, MetaboSana, CleanseSana, CurcumaSana, KetoSana, GlucoSana, NerveSana and VigorSana in one self-selecting funnel. <strong>One doctor. One system. Total consistency.</strong> German buyers have already tried single supplements and random solutions &mdash; this one sells them a protocol instead. Buyers choose their next transformation by their own biggest pain point, so the cross-sell reads as personalized guidance rather than an upsell stack.</p>
-        <ul class="hooks">
-          <li><b>8</b> products, one commission stream</li>
-          <li>One link sells the whole portfolio</li>
-          <li>Built for list owners &amp; content traffic</li>
-        </ul>
-        <div class="aud">
-          <div><span>Geo</span><b>Germany, Austria, Switzerland, Liechtenstein, Luxembourg + German speakers across the EU</b></div>
-          <div><span>Segment</span><b>Men &amp; women 30+, multi-symptom health buyers</b></div>
-        </div>
-        <div class="linkrows" id="links-offer-8">
-          <div class="lrow"><div class="tag">PDP page</div><div class="url" data-link="https://vitasanacollection.com/8-products-pdp?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">DTC page</div><div class="url" data-link="https://vitasanacollection.com/8-products-dtc?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-        </div>
-        <p class="fmtline" style="border-left-color:var(--c-bundle);margin:12px 0 4px;font-size:13.5px"><b>New funnel address since 4 September 2026.</b> The PDP and DTC rows above are the current promo links for VitaSana Collection. If you still run an older VitaSana link from before the move, replace it &mdash; the previous address no longer resolves. Commission, tracking and assets are unchanged.</p>
-        <div class="resources">
-          <a class="offerpage" href="offers/vitasana-collection/" target="_blank" rel="noopener">Full VitaSana Collection offer page on this hub →</a>
-          <a class="bottles" href="https://drive.google.com/drive/folders/1S-xms2kBLQysKuj_t_GiMwxc1UpDq9g7" target="_blank" rel="noopener">VitaSana Collection Bottle Mockups ↗</a>
-          <a class="altpage" href="https://vitasanacollection.com/vitasana-collections-affiliate-page-ds24" target="_blank" rel="noopener">VitaSana Collection affiliate page on our product site ↗</a>
-        </div>
-        <div class="cardfoot">
-          <span class="note">Email lists: only possible with our prior written permission &mdash; then every send can hit a different pain point.</span>
-          <button class="btn small copyall" type="button">Copy this offer's links</button>
-        </div>
-      </div>
-    </article>
-
-    <!-- 10 · GlucoTrust German (id offer-9) -->
-    <article data-open="offers/glucotrust-german/" class="card flagship rev" data-cat="blood" id="offer-9" style="--catc:var(--c-blood)">
-      <header>
-        <div class="rank">10</div>
-        <div class="hgroup">
-          <div class="eyebrow2"><b>GlucoTrust German</b> &middot; Blood Sugar &middot; Flagship &middot; German-language funnel</div>
-          <h3><a class="h3a" href="offers/glucotrust-german/" target="_blank" rel="noopener">GlucoTrust &mdash; Clickbank&rsquo;s All-Time Best Blood-Sugar Offer &mdash; Localized for 100M+ German Speakers</a></h3>
-          <p class="subhead">The offer this whole portfolio was built on, running in German on Digistore24 &mdash; four funnel formats and a swipe library that keeps getting refreshed.</p>
-        </div>
-        <img class="bottle" width="316" height="320" src="img/glucotrust-german.png" alt="GlucoTrust German bottle" loading="lazy" onerror="this.style.display='none'">
-        <span class="badge">&#127942; All-Time Best Blood-Sugar Offer</span>
-      </header>
-      <div class="kpis">
-        <div class="kpi"><b class="na">On request</b><span>EPC &middot; ask Stefan</span></div>
-        <div class="kpi"><b>€249</b><span>AOV · ≈ $272</span></div>
-        <div class="kpi"><b>4</b><span>Funnel formats</span></div>
-        <div class="kpi"><b>65&ndash;75%</b><span>RevShare</span></div>
-        <div class="kpi"><b>&euro;120&ndash;150</b><span>CPA &middot; $140&ndash;180</span></div>
-      </div>
-      <div class="body">
-        <p class="pitch">The offer that built this portfolio: <strong>the all-time best performing blood-sugar offer on Clickbank, now localized in German on Digistore24</strong>. Multiple funnel formats &mdash; VSL (plus a variant that shows the 1-, 3- and 6-bottle options from the first second), PDP (text sales page) and DTC page &mdash; continuously updated swipes, and years of optimization behind every page.</p>
-        <ul class="hooks">
-          <li>Multiple funnel formats + live swipe library</li>
-          <li>Proven internationally, still fresh in German-speaking Europe</li>
-          <li>Pick the funnel that fits your traffic</li>
-        </ul>
-        <div class="aud">
-          <div><span>Geo</span><b>EU-wide + Switzerland, Liechtenstein, Norway, Iceland &middot; German language</b></div>
-          <div><span>Segment</span><b>Men &amp; women 40+, blood sugar &amp; weight</b></div>
-        </div>
-        <div class="linkrows" id="links-offer-9">
-          <div class="lrow"><div class="tag">PDP page</div><div class="url" data-link="https://myvitalletter.com/tsl-ds24-irl-0?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">VSL page</div><div class="url" data-link="https://myvitalletter.com/vsl-ds24-irl-0?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">VSL page<span class="sub">Buy boxes visible from the start</span></div><div class="url" data-link="https://myvitalletter.com/vsl-bb-ds24-irl-0?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">DTC 1&middot;3&middot;6</div><div class="url" data-link="https://myvitalletter.com/glucotrust-bb-ds24-irl-0?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-        </div>
-        <div class="resources">
-          <a class="offerpage" href="offers/glucotrust-german/" target="_blank" rel="noopener">Full GlucoTrust German offer page on this hub &rarr;</a>
-          <a class="bottles" href="https://drive.google.com/drive/folders/1GA_hCfEvKGElmozhWWyYgOUY5EH370Ij" target="_blank" rel="noopener">GlucoTrust Bottle Mockups ↗</a>
-          <a class="assets" href="https://drive.google.com/drive/folders/1GMEaoI6qlP6RWRkgIXc_z_IFSZJEu9KH" target="_blank" rel="noopener">Affiliate Assets: Angles, Buyer Psychographics, Bridge-Page Example, Copy Research, Sales by Country</a>
-          <a class="altpage" href="https://myvitalletter.com/affiliates-ds24-irl" target="_blank" rel="noopener">Email swipes (sending needs our prior written permission) + all current links &#8599;</a>
-          <a class="mkt-verify" href="https://www.digistore24-app.com/product/600901" target="_blank" rel="noopener">Verify stats in the Digistore24 marketplace &uarr;</a>
-        </div>
-        <div class="cardfoot">
-          <span class="note">2-bottle page variants are in preparation &mdash; the 1&middot;3&middot;6 set is live now.</span>
-        </div>
-      </div>
-    </article>
-
-    <!-- 11 · PeakPeaceSana Daily Ritual (id offer-17) -->
+    <!-- 9 · PeakPeaceSana Daily Ritual (id offer-17) -->
     <article data-open="https://peakpeacesana.com/affiliate-page" class="card rev" data-cat="nerve" id="offer-17" style="--catc:var(--c-nerve)">
       <header>
-        <div class="rank">11</div>
+        <div class="rank">9</div>
         <div class="hgroup">
           <div class="eyebrow2"><b>PeakPeaceSana Daily Ritual</b> &middot; Two capsules a day &middot; German-language funnel</div>
           <h3><a class="h3a" href="https://peakpeacesana.com/affiliate-page" target="_blank" rel="noopener">PeakPeaceSana Daily Ritual &mdash; CogniPeakSana in the Morning, CogniPeaceSana in the Evening</a></h3>
@@ -2009,6 +1913,100 @@
         </div>
       </div>
     </article>
+    <!-- 10 · VitaSana Collection (id offer-8) -->
+    <article data-open="offers/vitasana-collection/" class="card rev" data-cat="bundle" id="offer-8" style="--catc:var(--c-bundle)">
+      <header>
+        <div class="rank">10</div>
+        <div class="hgroup">
+          <div class="eyebrow2"><b>VitaSana Collection</b> &middot; VIP Wellness System &middot; 8 Products &middot; German-language funnel</div>
+          <h3><a class="h3a" href="offers/vitasana-collection/" target="_blank" rel="noopener">VitaSana Collection &mdash; The Self-Selecting Funnel That Turns One Sale Into &euro;245+ AOV Automatically</a></h3>
+          <p class="subhead">Buyers pick their next transformation by their biggest pain point, and you earn 65&ndash;75% across the whole VIP Wellness System.</p>
+        </div>
+        <img class="bottle wide" width="1053" height="320" src="img/vitasana-collection.png" alt="VitaSana Collection bottle" loading="lazy" onerror="this.style.display='none'">
+        <span class="badge">Lifetime-Customer Machine</span>
+      </header>
+      <div class="kpis">
+        <div class="kpi"><b class="na">On request</b><span>EPC &middot; ask Stefan</span></div>
+        <div class="kpi"><b>&euro;245+</b><span>AOV</span></div>
+        <div class="kpi"><b>65&ndash;75%</b><span>RevShare, whole system</span></div>
+        <div class="kpi"><b>&euro;120&ndash;150</b><span>CPA &middot; proven volume</span></div>
+        <div class="kpi"><b>8</b><span>Products, one funnel</span></div>
+      </div>
+      <div class="body">
+        <p class="pitch">The complete <strong>&ldquo;clinic protocol&rdquo; VIP Wellness System</strong>: SlimSana, MetaboSana, CleanseSana, CurcumaSana, KetoSana, GlucoSana, NerveSana and VigorSana in one self-selecting funnel. <strong>One doctor. One system. Total consistency.</strong> German buyers have already tried single supplements and random solutions &mdash; this one sells them a protocol instead. Buyers choose their next transformation by their own biggest pain point, so the cross-sell reads as personalized guidance rather than an upsell stack.</p>
+        <ul class="hooks">
+          <li><b>8</b> products, one commission stream</li>
+          <li>One link sells the whole portfolio</li>
+          <li>Built for list owners &amp; content traffic</li>
+        </ul>
+        <div class="aud">
+          <div><span>Geo</span><b>Germany, Austria, Switzerland, Liechtenstein, Luxembourg + German speakers across the EU</b></div>
+          <div><span>Segment</span><b>Men &amp; women 30+, multi-symptom health buyers</b></div>
+        </div>
+        <div class="linkrows" id="links-offer-8">
+          <div class="lrow"><div class="tag">PDP page</div><div class="url" data-link="https://vitasanacollection.com/8-products-pdp?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">DTC page</div><div class="url" data-link="https://vitasanacollection.com/8-products-dtc?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+        </div>
+        <p class="fmtline" style="border-left-color:var(--c-bundle);margin:12px 0 4px;font-size:13.5px"><b>New funnel address since 4 September 2026.</b> The PDP and DTC rows above are the current promo links for VitaSana Collection. If you still run an older VitaSana link from before the move, replace it &mdash; the previous address no longer resolves. Commission, tracking and assets are unchanged.</p>
+        <div class="resources">
+          <a class="offerpage" href="offers/vitasana-collection/" target="_blank" rel="noopener">Full VitaSana Collection offer page on this hub →</a>
+          <a class="bottles" href="https://drive.google.com/drive/folders/1S-xms2kBLQysKuj_t_GiMwxc1UpDq9g7" target="_blank" rel="noopener">VitaSana Collection Bottle Mockups ↗</a>
+          <a class="altpage" href="https://vitasanacollection.com/vitasana-collections-affiliate-page-ds24" target="_blank" rel="noopener">VitaSana Collection affiliate page on our product site ↗</a>
+        </div>
+        <div class="cardfoot">
+          <span class="note">Email lists: only possible with our prior written permission &mdash; then every send can hit a different pain point.</span>
+          <button class="btn small copyall" type="button">Copy this offer's links</button>
+        </div>
+      </div>
+    </article>
+    <!-- 11 · GlucoTrust German (id offer-9) -->
+    <article data-open="offers/glucotrust-german/" class="card flagship rev" data-cat="blood" id="offer-9" style="--catc:var(--c-blood)">
+      <header>
+        <div class="rank">11</div>
+        <div class="hgroup">
+          <div class="eyebrow2"><b>GlucoTrust German</b> &middot; Blood Sugar &middot; Flagship &middot; German-language funnel</div>
+          <h3><a class="h3a" href="offers/glucotrust-german/" target="_blank" rel="noopener">GlucoTrust &mdash; Clickbank&rsquo;s All-Time Best Blood-Sugar Offer &mdash; Localized for 100M+ German Speakers</a></h3>
+          <p class="subhead">The offer this whole portfolio was built on, running in German on Digistore24 &mdash; four funnel formats and a swipe library that keeps getting refreshed.</p>
+        </div>
+        <img class="bottle" width="316" height="320" src="img/glucotrust-german.png" alt="GlucoTrust German bottle" loading="lazy" onerror="this.style.display='none'">
+        <span class="badge">&#127942; All-Time Best Blood-Sugar Offer</span>
+      </header>
+      <div class="kpis">
+        <div class="kpi"><b class="na">On request</b><span>EPC &middot; ask Stefan</span></div>
+        <div class="kpi"><b>€249</b><span>AOV · ≈ $272</span></div>
+        <div class="kpi"><b>4</b><span>Funnel formats</span></div>
+        <div class="kpi"><b>65&ndash;75%</b><span>RevShare</span></div>
+        <div class="kpi"><b>&euro;120&ndash;150</b><span>CPA &middot; $140&ndash;180</span></div>
+      </div>
+      <div class="body">
+        <p class="pitch">The offer that built this portfolio: <strong>the all-time best performing blood-sugar offer on Clickbank, now localized in German on Digistore24</strong>. Multiple funnel formats &mdash; VSL (plus a variant that shows the 1-, 3- and 6-bottle options from the first second), PDP (text sales page) and DTC page &mdash; continuously updated swipes, and years of optimization behind every page.</p>
+        <ul class="hooks">
+          <li>Multiple funnel formats + live swipe library</li>
+          <li>Proven internationally, still fresh in German-speaking Europe</li>
+          <li>Pick the funnel that fits your traffic</li>
+        </ul>
+        <div class="aud">
+          <div><span>Geo</span><b>EU-wide + Switzerland, Liechtenstein, Norway, Iceland &middot; German language</b></div>
+          <div><span>Segment</span><b>Men &amp; women 40+, blood sugar &amp; weight</b></div>
+        </div>
+        <div class="linkrows" id="links-offer-9">
+          <div class="lrow"><div class="tag">PDP page</div><div class="url" data-link="https://myvitalletter.com/tsl-ds24-irl-0?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">VSL page</div><div class="url" data-link="https://myvitalletter.com/vsl-ds24-irl-0?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">VSL page<span class="sub">Buy boxes visible from the start</span></div><div class="url" data-link="https://myvitalletter.com/vsl-bb-ds24-irl-0?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">DTC 1&middot;3&middot;6</div><div class="url" data-link="https://myvitalletter.com/glucotrust-bb-ds24-irl-0?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+        </div>
+        <div class="resources">
+          <a class="offerpage" href="offers/glucotrust-german/" target="_blank" rel="noopener">Full GlucoTrust German offer page on this hub &rarr;</a>
+          <a class="bottles" href="https://drive.google.com/drive/folders/1GA_hCfEvKGElmozhWWyYgOUY5EH370Ij" target="_blank" rel="noopener">GlucoTrust Bottle Mockups ↗</a>
+          <a class="assets" href="https://drive.google.com/drive/folders/1GMEaoI6qlP6RWRkgIXc_z_IFSZJEu9KH" target="_blank" rel="noopener">Affiliate Assets: Angles, Buyer Psychographics, Bridge-Page Example, Copy Research, Sales by Country</a>
+          <a class="altpage" href="https://myvitalletter.com/affiliates-ds24-irl" target="_blank" rel="noopener">Email swipes (sending needs our prior written permission) + all current links &#8599;</a>
+          <a class="mkt-verify" href="https://www.digistore24-app.com/product/600901" target="_blank" rel="noopener">Verify stats in the Digistore24 marketplace &uarr;</a>
+        </div>
+        <div class="cardfoot">
+          <span class="note">2-bottle page variants are in preparation &mdash; the 1&middot;3&middot;6 set is live now.</span>
+        </div>
+      </div>
+    </article>
   </div>
   </section>
 
@@ -2019,10 +2017,63 @@
       <p>The United States and Canada first &mdash; and the rest of the world outside the EU, because English-language orders ship from our US fulfillment center. The checkout charges in US dollars. KetoSana and CleanseSana are the first English offers; more of the product family follows.</p>
     </div>
   <div class="cards">
-    <!-- 15 · KetoSana US (id offer-13) -->
-    <article data-open="https://myketosana.com/en/ketosana-affiliate-page-ds24" class="card rev" data-cat="weight" id="offer-13" style="--catc:var(--c-weight)">
+    <!-- 12 · SlimSana US (id offer-19) -->
+    <article data-open="https://myslimsana.com/en/slimsana-affiliate-page-ds24" class="card rev" data-cat="weight" id="offer-19" style="--catc:var(--c-weight)">
       <header>
         <div class="rank">12</div>
+        <div class="hgroup">
+          <div class="eyebrow2"><b>SlimSana US</b> &middot; Weight Management &middot; English-language funnel &middot; United States, Canada, United Kingdom, worldwide (outside the EU)</div>
+          <h3><a class="h3a" href="https://myslimsana.com/en/slimsana-affiliate-page-ds24" target="_blank" rel="noopener">SlimSana &mdash; Our Weight-Management Offer, Now in English &mdash; Checkout in US Dollars</a></h3>
+          <p class="subhead">The US edition of SlimSana: the same doctor, sales pages in US English, a 60-day money-back guarantee &mdash; and orders shipped from our US fulfillment center.</p>
+        </div>
+        <img class="bottle" width="160" height="320" src="img/slimsana-us.png" alt="SlimSana bottle, English label" loading="lazy" onerror="this.style.display='none'">
+        <span class="badge green">New Market &middot; English</span>
+      </header>
+      <div class="kpis">
+        <div class="kpi"><b class="na">Very promising</b><span>New-market edition &middot; no public stats yet &middot; EPC: ask Stefan</span></div>
+        <div class="kpi"><b>$69&ndash;294</b><span>Order &middot; 1&ndash;6 bottles</span></div>
+        <div class="kpi"><b>65&ndash;75%</b><span>RevShare</span></div>
+        <div class="kpi"><b class="na">On request</b><span>CPA &middot; for this offer</span></div>
+        <div class="kpi"><b>35+</b><span>Women &amp; Men</span></div>
+      </div>
+      <div class="body">
+        <p class="pitch"><strong>A weight management offer with a real doctor out front</strong> &mdash; now for English-language buyers. A Harvard-trained, genuinely well-known doctor &mdash; 17+ years in US practice, featured on ABC, NBC, FOX &mdash; explains the hidden biochemical &ldquo;switch&rdquo; he sees behind stalled progress, and the daily capsule routine built around it. Checkout in US dollars, orders shipped from our US fulfillment center, 60-day money-back guarantee.</p>
+        <ul class="hooks">
+          <li>Checkout in <b>US dollars</b> &mdash; $69 to $294</li>
+          <li>Upsells SlimSana, MetaboSana, CleanseSana and CurcumaSana &mdash; all inside your commission</li>
+          <li>PDP and DTC page, each in 1&middot;3&middot;6 and 2&middot;3&middot;6</li>
+        </ul>
+        <div class="aud">
+          <div><span>Geo</span><b>United States and Canada first &middot; English-language traffic in the United Kingdom and worldwide (outside the EU) from our US fulfillment center</b></div>
+          <div><span>Segment</span><b>Women &amp; men 35+ &middot; weight management</b></div>
+        </div>
+        <div class="linkrows" id="links-offer-19">
+          <div class="lrow"><div class="tag">PDP 1&middot;3&middot;6</div><div class="url" data-link="https://myslimsana.com/en/slimsana-pdp-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">PDP 2&middot;3&middot;6</div><div class="url" data-link="https://myslimsana.com/en/slimsana-pdp-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">DTC 1&middot;3&middot;6</div><div class="url" data-link="https://myslimsana.com/en/slimsana-dtc-bb-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">DTC 2&middot;3&middot;6</div><div class="url" data-link="https://myslimsana.com/en/slimsana-dtc-bb-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+        </div>
+        <div class="ckgroup" aria-label="SlimSana US: direct checkout links">
+          <div class="ckhead">Direct checkout links<span>Digistore24 order form, one link per bottle option</span></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">1 bottle</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780334?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">2 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780337?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">3 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780335?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">6 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780336?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+        </div>
+        <p class="fmtline" style="border-left-color:var(--c-weight);margin:12px 0 4px;font-size:13.5px"><b>Read this before you scale.</b> This offer is for English-speaking traffic. For German-speaking traffic use the German <a href="#offer-1" style="text-decoration:underline"><b>SlimSana</b></a> (#1) offer; for French-speaking traffic use <a href="#offer-10" style="text-decoration:underline"><b>SlimSana FR</b></a> (#19). The VSL goes on this card as soon as its English video is live. Present SlimSana as a dietary supplement: no disease, cure or treatment claims (this includes diabetes, blood sugar and medication claims), no specific weight-loss results (no pounds, no time frames, no before-and-after claims), no comparison with prescription drugs or weight-loss injections, and disclose your affiliation the FTC way. It is the US edition of SlimSana; <b>ask Stefan for its current EPC</b>.</p>
+        <div class="resources">
+          <a class="offerpage" href="https://myslimsana.com/en/slimsana-affiliate-page-ds24" target="_blank" rel="noopener">SlimSana US Affiliate Page ↗</a>
+          <a class="bottles" href="https://drive.google.com/drive/folders/1zpPaOJ81XwzhzrboIVlWp9PezOOpGdQZ" target="_blank" rel="noopener">SlimSana US Bottle Mockups ↗</a>
+        </div>
+        <div class="cardfoot">
+          <button class="btn small copyall" type="button">Copy this offer's links</button>
+        </div>
+      </div>
+    </article>
+    <!-- 13 · KetoSana US (id offer-13) -->
+    <article data-open="https://myketosana.com/en/ketosana-affiliate-page-ds24" class="card rev" data-cat="weight" id="offer-13" style="--catc:var(--c-weight)">
+      <header>
+        <div class="rank">13</div>
         <div class="hgroup">
           <div class="eyebrow2"><b>KetoSana US</b> &middot; Keto Weight Loss &middot; English-language funnel &middot; United States, Canada, United Kingdom, worldwide (outside the EU)</div>
           <h3><a class="h3a" href="https://myketosana.com/en/ketosana-affiliate-page-ds24" target="_blank" rel="noopener">KetoSana &mdash; Our Best-Selling Offer, Now in English &mdash; Checkout in US Dollars</a></h3>
@@ -2072,62 +2123,7 @@
         </div>
       </div>
     </article>
-
-    <!-- 16 · CleanseSana US (id offer-16) -->
-    <article data-open="https://mycleansesana.com/en/cleansesana-affiliate-page-ds24" class="card rev" data-cat="gut" id="offer-16" style="--catc:var(--c-gut)">
-      <header>
-        <div class="rank">13</div>
-        <div class="hgroup">
-          <div class="eyebrow2"><b>CleanseSana US</b> &middot; Gut Health &middot; English-language funnel &middot; United States, Canada, United Kingdom, worldwide (outside the EU)</div>
-          <h3><a class="h3a" href="https://mycleansesana.com/en/cleansesana-affiliate-page-ds24" target="_blank" rel="noopener">CleanseSana &mdash; Our Gut-Health Offer, Now in English &mdash; Checkout in US Dollars</a></h3>
-          <p class="subhead">The US edition of CleanseSana: the same doctor, sales pages in US English, a 60-day money-back guarantee &mdash; and orders shipped from our US fulfillment center.</p>
-        </div>
-        <img class="bottle" width="160" height="320" src="img/cleansesana-us.png" alt="CleanseSana bottle, English label" loading="lazy" onerror="this.style.display='none'">
-        <span class="badge green">New Market &middot; English</span>
-      </header>
-      <div class="kpis">
-        <div class="kpi"><b class="na">Very promising</b><span>New-market edition &middot; no public stats yet &middot; EPC: ask Stefan</span></div>
-        <div class="kpi"><b>$69&ndash;234</b><span>Order &middot; 1&ndash;6 bottles</span></div>
-        <div class="kpi"><b>65&ndash;75%</b><span>RevShare</span></div>
-        <div class="kpi"><b class="na">On request</b><span>CPA &middot; for this offer</span></div>
-        <div class="kpi"><b>35+</b><span>Women &amp; Men</span></div>
-      </div>
-      <div class="body">
-        <p class="pitch"><strong>A gut-health offer with a real doctor out front</strong> &mdash; now for English-language buyers. A Harvard-trained, genuinely well-known doctor &mdash; 17+ years in US practice, featured on ABC, NBC, FOX &mdash; explains the &ldquo;Destructive Backlog Phenomenon&rdquo; and the 4-phase formula built around it. Checkout in US dollars, orders shipped from our US fulfillment center, 60-day money-back guarantee.</p>
-        <ul class="hooks">
-          <li>Checkout in <b>US dollars</b> &mdash; $69 to $234</li>
-          <li>Upsells CleanseSana, SlimSana, MetaboSana and CurcumaSana &mdash; all inside your commission</li>
-          <li>PDP and DTC page, each in 1&middot;3&middot;6 and 2&middot;3&middot;6</li>
-        </ul>
-        <div class="aud">
-          <div><span>Geo</span><b>United States and Canada first &middot; English-language traffic in the United Kingdom and worldwide (outside the EU) from our US fulfillment center</b></div>
-          <div><span>Segment</span><b>Men &amp; women 35+ &middot; digestion and gut comfort</b></div>
-        </div>
-        <div class="linkrows" id="links-offer-16">
-          <div class="lrow"><div class="tag">PDP 1&middot;3&middot;6</div><div class="url" data-link="https://mycleansesana.com/en/cleansesana-pdp-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">PDP 2&middot;3&middot;6</div><div class="url" data-link="https://mycleansesana.com/en/cleansesana-pdp-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">DTC 1&middot;3&middot;6</div><div class="url" data-link="https://mycleansesana.com/en/cleansesana-dtc-bb-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">DTC 2&middot;3&middot;6</div><div class="url" data-link="https://mycleansesana.com/en/cleansesana-dtc-bb-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-        </div>
-        <div class="ckgroup" aria-label="CleanseSana US: direct checkout links">
-          <div class="ckhead">Direct checkout links<span>Digistore24 order form, one link per bottle option</span></div>
-          <div class="lrow"><div class="tag">Checkout<span class="sub">1 bottle</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/765035?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">Checkout<span class="sub">2 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/765038?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">Checkout<span class="sub">3 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/765036?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">Checkout<span class="sub">6 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/765037?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-        </div>
-        <p class="fmtline" style="border-left-color:var(--c-gut);margin:12px 0 4px;font-size:13.5px"><b>Read this before you scale.</b> This offer is for English-speaking traffic. For German-speaking traffic use the German <a href="#offer-4" style="text-decoration:underline"><b>CleanseSana</b></a> (#4) offer; for French-speaking traffic use <a href="#offer-12" style="text-decoration:underline"><b>FloraVitaSana FR</b></a> (#20). The VSL goes on this card as soon as its English video is live. Present CleanseSana as a dietary supplement for gut health and digestive comfort: no disease, cure or treatment claims, no weight-loss promises, no promise to detox or cleanse the body, and disclose your affiliation the FTC way. It is the US edition of CleanseSana; <b>ask Stefan for its current EPC</b>.</p>
-        <div class="resources">
-          <a class="offerpage" href="https://mycleansesana.com/en/cleansesana-affiliate-page-ds24" target="_blank" rel="noopener">CleanseSana US Affiliate Page ↗</a>
-          <a class="bottles" href="https://drive.google.com/drive/folders/1nNzGAZ-Hegb8r9TdBY8l6GL5lRkI9gXj" target="_blank" rel="noopener">CleanseSana US Bottle Mockups ↗</a>
-        </div>
-        <div class="cardfoot">
-          <button class="btn small copyall" type="button">Copy this offer's links</button>
-        </div>
-      </div>
-    </article>
-
-    <!-- 18 · MetaboSana US (id offer-18) -->
+    <!-- 14 · MetaboSana US (id offer-18) -->
     <article data-open="https://metabosana.com/en/metabosana-affiliate-page-ds24-5952" class="card rev" data-cat="weight" id="offer-18" style="--catc:var(--c-weight)">
       <header>
         <div class="rank">14</div>
@@ -2180,119 +2176,63 @@
         </div>
       </div>
     </article>
-
-    <!-- 19 · SlimSana US (id offer-19) -->
-    <article data-open="https://myslimsana.com/en/slimsana-affiliate-page-ds24" class="card rev" data-cat="weight" id="offer-19" style="--catc:var(--c-weight)">
+    <!-- 15 · CleanseSana US (id offer-16) -->
+    <article data-open="https://mycleansesana.com/en/cleansesana-affiliate-page-ds24" class="card rev" data-cat="gut" id="offer-16" style="--catc:var(--c-gut)">
       <header>
         <div class="rank">15</div>
         <div class="hgroup">
-          <div class="eyebrow2"><b>SlimSana US</b> &middot; Weight Management &middot; English-language funnel &middot; United States, Canada, United Kingdom, worldwide (outside the EU)</div>
-          <h3><a class="h3a" href="https://myslimsana.com/en/slimsana-affiliate-page-ds24" target="_blank" rel="noopener">SlimSana &mdash; Our Weight-Management Offer, Now in English &mdash; Checkout in US Dollars</a></h3>
-          <p class="subhead">The US edition of SlimSana: the same doctor, sales pages in US English, a 60-day money-back guarantee &mdash; and orders shipped from our US fulfillment center.</p>
+          <div class="eyebrow2"><b>CleanseSana US</b> &middot; Gut Health &middot; English-language funnel &middot; United States, Canada, United Kingdom, worldwide (outside the EU)</div>
+          <h3><a class="h3a" href="https://mycleansesana.com/en/cleansesana-affiliate-page-ds24" target="_blank" rel="noopener">CleanseSana &mdash; Our Gut-Health Offer, Now in English &mdash; Checkout in US Dollars</a></h3>
+          <p class="subhead">The US edition of CleanseSana: the same doctor, sales pages in US English, a 60-day money-back guarantee &mdash; and orders shipped from our US fulfillment center.</p>
         </div>
-        <img class="bottle" width="160" height="320" src="img/slimsana-us.png" alt="SlimSana bottle, English label" loading="lazy" onerror="this.style.display='none'">
+        <img class="bottle" width="160" height="320" src="img/cleansesana-us.png" alt="CleanseSana bottle, English label" loading="lazy" onerror="this.style.display='none'">
         <span class="badge green">New Market &middot; English</span>
       </header>
       <div class="kpis">
         <div class="kpi"><b class="na">Very promising</b><span>New-market edition &middot; no public stats yet &middot; EPC: ask Stefan</span></div>
-        <div class="kpi"><b>$69&ndash;294</b><span>Order &middot; 1&ndash;6 bottles</span></div>
+        <div class="kpi"><b>$69&ndash;234</b><span>Order &middot; 1&ndash;6 bottles</span></div>
         <div class="kpi"><b>65&ndash;75%</b><span>RevShare</span></div>
         <div class="kpi"><b class="na">On request</b><span>CPA &middot; for this offer</span></div>
         <div class="kpi"><b>35+</b><span>Women &amp; Men</span></div>
       </div>
       <div class="body">
-        <p class="pitch"><strong>A weight management offer with a real doctor out front</strong> &mdash; now for English-language buyers. A Harvard-trained, genuinely well-known doctor &mdash; 17+ years in US practice, featured on ABC, NBC, FOX &mdash; explains the hidden biochemical &ldquo;switch&rdquo; he sees behind stalled progress, and the daily capsule routine built around it. Checkout in US dollars, orders shipped from our US fulfillment center, 60-day money-back guarantee.</p>
+        <p class="pitch"><strong>A gut-health offer with a real doctor out front</strong> &mdash; now for English-language buyers. A Harvard-trained, genuinely well-known doctor &mdash; 17+ years in US practice, featured on ABC, NBC, FOX &mdash; explains the &ldquo;Destructive Backlog Phenomenon&rdquo; and the 4-phase formula built around it. Checkout in US dollars, orders shipped from our US fulfillment center, 60-day money-back guarantee.</p>
         <ul class="hooks">
-          <li>Checkout in <b>US dollars</b> &mdash; $69 to $294</li>
-          <li>Upsells SlimSana, MetaboSana, CleanseSana and CurcumaSana &mdash; all inside your commission</li>
+          <li>Checkout in <b>US dollars</b> &mdash; $69 to $234</li>
+          <li>Upsells CleanseSana, SlimSana, MetaboSana and CurcumaSana &mdash; all inside your commission</li>
           <li>PDP and DTC page, each in 1&middot;3&middot;6 and 2&middot;3&middot;6</li>
         </ul>
         <div class="aud">
           <div><span>Geo</span><b>United States and Canada first &middot; English-language traffic in the United Kingdom and worldwide (outside the EU) from our US fulfillment center</b></div>
-          <div><span>Segment</span><b>Women &amp; men 35+ &middot; weight management</b></div>
+          <div><span>Segment</span><b>Men &amp; women 35+ &middot; digestion and gut comfort</b></div>
         </div>
-        <div class="linkrows" id="links-offer-19">
-          <div class="lrow"><div class="tag">PDP 1&middot;3&middot;6</div><div class="url" data-link="https://myslimsana.com/en/slimsana-pdp-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">PDP 2&middot;3&middot;6</div><div class="url" data-link="https://myslimsana.com/en/slimsana-pdp-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">DTC 1&middot;3&middot;6</div><div class="url" data-link="https://myslimsana.com/en/slimsana-dtc-bb-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">DTC 2&middot;3&middot;6</div><div class="url" data-link="https://myslimsana.com/en/slimsana-dtc-bb-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+        <div class="linkrows" id="links-offer-16">
+          <div class="lrow"><div class="tag">PDP 1&middot;3&middot;6</div><div class="url" data-link="https://mycleansesana.com/en/cleansesana-pdp-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">PDP 2&middot;3&middot;6</div><div class="url" data-link="https://mycleansesana.com/en/cleansesana-pdp-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">DTC 1&middot;3&middot;6</div><div class="url" data-link="https://mycleansesana.com/en/cleansesana-dtc-bb-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">DTC 2&middot;3&middot;6</div><div class="url" data-link="https://mycleansesana.com/en/cleansesana-dtc-bb-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
         </div>
-        <div class="ckgroup" aria-label="SlimSana US: direct checkout links">
+        <div class="ckgroup" aria-label="CleanseSana US: direct checkout links">
           <div class="ckhead">Direct checkout links<span>Digistore24 order form, one link per bottle option</span></div>
-          <div class="lrow"><div class="tag">Checkout<span class="sub">1 bottle</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780334?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">Checkout<span class="sub">2 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780337?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">Checkout<span class="sub">3 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780335?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">Checkout<span class="sub">6 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780336?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">1 bottle</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/765035?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">2 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/765038?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">3 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/765036?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">6 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/765037?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
         </div>
-        <p class="fmtline" style="border-left-color:var(--c-weight);margin:12px 0 4px;font-size:13.5px"><b>Read this before you scale.</b> This offer is for English-speaking traffic. For German-speaking traffic use the German <a href="#offer-1" style="text-decoration:underline"><b>SlimSana</b></a> (#1) offer; for French-speaking traffic use <a href="#offer-10" style="text-decoration:underline"><b>SlimSana FR</b></a> (#19). The VSL goes on this card as soon as its English video is live. Present SlimSana as a dietary supplement: no disease, cure or treatment claims (this includes diabetes, blood sugar and medication claims), no specific weight-loss results (no pounds, no time frames, no before-and-after claims), no comparison with prescription drugs or weight-loss injections, and disclose your affiliation the FTC way. It is the US edition of SlimSana; <b>ask Stefan for its current EPC</b>.</p>
+        <p class="fmtline" style="border-left-color:var(--c-gut);margin:12px 0 4px;font-size:13.5px"><b>Read this before you scale.</b> This offer is for English-speaking traffic. For German-speaking traffic use the German <a href="#offer-4" style="text-decoration:underline"><b>CleanseSana</b></a> (#4) offer; for French-speaking traffic use <a href="#offer-12" style="text-decoration:underline"><b>FloraVitaSana FR</b></a> (#20). The VSL goes on this card as soon as its English video is live. Present CleanseSana as a dietary supplement for gut health and digestive comfort: no disease, cure or treatment claims, no weight-loss promises, no promise to detox or cleanse the body, and disclose your affiliation the FTC way. It is the US edition of CleanseSana; <b>ask Stefan for its current EPC</b>.</p>
         <div class="resources">
-          <a class="offerpage" href="https://myslimsana.com/en/slimsana-affiliate-page-ds24" target="_blank" rel="noopener">SlimSana US Affiliate Page ↗</a>
-          <a class="bottles" href="https://drive.google.com/drive/folders/1zpPaOJ81XwzhzrboIVlWp9PezOOpGdQZ" target="_blank" rel="noopener">SlimSana US Bottle Mockups ↗</a>
+          <a class="offerpage" href="https://mycleansesana.com/en/cleansesana-affiliate-page-ds24" target="_blank" rel="noopener">CleanseSana US Affiliate Page ↗</a>
+          <a class="bottles" href="https://drive.google.com/drive/folders/1nNzGAZ-Hegb8r9TdBY8l6GL5lRkI9gXj" target="_blank" rel="noopener">CleanseSana US Bottle Mockups ↗</a>
         </div>
         <div class="cardfoot">
           <button class="btn small copyall" type="button">Copy this offer's links</button>
         </div>
       </div>
     </article>
-
-    <!-- 16 · VigorSana US (id offer-20) -->
-    <article data-open="https://myvigorsana.com/en/vigorsana-affiliate-page-ds24" class="card rev" data-cat="men" id="offer-20" style="--catc:var(--c-men)">
-      <header>
-        <div class="rank">16</div>
-        <div class="hgroup">
-          <div class="eyebrow2"><b>VigorSana US</b> &middot; Men's Health &middot; English-language funnel &middot; United States, Canada, United Kingdom, worldwide (outside the EU)</div>
-          <h3><a class="h3a" href="https://myvigorsana.com/en/vigorsana-affiliate-page-ds24" target="_blank" rel="noopener">VigorSana &mdash; Our Men's-Health Offer, Now in English &mdash; Checkout in US Dollars</a></h3>
-          <p class="subhead">The US edition of VigorSana: the same doctor, sales pages in US English, a 60-day money-back guarantee &mdash; and orders shipped from our US fulfillment center.</p>
-        </div>
-        <img class="bottle" width="160" height="320" src="img/vigorsana-us.png" alt="VigorSana bottle, English label" loading="lazy" onerror="this.style.display='none'">
-        <span class="badge green">New Market &middot; English</span>
-      </header>
-      <div class="kpis">
-        <div class="kpi"><b class="na">Very promising</b><span>New-market edition &middot; no public stats yet &middot; EPC: ask Stefan</span></div>
-        <div class="kpi"><b>$69&ndash;294</b><span>Order &middot; 1&ndash;6 bottles</span></div>
-        <div class="kpi"><b>65&ndash;75%</b><span>RevShare</span></div>
-        <div class="kpi"><b>$140&ndash;180</b><span>CPA &middot; on request, by volume</span></div>
-        <div class="kpi"><b>40+</b><span>Men</span></div>
-      </div>
-      <div class="body">
-        <p class="pitch"><strong>A men's-health offer with a real doctor out front</strong> &mdash; now for English-language buyers. A Harvard-trained, genuinely well-known doctor &mdash; 17+ years in US practice, featured on ABC, NBC, FOX &mdash; explains the &ldquo;Bio-Energetic Leak&rdquo; he sees behind fading energy in men over 40, and the daily capsule routine built around it. Checkout in US dollars, orders shipped from our US fulfillment center, 60-day money-back guarantee.</p>
-        <ul class="hooks">
-          <li>Checkout in <b>US dollars</b> &mdash; $69 to $294</li>
-          <li>Upsells VigorSana, GlucoSana, CleanseSana and CurcumaSana &mdash; all inside your commission</li>
-          <li>PDP and DTC page, each in 1&middot;3&middot;6 and 2&middot;3&middot;6</li>
-        </ul>
-        <div class="aud">
-          <div><span>Geo</span><b>United States and Canada first &middot; English-language traffic in the United Kingdom and worldwide (outside the EU) from our US fulfillment center</b></div>
-          <div><span>Segment</span><b>Men 40+ &middot; energy and vitality</b></div>
-        </div>
-        <div class="linkrows" id="links-offer-20">
-          <div class="lrow"><div class="tag">PDP 1&middot;3&middot;6</div><div class="url" data-link="https://myvigorsana.com/en/vigorsana-pdp-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">PDP 2&middot;3&middot;6</div><div class="url" data-link="https://myvigorsana.com/en/vigorsana-pdp-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">DTC 1&middot;3&middot;6</div><div class="url" data-link="https://myvigorsana.com/en/vigorsana-bb-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">DTC 2&middot;3&middot;6</div><div class="url" data-link="https://myvigorsana.com/en/vigorsana-dtc-bb-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-        </div>
-        <div class="ckgroup" aria-label="VigorSana US: direct checkout links">
-          <div class="ckhead">Direct checkout links<span>Digistore24 order form, one link per bottle option</span></div>
-          <div class="lrow"><div class="tag">Checkout<span class="sub">1 bottle</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780436?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">Checkout<span class="sub">2 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780441?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">Checkout<span class="sub">3 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780438?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">Checkout<span class="sub">6 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780440?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-        </div>
-        <p class="fmtline" style="border-left-color:var(--c-men);margin:12px 0 4px;font-size:13.5px"><b>Read this before you scale.</b> This offer is for English-speaking traffic. For German-speaking traffic use the German <a href="#offer-7" style="text-decoration:underline"><b>VigorSana</b></a> (#7) offer; for French-speaking traffic use <a href="#offer-14" style="text-decoration:underline"><b>VigorSana FR</b></a> (#21). The VSL goes on this card as soon as its English video is live. Present VigorSana as a dietary supplement: no disease, cure or treatment claims (this includes erectile dysfunction, testosterone and prescription-drug claims), no promises of specific results, no comparison with Viagra or other prescription drugs, and disclose your affiliation the FTC way. It is the US edition of VigorSana; <b>ask Stefan for its current EPC</b>.</p>
-        <div class="resources">
-          <a class="offerpage" href="https://myvigorsana.com/en/vigorsana-affiliate-page-ds24" target="_blank" rel="noopener">VigorSana US Affiliate Page ↗</a>
-          <a class="bottles" href="https://drive.google.com/drive/folders/16b-Erua-OsuuLVRWfmtg7KWH1pR_CRpv" target="_blank" rel="noopener">VigorSana US Bottle Mockups ↗</a>
-        </div>
-        <div class="cardfoot">
-          <button class="btn small copyall" type="button">Copy this offer's links</button>
-        </div>
-      </div>
-    </article>
-
-    <!-- 17 · GlucoSana US (id offer-21) -->
+    <!-- 16 · GlucoSana US (id offer-21) -->
     <article data-open="https://myglucosana.com/en/glucosana-affiliate-page-ds24" class="card rev" data-cat="blood" id="offer-21" style="--catc:var(--c-blood)">
       <header>
-        <div class="rank">17</div>
+        <div class="rank">16</div>
         <div class="hgroup">
           <div class="eyebrow2"><b>GlucoSana US</b> &middot; Blood Sugar &middot; English-language funnel &middot; United States, Canada, United Kingdom, Australia, New Zealand</div>
           <h3><a class="h3a" href="https://myglucosana.com/en/glucosana-affiliate-page-ds24" target="_blank" rel="noopener">GlucoSana &mdash; Our Blood-Sugar-Support Offer, Now in English &mdash; Checkout in US Dollars</a></h3>
@@ -2342,11 +2282,10 @@
         </div>
       </div>
     </article>
-
-    <!-- 18 · NerveSana US (id offer-22) -->
+    <!-- 17 · NerveSana US (id offer-22) -->
     <article data-open="https://nervesana.com/en/nervesana-affiliate-page-ds24" class="card rev" data-cat="nerve" id="offer-22" style="--catc:var(--c-nerve)">
       <header>
-        <div class="rank">18</div>
+        <div class="rank">17</div>
         <div class="hgroup">
           <div class="eyebrow2"><b>NerveSana US</b> &middot; Nerve Health &middot; English-language funnel &middot; United States, Canada, United Kingdom, Australia, New Zealand</div>
           <h3><a class="h3a" href="https://nervesana.com/en/nervesana-affiliate-page-ds24" target="_blank" rel="noopener">NerveSana &mdash; Our Nerve-Support Offer, Now in English &mdash; Checkout in US Dollars</a></h3>
@@ -2396,6 +2335,59 @@
         </div>
       </div>
     </article>
+    <!-- 18 · VigorSana US (id offer-20) -->
+    <article data-open="https://myvigorsana.com/en/vigorsana-affiliate-page-ds24" class="card rev" data-cat="men" id="offer-20" style="--catc:var(--c-men)">
+      <header>
+        <div class="rank">18</div>
+        <div class="hgroup">
+          <div class="eyebrow2"><b>VigorSana US</b> &middot; Men's Health &middot; English-language funnel &middot; United States, Canada, United Kingdom, worldwide (outside the EU)</div>
+          <h3><a class="h3a" href="https://myvigorsana.com/en/vigorsana-affiliate-page-ds24" target="_blank" rel="noopener">VigorSana &mdash; Our Men's-Health Offer, Now in English &mdash; Checkout in US Dollars</a></h3>
+          <p class="subhead">The US edition of VigorSana: the same doctor, sales pages in US English, a 60-day money-back guarantee &mdash; and orders shipped from our US fulfillment center.</p>
+        </div>
+        <img class="bottle" width="160" height="320" src="img/vigorsana-us.png" alt="VigorSana bottle, English label" loading="lazy" onerror="this.style.display='none'">
+        <span class="badge green">New Market &middot; English</span>
+      </header>
+      <div class="kpis">
+        <div class="kpi"><b class="na">Very promising</b><span>New-market edition &middot; no public stats yet &middot; EPC: ask Stefan</span></div>
+        <div class="kpi"><b>$69&ndash;294</b><span>Order &middot; 1&ndash;6 bottles</span></div>
+        <div class="kpi"><b>65&ndash;75%</b><span>RevShare</span></div>
+        <div class="kpi"><b>$140&ndash;180</b><span>CPA &middot; on request, by volume</span></div>
+        <div class="kpi"><b>40+</b><span>Men</span></div>
+      </div>
+      <div class="body">
+        <p class="pitch"><strong>A men's-health offer with a real doctor out front</strong> &mdash; now for English-language buyers. A Harvard-trained, genuinely well-known doctor &mdash; 17+ years in US practice, featured on ABC, NBC, FOX &mdash; explains the &ldquo;Bio-Energetic Leak&rdquo; he sees behind fading energy in men over 40, and the daily capsule routine built around it. Checkout in US dollars, orders shipped from our US fulfillment center, 60-day money-back guarantee.</p>
+        <ul class="hooks">
+          <li>Checkout in <b>US dollars</b> &mdash; $69 to $294</li>
+          <li>Upsells VigorSana, GlucoSana, CleanseSana and CurcumaSana &mdash; all inside your commission</li>
+          <li>PDP and DTC page, each in 1&middot;3&middot;6 and 2&middot;3&middot;6</li>
+        </ul>
+        <div class="aud">
+          <div><span>Geo</span><b>United States and Canada first &middot; English-language traffic in the United Kingdom and worldwide (outside the EU) from our US fulfillment center</b></div>
+          <div><span>Segment</span><b>Men 40+ &middot; energy and vitality</b></div>
+        </div>
+        <div class="linkrows" id="links-offer-20">
+          <div class="lrow"><div class="tag">PDP 1&middot;3&middot;6</div><div class="url" data-link="https://myvigorsana.com/en/vigorsana-pdp-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">PDP 2&middot;3&middot;6</div><div class="url" data-link="https://myvigorsana.com/en/vigorsana-pdp-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">DTC 1&middot;3&middot;6</div><div class="url" data-link="https://myvigorsana.com/en/vigorsana-bb-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">DTC 2&middot;3&middot;6</div><div class="url" data-link="https://myvigorsana.com/en/vigorsana-dtc-bb-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+        </div>
+        <div class="ckgroup" aria-label="VigorSana US: direct checkout links">
+          <div class="ckhead">Direct checkout links<span>Digistore24 order form, one link per bottle option</span></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">1 bottle</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780436?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">2 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780441?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">3 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780438?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">6 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/780440?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+        </div>
+        <p class="fmtline" style="border-left-color:var(--c-men);margin:12px 0 4px;font-size:13.5px"><b>Read this before you scale.</b> This offer is for English-speaking traffic. For German-speaking traffic use the German <a href="#offer-7" style="text-decoration:underline"><b>VigorSana</b></a> (#7) offer; for French-speaking traffic use <a href="#offer-14" style="text-decoration:underline"><b>VigorSana FR</b></a> (#21). The VSL goes on this card as soon as its English video is live. Present VigorSana as a dietary supplement: no disease, cure or treatment claims (this includes erectile dysfunction, testosterone and prescription-drug claims), no promises of specific results, no comparison with Viagra or other prescription drugs, and disclose your affiliation the FTC way. It is the US edition of VigorSana; <b>ask Stefan for its current EPC</b>.</p>
+        <div class="resources">
+          <a class="offerpage" href="https://myvigorsana.com/en/vigorsana-affiliate-page-ds24" target="_blank" rel="noopener">VigorSana US Affiliate Page ↗</a>
+          <a class="bottles" href="https://drive.google.com/drive/folders/16b-Erua-OsuuLVRWfmtg7KWH1pR_CRpv" target="_blank" rel="noopener">VigorSana US Bottle Mockups ↗</a>
+        </div>
+        <div class="cardfoot">
+          <button class="btn small copyall" type="button">Copy this offer's links</button>
+        </div>
+      </div>
+    </article>
     <div class="soon rev" id="us-soon" style="--catc:var(--c-weight)"><b>Two more US offers on the way.</b> Coming soon: HeroSana US and PeakPeaceSana US. RevShare is the same 65&ndash;75% through the whole funnel. <a href="#pipeline">Get on the early list &rarr;</a></div>
   </div>
   </section>
@@ -2407,7 +2399,7 @@
       <p>France and Luxembourg, plus the French-speaking regions of Belgium and Switzerland. The French offers run on their own Digistore24 products in a separate vendor account, so their sales and commissions show up separately in your Digistore24 reports; RevShare is the same 65&ndash;75%. Each one is the French edition of an offer that already performs on Digistore24, but here they have no public stats of their own yet; ask Stefan for the current EPC. Swiss traffic follows Swiss claim rules, which differ from the EU&rsquo;s: check the <a href="claims/">claims center</a> before you write.</p>
     </div>
   <div class="cards">
-    <!-- 11 · SlimSana FR (id offer-10) -->
+    <!-- 19 · SlimSana FR (id offer-10) -->
     <article data-open="#links-offer-10" class="card rev" data-cat="weight" id="offer-10" style="--catc:var(--c-weight)">
       <header>
         <div class="rank">19</div>
@@ -2461,123 +2453,10 @@
       </div>
       </div>
     </article>
-
-    <!-- 12 · FloraVitaSana FR (id offer-12) -->
-    <article data-open="https://mycleansesana.com/fr/floravitasana-affiliate-page-ds24" class="card rev" data-cat="gut" id="offer-12" style="--catc:var(--c-gut)">
-      <header>
-        <div class="rank">20</div>
-        <div class="hgroup">
-          <div class="eyebrow2"><b>FloraVitaSana FR</b> &middot; Gut Health &middot; French-language funnel &middot; France, Belgium, Switzerland, Luxembourg</div>
-          <h3><a class="h3a" href="https://mycleansesana.com/fr/floravitasana-affiliate-page-ds24" target="_blank" rel="noopener">FloraVitaSana &mdash; The French Edition of CleanseSana &mdash; Under Its Own French Name</a></h3>
-          <p class="subhead">Our gut-health offer for French-speaking Europe, sold as FloraVitaSana on its own Digistore24 products in the French vendor account &mdash; 60-day money-back guarantee.</p>
-        </div>
-        <img class="bottle" width="160" height="320" src="img/floravitasana-fr.png" alt="FloraVitaSana bottle" loading="lazy" onerror="this.style.display='none'">
-        <span class="badge green">New Market &middot; live since October 2026</span>
-      </header>
-      <div class="kpis">
-        <div class="kpi"><b class="na">Very promising</b><span>New-market edition &middot; no public stats yet &middot; EPC: ask Stefan</span></div>
-        <div class="kpi"><b>&euro;69&ndash;234</b><span>Order &middot; 1&ndash;6 bottles</span></div>
-        <div class="kpi"><b>65&ndash;75%</b><span>RevShare</span></div>
-        <div class="kpi"><b>&euro;120&ndash;150</b><span>CPA &middot; $140&ndash;180</span></div>
-        <div class="kpi"><b>30+</b><span>Women &amp; Men</span></div>
-      </div>
-      <div class="body">
-        <p class="pitch">The gut-health funnel behind CleanseSana, for French-speaking buyers &mdash; renamed for the French market and running on its own Digistore24 products in a separate vendor account, so <strong>its sales and commissions show up separately in your Digistore24 reports</strong>; RevShare is the same 65&ndash;75%. PDP and DTC page are live, each in 1&middot;3&middot;6 and 2&middot;3&middot;6.</p>
-        <ul class="hooks">
-          <li>A market our German offers <b>cannot</b> reach</li>
-          <li>Own French name, own Digistore24 products</li>
-          <li>PDP and DTC page, each in 1&middot;3&middot;6 and 2&middot;3&middot;6</li>
-        </ul>
-        <div class="aud">
-          <div><span>Geo</span><b>France, Belgium, Switzerland, Luxembourg &middot; French-speaking audiences</b></div>
-          <div><span>Segment</span><b>Men &amp; women 30+, digestion &amp; gut comfort</b></div>
-        </div>
-        <div class="linkrows" id="links-offer-12">
-          <div class="lrow"><div class="tag">PDP 1&middot;3&middot;6</div><div class="url" data-link="https://mycleansesana.com/fr/floravitasana-pdp-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">PDP 2&middot;3&middot;6</div><div class="url" data-link="https://mycleansesana.com/fr/floravitasana-pdp-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">DTC 1&middot;3&middot;6</div><div class="url" data-link="https://mycleansesana.com/fr/floravitasana-dtc-bb-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">DTC 2&middot;3&middot;6</div><div class="url" data-link="https://mycleansesana.com/fr/floravitasana-dtc-bb-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-        </div>
-        <div class="ckgroup" aria-label="FloraVitaSana FR: direct checkout links">
-          <div class="ckhead">Direct checkout links<span>Digistore24 order form, one link per bottle option</span></div>
-          <div class="lrow"><div class="tag">Checkout<span class="sub">1 bottle</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/740795?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">Checkout<span class="sub">2 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/740871?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">Checkout<span class="sub">3 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/740798?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">Checkout<span class="sub">6 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/740799?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-        </div>
-        <p class="fmtline" style="border-left-color:var(--c-gut);margin:12px 0 4px;font-size:13.5px"><b>Read this before you scale.</b> This offer is for French-speaking traffic. For German-speaking traffic use the German <a href="#offer-4" style="text-decoration:underline"><b>CleanseSana</b></a> (#4) offer. In French, stay away from &laquo;&nbsp;d&eacute;tox&nbsp;&raquo; and any promise to cleanse or detoxify the body &mdash; Digistore24 does not approve that wording for this offer. The French VSL goes on this card as soon as its French video is live. It is the French edition of CleanseSana; <b>ask Stefan for its current EPC</b>.</p>
-        <div class="resources">
-          <a class="offerpage" href="https://mycleansesana.com/fr/floravitasana-affiliate-page-ds24" target="_blank" rel="noopener">FloraVitaSana FR Affiliate Page ↗</a>
-          <a class="bottles" href="https://drive.google.com/drive/folders/1MBGSwsr-EwUePBM_OxG1j_l_6KDdq2bd" target="_blank" rel="noopener">FloraVitaSana FR Bottle Mockups ↗</a>
-          <a class="mkt-verify" href="https://www.digistore24-app.com/product/740795" target="_blank" rel="noopener">See the French marketplace entry &#8599;</a>
-          <a class="mkt-verify" href="mailto:affiliates@sana-socials.com?subject=FloraVitaSana%20FR%20%E2%80%94%20creatives%20%26%20angles&amp;body=Digistore24%20ID%3A%0ATraffic%20sources%3A%0AChannels%20you%20will%20run%20in%20French%3A%0AWhat%20you%20need%20(ads%2C%20pre-sells%2C%20angles)%3A">French creatives &amp; angles on request &#8599;</a>
-        </div>
-        <div class="cardfoot">
-          <button class="btn small copyall" type="button">Copy this offer's links</button>
-        </div>
-      </div>
-    </article>
-
-    <!-- 13 · VigorSana FR (id offer-14) -->
-    <article data-open="https://myvigorsana.com/fr/vigorsana-affiliate-page-ds24" class="card rev" data-cat="men" id="offer-14" style="--catc:var(--c-men)">
-      <header>
-        <div class="rank">21</div>
-        <div class="hgroup">
-          <div class="eyebrow2"><b>VigorSana FR</b> &middot; Men's Health &middot; French-language funnel &middot; France, Belgium, Switzerland, Luxembourg</div>
-          <h3><a class="h3a" href="https://myvigorsana.com/fr/vigorsana-affiliate-page-ds24" target="_blank" rel="noopener">VigorSana &mdash; Our German Men's Health Funnel, Now in French &mdash; for Men Over 40</a></h3>
-          <p class="subhead">The French edition of VigorSana: French sales pages, a French upsell chain and the French label, on its own Digistore24 products in the French vendor account &mdash; 60-day money-back guarantee.</p>
-        </div>
-        <img class="bottle" width="160" height="320" src="img/vigorsana-fr.png" alt="VigorSana bottle, French label" loading="lazy" onerror="this.style.display='none'">
-        <span class="badge green">New Market &middot; live since 2 November 2026</span>
-      </header>
-      <div class="kpis">
-        <div class="kpi"><b class="na">Very promising</b><span>New-market edition &middot; no public stats yet &middot; EPC: ask Stefan</span></div>
-        <div class="kpi"><b>&euro;69&ndash;294</b><span>Order &middot; 1&ndash;6 bottles</span></div>
-        <div class="kpi"><b>65&ndash;75%</b><span>RevShare</span></div>
-        <div class="kpi"><b>&euro;120&ndash;150</b><span>CPA &middot; $140&ndash;180</span></div>
-        <div class="kpi"><b>40&ndash;65</b><span>Men</span></div>
-      </div>
-      <div class="body">
-        <p class="pitch">The &ldquo;Bio-Energetic Leak&rdquo; story and the 4-phase formula behind our German VigorSana, for French-speaking men over 40 &mdash; written for the French market and running on its own Digistore24 products in a separate vendor account, so <strong>its sales and commissions show up separately in your Digistore24 reports</strong>; RevShare is the same 65&ndash;75%. The funnel continues with VigorSana, GlucoSana, FloraVitaSana and CurcumaSana upsells, all inside your commission. PDP and DTC page are live, each in 1&middot;3&middot;6 and 2&middot;3&middot;6.</p>
-        <ul class="hooks">
-          <li>A market our German offers <b>cannot</b> reach</li>
-          <li>Fresh &ldquo;Bio-Energetic Leak&rdquo; angle, in French</li>
-          <li>French upsell chain, all inside your commission</li>
-        </ul>
-        <div class="aud">
-          <div><span>Geo</span><b>France, Belgium, Switzerland, Luxembourg &middot; French-speaking audiences</b></div>
-          <div><span>Segment</span><b>Men 40&ndash;65, energy &amp; vitality</b></div>
-        </div>
-        <div class="linkrows" id="links-offer-14">
-          <div class="lrow"><div class="tag">PDP 1&middot;3&middot;6</div><div class="url" data-link="https://myvigorsana.com/fr/vigorsana-pdp-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">PDP 2&middot;3&middot;6</div><div class="url" data-link="https://myvigorsana.com/fr/vigorsana-pdp-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">DTC 1&middot;3&middot;6</div><div class="url" data-link="https://myvigorsana.com/fr/vigorsana-dtc-bb-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">DTC 2&middot;3&middot;6</div><div class="url" data-link="https://myvigorsana.com/fr/vigorsana-dtc-bb-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-        </div>
-        <div class="ckgroup" aria-label="VigorSana FR: direct checkout links">
-          <div class="ckhead">Direct checkout links<span>Digistore24 order form, one link per bottle option</span></div>
-          <div class="lrow"><div class="tag">Checkout<span class="sub">1 bottle</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/749314?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">Checkout<span class="sub">2 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/749318?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">Checkout<span class="sub">3 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/749315?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-          <div class="lrow"><div class="tag">Checkout<span class="sub">6 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/749316?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
-        </div>
-        <p class="fmtline" style="border-left-color:var(--c-men);margin:12px 0 4px;font-size:13.5px"><b>Read this before you scale.</b> This offer is for French-speaking traffic. For German-speaking traffic use the German <a href="#offer-7" style="text-decoration:underline"><b>VigorSana</b></a> (#7) offer. Use only the two claims printed on the French label: &laquo;&nbsp;Le zinc contribue au maintien d&rsquo;un taux normal de testost&eacute;rone dans le sang.&nbsp;&raquo; and &laquo;&nbsp;La niacine aide &agrave; r&eacute;duire la fatigue.&nbsp;&raquo; No disease or cure claims, no comparison with medicines and no wording about erections or sexual dysfunction. The French VSL goes on this card as soon as its French video is live. It is the French edition of VigorSana; <b>ask Stefan for its current EPC</b>.</p>
-        <div class="resources">
-          <a class="offerpage" href="https://myvigorsana.com/fr/vigorsana-affiliate-page-ds24" target="_blank" rel="noopener">VigorSana FR Affiliate Page ↗</a>
-          <a class="bottles" href="https://drive.google.com/drive/folders/1aUZyNulqOgu8cQlw_BtGnmXic5Km-C0Z" target="_blank" rel="noopener">VigorSana FR Bottle Mockups ↗</a>
-          <a class="mkt-verify" href="https://www.digistore24-app.com/product/749314" target="_blank" rel="noopener">See the French marketplace entry &#8599;</a>
-          <a class="mkt-verify" href="mailto:affiliates@sana-socials.com?subject=VigorSana%20FR%20%E2%80%94%20creatives%20%26%20angles&amp;body=Digistore24%20ID%3A%0ATraffic%20sources%3A%0AChannels%20you%20will%20run%20in%20French%3A%0AWhat%20you%20need%20(ads%2C%20pre-sells%2C%20angles)%3A">French creatives &amp; angles on request &#8599;</a>
-        </div>
-        <div class="cardfoot">
-          <button class="btn small copyall" type="button">Copy this offer's links</button>
-        </div>
-      </div>
-    </article>
-
-    <!-- 14 · LigneSana FR (id offer-15) -->
+    <!-- 20 · LigneSana FR (id offer-15) -->
     <article data-open="https://myketosana.com/fr/lignesana-affiliate-page-ds24" class="card rev" data-cat="weight" id="offer-15" style="--catc:var(--c-weight)">
       <header>
-        <div class="rank">22</div>
+        <div class="rank">20</div>
         <div class="hgroup">
           <div class="eyebrow2"><b>LigneSana FR</b> &middot; Keto Weight Loss support &middot; French-language funnel &middot; France, Belgium, Switzerland, Luxembourg</div>
           <h3><a class="h3a" href="https://myketosana.com/fr/lignesana-affiliate-page-ds24" target="_blank" rel="noopener">LigneSana &mdash; The French Edition of KetoSana, Our Best-Selling Offer &mdash; Under Its Own French Name</a></h3>
@@ -2629,11 +2508,10 @@
         </div>
       </div>
     </article>
-
-    <!-- 23 · MetaboSana FR (id offer-23) -->
+    <!-- 21 · MetaboSana FR (id offer-23) -->
     <article data-open="https://metabosana.com/fr/metabosana-affiliate-page-ds24" class="card rev" data-cat="weight" id="offer-23" style="--catc:var(--c-weight)">
       <header>
-        <div class="rank">23</div>
+        <div class="rank">21</div>
         <div class="hgroup">
           <div class="eyebrow2"><b>MetaboSana FR</b> &middot; Metabolism &middot; French-language funnel &middot; France, Belgium, Switzerland, Luxembourg</div>
           <h3><a class="h3a" href="https://metabosana.com/fr/metabosana-affiliate-page-ds24" target="_blank" rel="noopener">MetaboSana &mdash; Our Metabolism Offer, Now in French &mdash; for French-Speaking Europe</a></h3>
@@ -2685,7 +2563,117 @@
         </div>
       </div>
     </article>
-    <div class="soon rev" id="fr-soon" style="--catc:var(--c-gut)"><b>Two more French offers on the way:</b> GlucoSana FR and NeuroSana FR. RevShare is the same 65&ndash;75% through the whole funnel. <a href="#pipeline">Get on the early list &rarr;</a></div>
+    <!-- 22 · FloraVitaSana FR (id offer-12) -->
+    <article data-open="https://mycleansesana.com/fr/floravitasana-affiliate-page-ds24" class="card rev" data-cat="gut" id="offer-12" style="--catc:var(--c-gut)">
+      <header>
+        <div class="rank">22</div>
+        <div class="hgroup">
+          <div class="eyebrow2"><b>FloraVitaSana FR</b> &middot; Gut Health &middot; French-language funnel &middot; France, Belgium, Switzerland, Luxembourg</div>
+          <h3><a class="h3a" href="https://mycleansesana.com/fr/floravitasana-affiliate-page-ds24" target="_blank" rel="noopener">FloraVitaSana &mdash; The French Edition of CleanseSana &mdash; Under Its Own French Name</a></h3>
+          <p class="subhead">Our gut-health offer for French-speaking Europe, sold as FloraVitaSana on its own Digistore24 products in the French vendor account &mdash; 60-day money-back guarantee.</p>
+        </div>
+        <img class="bottle" width="160" height="320" src="img/floravitasana-fr.png" alt="FloraVitaSana bottle" loading="lazy" onerror="this.style.display='none'">
+        <span class="badge green">New Market &middot; live since October 2026</span>
+      </header>
+      <div class="kpis">
+        <div class="kpi"><b class="na">Very promising</b><span>New-market edition &middot; no public stats yet &middot; EPC: ask Stefan</span></div>
+        <div class="kpi"><b>&euro;69&ndash;234</b><span>Order &middot; 1&ndash;6 bottles</span></div>
+        <div class="kpi"><b>65&ndash;75%</b><span>RevShare</span></div>
+        <div class="kpi"><b>&euro;120&ndash;150</b><span>CPA &middot; $140&ndash;180</span></div>
+        <div class="kpi"><b>30+</b><span>Women &amp; Men</span></div>
+      </div>
+      <div class="body">
+        <p class="pitch">The gut-health funnel behind CleanseSana, for French-speaking buyers &mdash; renamed for the French market and running on its own Digistore24 products in a separate vendor account, so <strong>its sales and commissions show up separately in your Digistore24 reports</strong>; RevShare is the same 65&ndash;75%. PDP and DTC page are live, each in 1&middot;3&middot;6 and 2&middot;3&middot;6.</p>
+        <ul class="hooks">
+          <li>A market our German offers <b>cannot</b> reach</li>
+          <li>Own French name, own Digistore24 products</li>
+          <li>PDP and DTC page, each in 1&middot;3&middot;6 and 2&middot;3&middot;6</li>
+        </ul>
+        <div class="aud">
+          <div><span>Geo</span><b>France, Belgium, Switzerland, Luxembourg &middot; French-speaking audiences</b></div>
+          <div><span>Segment</span><b>Men &amp; women 30+, digestion &amp; gut comfort</b></div>
+        </div>
+        <div class="linkrows" id="links-offer-12">
+          <div class="lrow"><div class="tag">PDP 1&middot;3&middot;6</div><div class="url" data-link="https://mycleansesana.com/fr/floravitasana-pdp-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">PDP 2&middot;3&middot;6</div><div class="url" data-link="https://mycleansesana.com/fr/floravitasana-pdp-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">DTC 1&middot;3&middot;6</div><div class="url" data-link="https://mycleansesana.com/fr/floravitasana-dtc-bb-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">DTC 2&middot;3&middot;6</div><div class="url" data-link="https://mycleansesana.com/fr/floravitasana-dtc-bb-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+        </div>
+        <div class="ckgroup" aria-label="FloraVitaSana FR: direct checkout links">
+          <div class="ckhead">Direct checkout links<span>Digistore24 order form, one link per bottle option</span></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">1 bottle</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/740795?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">2 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/740871?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">3 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/740798?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">6 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/740799?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+        </div>
+        <p class="fmtline" style="border-left-color:var(--c-gut);margin:12px 0 4px;font-size:13.5px"><b>Read this before you scale.</b> This offer is for French-speaking traffic. For German-speaking traffic use the German <a href="#offer-4" style="text-decoration:underline"><b>CleanseSana</b></a> (#4) offer. In French, stay away from &laquo;&nbsp;d&eacute;tox&nbsp;&raquo; and any promise to cleanse or detoxify the body &mdash; Digistore24 does not approve that wording for this offer. The French VSL goes on this card as soon as its French video is live. It is the French edition of CleanseSana; <b>ask Stefan for its current EPC</b>.</p>
+        <div class="resources">
+          <a class="offerpage" href="https://mycleansesana.com/fr/floravitasana-affiliate-page-ds24" target="_blank" rel="noopener">FloraVitaSana FR Affiliate Page ↗</a>
+          <a class="bottles" href="https://drive.google.com/drive/folders/1MBGSwsr-EwUePBM_OxG1j_l_6KDdq2bd" target="_blank" rel="noopener">FloraVitaSana FR Bottle Mockups ↗</a>
+          <a class="mkt-verify" href="https://www.digistore24-app.com/product/740795" target="_blank" rel="noopener">See the French marketplace entry &#8599;</a>
+          <a class="mkt-verify" href="mailto:affiliates@sana-socials.com?subject=FloraVitaSana%20FR%20%E2%80%94%20creatives%20%26%20angles&amp;body=Digistore24%20ID%3A%0ATraffic%20sources%3A%0AChannels%20you%20will%20run%20in%20French%3A%0AWhat%20you%20need%20(ads%2C%20pre-sells%2C%20angles)%3A">French creatives &amp; angles on request &#8599;</a>
+        </div>
+        <div class="cardfoot">
+          <button class="btn small copyall" type="button">Copy this offer's links</button>
+        </div>
+      </div>
+    </article>
+    <!-- 23 · VigorSana FR (id offer-14) -->
+    <article data-open="https://myvigorsana.com/fr/vigorsana-affiliate-page-ds24" class="card rev" data-cat="men" id="offer-14" style="--catc:var(--c-men)">
+      <header>
+        <div class="rank">23</div>
+        <div class="hgroup">
+          <div class="eyebrow2"><b>VigorSana FR</b> &middot; Men's Health &middot; French-language funnel &middot; France, Belgium, Switzerland, Luxembourg</div>
+          <h3><a class="h3a" href="https://myvigorsana.com/fr/vigorsana-affiliate-page-ds24" target="_blank" rel="noopener">VigorSana &mdash; Our German Men's Health Funnel, Now in French &mdash; for Men Over 40</a></h3>
+          <p class="subhead">The French edition of VigorSana: French sales pages, a French upsell chain and the French label, on its own Digistore24 products in the French vendor account &mdash; 60-day money-back guarantee.</p>
+        </div>
+        <img class="bottle" width="160" height="320" src="img/vigorsana-fr.png" alt="VigorSana bottle, French label" loading="lazy" onerror="this.style.display='none'">
+        <span class="badge green">New Market &middot; live since 2 November 2026</span>
+      </header>
+      <div class="kpis">
+        <div class="kpi"><b class="na">Very promising</b><span>New-market edition &middot; no public stats yet &middot; EPC: ask Stefan</span></div>
+        <div class="kpi"><b>&euro;69&ndash;294</b><span>Order &middot; 1&ndash;6 bottles</span></div>
+        <div class="kpi"><b>65&ndash;75%</b><span>RevShare</span></div>
+        <div class="kpi"><b>&euro;120&ndash;150</b><span>CPA &middot; $140&ndash;180</span></div>
+        <div class="kpi"><b>40&ndash;65</b><span>Men</span></div>
+      </div>
+      <div class="body">
+        <p class="pitch">The &ldquo;Bio-Energetic Leak&rdquo; story and the 4-phase formula behind our German VigorSana, for French-speaking men over 40 &mdash; written for the French market and running on its own Digistore24 products in a separate vendor account, so <strong>its sales and commissions show up separately in your Digistore24 reports</strong>; RevShare is the same 65&ndash;75%. The funnel continues with VigorSana, GlucoSana, FloraVitaSana and CurcumaSana upsells, all inside your commission. PDP and DTC page are live, each in 1&middot;3&middot;6 and 2&middot;3&middot;6.</p>
+        <ul class="hooks">
+          <li>A market our German offers <b>cannot</b> reach</li>
+          <li>Fresh &ldquo;Bio-Energetic Leak&rdquo; angle, in French</li>
+          <li>French upsell chain, all inside your commission</li>
+        </ul>
+        <div class="aud">
+          <div><span>Geo</span><b>France, Belgium, Switzerland, Luxembourg &middot; French-speaking audiences</b></div>
+          <div><span>Segment</span><b>Men 40&ndash;65, energy &amp; vitality</b></div>
+        </div>
+        <div class="linkrows" id="links-offer-14">
+          <div class="lrow"><div class="tag">PDP 1&middot;3&middot;6</div><div class="url" data-link="https://myvigorsana.com/fr/vigorsana-pdp-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">PDP 2&middot;3&middot;6</div><div class="url" data-link="https://myvigorsana.com/fr/vigorsana-pdp-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">DTC 1&middot;3&middot;6</div><div class="url" data-link="https://myvigorsana.com/fr/vigorsana-dtc-bb-fe?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">DTC 2&middot;3&middot;6</div><div class="url" data-link="https://myvigorsana.com/fr/vigorsana-dtc-bb-fe-2bo?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+        </div>
+        <div class="ckgroup" aria-label="VigorSana FR: direct checkout links">
+          <div class="ckhead">Direct checkout links<span>Digistore24 order form, one link per bottle option</span></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">1 bottle</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/749314?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">2 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/749318?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">3 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/749315?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+          <div class="lrow"><div class="tag">Checkout<span class="sub">6 bottles</span></div><div class="url" data-link="https://www.checkout-ds24.com/product/749316?aff=AFFILIATE&amp;cam=CAMPAIGNKEY"></div><button class="btn small copy" type="button">Copy</button></div>
+        </div>
+        <p class="fmtline" style="border-left-color:var(--c-men);margin:12px 0 4px;font-size:13.5px"><b>Read this before you scale.</b> This offer is for French-speaking traffic. For German-speaking traffic use the German <a href="#offer-7" style="text-decoration:underline"><b>VigorSana</b></a> (#7) offer. Use only the two claims printed on the French label: &laquo;&nbsp;Le zinc contribue au maintien d&rsquo;un taux normal de testost&eacute;rone dans le sang.&nbsp;&raquo; and &laquo;&nbsp;La niacine aide &agrave; r&eacute;duire la fatigue.&nbsp;&raquo; No disease or cure claims, no comparison with medicines and no wording about erections or sexual dysfunction. The French VSL goes on this card as soon as its French video is live. It is the French edition of VigorSana; <b>ask Stefan for its current EPC</b>.</p>
+        <div class="resources">
+          <a class="offerpage" href="https://myvigorsana.com/fr/vigorsana-affiliate-page-ds24" target="_blank" rel="noopener">VigorSana FR Affiliate Page ↗</a>
+          <a class="bottles" href="https://drive.google.com/drive/folders/1aUZyNulqOgu8cQlw_BtGnmXic5Km-C0Z" target="_blank" rel="noopener">VigorSana FR Bottle Mockups ↗</a>
+          <a class="mkt-verify" href="https://www.digistore24-app.com/product/749314" target="_blank" rel="noopener">See the French marketplace entry &#8599;</a>
+          <a class="mkt-verify" href="mailto:affiliates@sana-socials.com?subject=VigorSana%20FR%20%E2%80%94%20creatives%20%26%20angles&amp;body=Digistore24%20ID%3A%0ATraffic%20sources%3A%0AChannels%20you%20will%20run%20in%20French%3A%0AWhat%20you%20need%20(ads%2C%20pre-sells%2C%20angles)%3A">French creatives &amp; angles on request &#8599;</a>
+        </div>
+        <div class="cardfoot">
+          <button class="btn small copyall" type="button">Copy this offer's links</button>
+        </div>
+      </div>
+    </article>
+    <div class="soon rev" id="fr-soon" style="--catc:var(--c-gut)"><b>Four more French offers on the way:</b> GlucoSana FR, NeuroSana FR, HeroSana FR and PeakPeaceSana FR. RevShare is the same 65&ndash;75% through the whole funnel. <a href="#pipeline">Get on the early list &rarr;</a></div>
   </div>
   </section>
 
@@ -2695,7 +2683,7 @@
       <h3>Coming next: be first when the funnels go live</h3>
       <ul>
         <li><b>Coming soon:</b> HeroSana US and PeakPeaceSana US</li>
-        <li><b>Coming soon:</b> GlucoSana FR and NeuroSana FR</li>
+        <li><b>Coming soon:</b> GlucoSana FR, NeuroSana FR, HeroSana FR and PeakPeaceSana FR</li>
       </ul>
     </div>
     <div class="pa">
@@ -3010,7 +2998,7 @@
 
 <footer>
   <div class="wrap">
-    <div><b>SanaSocials Affiliate Hub</b> · v8.64 · run by the SanaSocials partner team · affiliate manager: <b>Stefan Richter</b> · <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a></div>
+    <div><b>SanaSocials Affiliate Hub</b> · v8.65 · run by the SanaSocials partner team · affiliate manager: <b>Stefan Richter</b> · <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a></div>
     <nav class="legallinks" aria-label="Hub pages">
       <a href="tracking/">Tracking Guide</a>
       <a href="claims/">Claims Center</a>
