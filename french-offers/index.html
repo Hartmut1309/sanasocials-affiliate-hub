@@ -620,6 +620,25 @@ footer b.fb{color:#fff}
 :root[data-theme="light"] .getlinks{background:linear-gradient(160deg,rgba(255,255,255,.88),rgba(231,238,255,.78)),url(img/scene-cafe.jpg) center/cover no-repeat,#fff}
 :root[data-theme="light"] .support .ph{opacity:.3}
 :root[data-theme="light"] .idcard,:root[data-theme="light"] .kpis{background:rgba(255,255,255,.88)}
+/* v8.66 (10.12.2026): the hub's French offer row, sticky under the top bar */
+.frail{position:sticky;top:var(--top-h,62px);z-index:49;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 6px 14px -12px rgba(10,21,48,.45)}
+.frail .wrap{max-width:1400px;padding-top:6px;padding-bottom:6px}
+.frow{--m:#1D4ED8;display:flex;align-items:stretch;gap:5px;padding:4px 10px 4px 0;background:color-mix(in srgb,var(--m) 12%,var(--bg));border-left:5px solid var(--m);border-radius:9px;overflow-x:auto;scrollbar-width:none}
+.frow::-webkit-scrollbar{display:none}
+.frow .rgrp{flex:0 0 140px;margin:-4px 6px -4px 0;padding:0 12px;display:flex;align-items:center;background:var(--m);color:#fff;font:800 13px/1 var(--sans);text-decoration:none;position:sticky;left:0;z-index:1}
+.frow .rgrp:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.frow .rpill{flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;border:1.25px solid var(--line2);background:var(--card);border-radius:999px;padding:3px 9px 3px 4px;font:800 12.5px/1.25 var(--sans);color:var(--mut);white-space:nowrap;text-decoration:none;transition:background-color .12s ease,color .12s ease,border-color .12s ease}
+.frow .rpill i{font-style:normal;font-family:var(--mono);font-size:10.5px;font-weight:700;min-width:18px;height:18px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;background:color-mix(in srgb,var(--m) 14%,var(--card));color:var(--m)}
+.frow .rpill.active{border-color:var(--m);color:var(--ink);box-shadow:inset 0 0 0 1px var(--m)}
+.frow .rpill.active i{background:var(--m);color:#fff}
+.frow .rpill:hover,.frow .rpill.active:hover{background:var(--m);border-color:var(--m);color:#fff;box-shadow:none}
+.frow .rpill:hover i{background:rgba(255,255,255,.18);color:#fff}
+.frow .rpill.soonpill{border-style:dashed;color:var(--dim);font-weight:700}
+.frow .rpill i.sn{font-family:var(--sans);font-size:10px;padding:0 5px;margin-right:2px;background:transparent;border:1px dashed color-mix(in srgb,var(--m) 55%,var(--line2));color:var(--dim)}
+.frow .rpill.soonpill:hover i.sn{border-color:#fff;color:#fff}
+.offer,#fr-soon{scroll-margin-top:calc(var(--top-h,62px) + var(--frail-h,44px) + 14px)}
+@media(max-width:1599px){.frail .wrap{max-width:none;padding-left:12px;padding-right:12px}.frow .rgrp{flex-basis:108px;padding:0 9px;font-size:12px}.frow .rpill{padding:2px 6px 2px 3px;font-size:12px;gap:4px}.frow{gap:4px}}
+@media(max-width:700px){.frail .wrap{padding:5px 12px}.frow .rgrp{flex-basis:104px;font-size:12px;padding:0 9px}}
 </style>
 </head>
 <body>
@@ -638,6 +657,21 @@ footer b.fb{color:#fff}
     <a class="btn btn-go btn-sm" href="#links">Get your French links</a>
   </div>
 </header>
+<nav class="frail" id="frail" aria-label="Jump to a French offer">
+  <div class="wrap">
+    <div class="frow"><a class="rgrp" href="#offers">French offers</a>
+      <a class="rpill" href="#offer-slimsana"><i>19</i> SlimSana FR</a>
+      <a class="rpill" href="#offer-lignesana"><i>20</i> LigneSana FR</a>
+      <a class="rpill" href="#offer-metabosana"><i>21</i> MetaboSana FR</a>
+      <a class="rpill" href="#offer-floravitasana"><i>22</i> FloraVitaSana FR</a>
+      <a class="rpill soonpill" href="#fr-soon"><i class="sn">soon</i>GlucoSana FR</a>
+      <a class="rpill soonpill" href="#fr-soon"><i class="sn">soon</i>NeuroSana FR</a>
+      <a class="rpill" href="#offer-vigorsana"><i>23</i> VigorSana FR</a>
+      <a class="rpill soonpill" href="#fr-soon"><i class="sn">soon</i>HeroSana FR</a>
+      <a class="rpill soonpill" href="#fr-soon"><i class="sn">soon</i>PeakPeaceSana FR</a>
+    </div>
+  </div>
+</nav>
 
 <main id="top">
 
@@ -701,7 +735,7 @@ footer b.fb{color:#fff}
     <h2 style="margin-top:14px">Four steps to your first French sale</h2>
     <div class="steps">
       <div class="step"><h4>Get a free Digistore24 account</h4><p>Already have one? Skip this. Otherwise <a href="https://www.digistore24.com/" rel="noopener" target="_blank">sign up free</a>: Digistore24 handles tracking, payouts and VAT.</p></div>
-      <div class="step"><h4>Enter your ID once</h4><p>All 16 French links on this page become yours. No application, no waiting.</p></div>
+      <div class="step"><h4>Enter your ID once</h4><p>All 20 French links on this page become yours. No application, no waiting.</p></div>
       <div class="step"><h4>Grab your launch kit</h4><p>Copy your SlimSana FR link and download its <a href="#assets">launch kit</a>: ad images, hooks and the French claims.</p></div>
       <div class="step"><h4>Optional: a 28-hour safety check</h4><p>Protect your ad account before you spend: send <a href="mailto:affiliates@sana-socials.com?subject=French%20offers%3A%20pre-sell%20check">Stefan Richter</a> your pre-sell and first ads for a French label check within 28 hours.</p></div>
     </div>
@@ -734,14 +768,14 @@ footer b.fb{color:#fff}
           <div><label for="aff">Digistore24 ID</label><input id="aff" autocomplete="off" spellcheck="false" placeholder="your ID"></div>
           <div><label for="cam">Campaign key (optional)</label><input id="cam" autocomplete="off" spellcheck="false" placeholder="e.g. fr-meta"></div>
         </div>
-        <div class="cbtns"><button class="btn btn-go" id="copySlim" type="button">Copy the SlimSana FR links · first test</button><button class="btn btn-yel" id="copyAll" type="button">Copy all 16 French links</button></div>
+        <div class="cbtns"><button class="btn btn-go" id="copySlim" type="button">Copy the SlimSana FR links · first test</button><button class="btn btn-yel" id="copyAll" type="button">Copy all 20 French links</button></div>
       </div>
       <p class="firsttest"><b>Your first test:</b> SlimSana FR. It carries an authorised EU health claim, so your ads have a line they may use, and weight loss is the broadest French demand. Already running German KetoSana? Add LigneSana FR, its French edition. Ask Stefan Richter (<a href="mailto:affiliates@sana-socials.com?subject=French%20offers%20EPC">affiliates@sana-socials.com</a>) for the current EPC on any offer, with its time window.</p>
     </div>
 
     <div class="offers" id="offerGrid"></div>
 
-    <div class="soon"><b>New:</b> <a href="#offer-metabosana">MetaboSana FR</a>, with its links and launch kit on this page. <b>Coming soon:</b> GlucoSana FR, NeuroSana FR, HeroSana FR and PeakPeaceSana FR, on the same terms. French VSLs follow too. Email <a href="mailto:affiliates@sana-socials.com?subject=French%20offers%20early%20list">affiliates@sana-socials.com</a> to hear the day they go live.</div>
+    <div class="soon" id="fr-soon"><b>New:</b> <a href="#offer-metabosana">MetaboSana FR</a>, with its links and launch kit on this page. <b>Coming soon:</b> GlucoSana FR, NeuroSana FR, HeroSana FR and PeakPeaceSana FR, on the same terms. French VSLs follow too. Email <a href="mailto:affiliates@sana-socials.com?subject=French%20offers%20early%20list">affiliates@sana-socials.com</a> to hear the day they go live.</div>
   </div>
 </section>
 
@@ -1028,15 +1062,15 @@ var OFFERS=[
  {id:'lignesana',k:'ligne',name:'LigneSana FR',niche:'Keto weight-loss support',img:'img/card-ligne.png',ed:'The French edition of KetoSana, our #1 German offer by orders',who:'Women and men 30–65 who like a simple keto routine',order:'$75–321',orderEu:'€69–294',claim:'',free:'three drops in a glass of water each morning, the French edition of German KetoSana',
   links:[['Product page','1·3·6','https://myketosana.com/fr/lignesana-pdp-fe?aff=AFFILIATE&cam=CAMPAIGNKEY'],['Product page','2·3·6','https://myketosana.com/fr/lignesana-pdp-fe-2bo?aff=AFFILIATE&cam=CAMPAIGNKEY'],['Direct to cart','1·3·6','https://myketosana.com/fr/lignesana-dtc-bb-fe?aff=AFFILIATE&cam=CAMPAIGNKEY'],['Direct to cart','2·3·6','https://myketosana.com/fr/lignesana-dtc-bb-fe-2bo?aff=AFFILIATE&cam=CAMPAIGNKEY']],
   page:'https://myketosana.com/fr/lignesana-affiliate-page-ds24',mock:'https://drive.google.com/drive/folders/1Pa8AVRapz_r4ATPSWh5-feGeRdxniMhT',mp:'https://www.digistore24-app.com/product/757452'},
- {id:'vigorsana',k:'vigor',name:'VigorSana FR',niche:"Men's health",img:'img/card-vigor.png',ed:'The French edition of VigorSana, with a French upsell chain',who:'Men 40–65, energy and vitality',order:'$75–321',orderEu:'€69–294',claim:'« Le zinc contribue au maintien d’un taux normal de testostérone dans le sang. » · « La niacine aide à réduire la fatigue. »',
-  links:[['Product page','1·3·6','https://myvigorsana.com/fr/vigorsana-pdp-fe?aff=AFFILIATE&cam=CAMPAIGNKEY'],['Product page','2·3·6','https://myvigorsana.com/fr/vigorsana-pdp-fe-2bo?aff=AFFILIATE&cam=CAMPAIGNKEY'],['Direct to cart','1·3·6','https://myvigorsana.com/fr/vigorsana-dtc-bb-fe?aff=AFFILIATE&cam=CAMPAIGNKEY'],['Direct to cart','2·3·6','https://myvigorsana.com/fr/vigorsana-dtc-bb-fe-2bo?aff=AFFILIATE&cam=CAMPAIGNKEY']],
-  page:'https://myvigorsana.com/fr/vigorsana-affiliate-page-ds24',mock:'https://drive.google.com/drive/folders/1aUZyNulqOgu8cQlw_BtGnmXic5Km-C0Z',mp:'https://www.digistore24-app.com/product/749314'},
+ {id:'metabosana',k:'metabo',name:'MetaboSana FR',niche:'Metabolism',img:'img/card-metabo.png',ed:'The French edition of MetaboSana, our German metabolism offer',who:'Women and men 35+ who want a simple daily routine',order:'$75–256',orderEu:'€69–234',claim:'« Le zinc contribue au métabolisme normal des macronutriments. » · « Le chrome contribue au maintien d’une glycémie normale. »',
+  links:[['Product page','1·3·6','https://metabosana.com/fr/metabosana-pdp-fe?aff=AFFILIATE&cam=CAMPAIGNKEY'],['Product page','2·3·6','https://metabosana.com/fr/metabosana-pdp-fe-2bo?aff=AFFILIATE&cam=CAMPAIGNKEY'],['Direct to cart','1·3·6','https://metabosana.com/fr/metabosana-dtc-bb-fe?aff=AFFILIATE&cam=CAMPAIGNKEY'],['Direct to cart','2·3·6','https://metabosana.com/fr/metabosana-dtc-bb-fe-2bo?aff=AFFILIATE&cam=CAMPAIGNKEY']],
+  page:'https://metabosana.com/fr/metabosana-affiliate-page-ds24',mock:'https://drive.google.com/drive/folders/1Czif0r1lETloUaV7Mjv1U11ipg1LjJZv',mp:'https://www.digistore24-app.com/product/785833'},
  {id:'floravitasana',k:'flora',name:'FloraVitaSana FR',niche:'Gut health',img:'img/card-flora.png',ed:'The French edition of CleanseSana, under its own French name',who:'Men and women 30+, a daily fibre routine',order:'$75–256',orderEu:'€69–234',claim:'',free:'a daily fibre routine with meals, and what is in the formula',
   links:[['Product page','1·3·6','https://mycleansesana.com/fr/floravitasana-pdp-fe?aff=AFFILIATE&cam=CAMPAIGNKEY'],['Product page','2·3·6','https://mycleansesana.com/fr/floravitasana-pdp-fe-2bo?aff=AFFILIATE&cam=CAMPAIGNKEY'],['Direct to cart','1·3·6','https://mycleansesana.com/fr/floravitasana-dtc-bb-fe?aff=AFFILIATE&cam=CAMPAIGNKEY'],['Direct to cart','2·3·6','https://mycleansesana.com/fr/floravitasana-dtc-bb-fe-2bo?aff=AFFILIATE&cam=CAMPAIGNKEY']],
   page:'https://mycleansesana.com/fr/floravitasana-affiliate-page-ds24',mock:'https://drive.google.com/drive/folders/1MBGSwsr-EwUePBM_OxG1j_l_6KDdq2bd',mp:'https://www.digistore24-app.com/product/740795'},
- {id:'metabosana',k:'metabo',name:'MetaboSana FR',niche:'Metabolism',img:'img/card-metabo.png',ed:'The French edition of MetaboSana, our German metabolism offer',who:'Women and men 35+ who want a simple daily routine',order:'$75–256',orderEu:'€69–234',claim:'« Le zinc contribue au métabolisme normal des macronutriments. » · « Le chrome contribue au maintien d’une glycémie normale. »',
-  links:[['Product page','1·3·6','https://metabosana.com/fr/metabosana-pdp-fe?aff=AFFILIATE&cam=CAMPAIGNKEY'],['Product page','2·3·6','https://metabosana.com/fr/metabosana-pdp-fe-2bo?aff=AFFILIATE&cam=CAMPAIGNKEY'],['Direct to cart','1·3·6','https://metabosana.com/fr/metabosana-dtc-bb-fe?aff=AFFILIATE&cam=CAMPAIGNKEY'],['Direct to cart','2·3·6','https://metabosana.com/fr/metabosana-dtc-bb-fe-2bo?aff=AFFILIATE&cam=CAMPAIGNKEY']],
-  page:'https://metabosana.com/fr/metabosana-affiliate-page-ds24',mock:'https://drive.google.com/drive/folders/1Czif0r1lETloUaV7Mjv1U11ipg1LjJZv',mp:'https://www.digistore24-app.com/product/785833'}
+ {id:'vigorsana',k:'vigor',name:'VigorSana FR',niche:"Men's health",img:'img/card-vigor.png',ed:'The French edition of VigorSana, with a French upsell chain',who:'Men 40–65, energy and vitality',order:'$75–321',orderEu:'€69–294',claim:'« Le zinc contribue au maintien d’un taux normal de testostérone dans le sang. » · « La niacine aide à réduire la fatigue. »',
+  links:[['Product page','1·3·6','https://myvigorsana.com/fr/vigorsana-pdp-fe?aff=AFFILIATE&cam=CAMPAIGNKEY'],['Product page','2·3·6','https://myvigorsana.com/fr/vigorsana-pdp-fe-2bo?aff=AFFILIATE&cam=CAMPAIGNKEY'],['Direct to cart','1·3·6','https://myvigorsana.com/fr/vigorsana-dtc-bb-fe?aff=AFFILIATE&cam=CAMPAIGNKEY'],['Direct to cart','2·3·6','https://myvigorsana.com/fr/vigorsana-dtc-bb-fe-2bo?aff=AFFILIATE&cam=CAMPAIGNKEY']],
+  page:'https://myvigorsana.com/fr/vigorsana-affiliate-page-ds24',mock:'https://drive.google.com/drive/folders/1aUZyNulqOgu8cQlw_BtGnmXic5Km-C0Z',mp:'https://www.digistore24-app.com/product/749314'}
 ];
 var HOOKS={"slim": ["Why do so many diets skip the question of how the body handles what you eat?", "One capsule every morning. That’s the whole routine. Here’s what’s in it.", "11 ingredients, one capsule a day: the French edition of a German weight-loss offer.", "Chromium contributes to normal macronutrient metabolism. That line is on the label.", "The simplest daily habits are the ones people keep. This one takes one capsule.", "Tried diets before? Here is a routine that asks for one capsule a day."], "ligne": ["Drops, not capsules: three drops in a glass of water each morning.", "A German keto routine in a dropper bottle, now in French.", "Thirty seconds and a glass of water: that’s the whole routine.", "Most supplements ask you to change everything. This one asks for three drops.", "Why a dropper bottle? A routine that takes thirty seconds is a routine people keep.", "The French edition of KetoSana: the same daily ritual, on a French label."], "vigor": ["One capsule in the morning. That’s the whole routine. Here’s what’s in it.", "Niacin contributes to the reduction of tiredness and fatigue. That’s an authorised EU health claim, not a slogan.", "Zinc contributes to the maintenance of normal testosterone levels in the blood. Quoted from the label.", "Already tried the energy drinks and the coffee tricks? This is a different conversation.", "A short morning routine for men over 40, built on two authorised EU claims.", "Simple daily habits, not complicated regimens: one capsule with breakfast."], "flora": ["A capsule with food and a glass of water. That’s the whole routine.", "When did you last think about how much fibre you eat each day?", "A daily fibre routine that fits into the meals you already eat.", "What’s in it: the ingredients of one small capsule, explained.", "Most wellness habits need willpower. This one only needs a meal.", "One capsule with a meal: the French edition of a German daily routine."], "metabo": ["Zinc contributes to normal macronutrient metabolism. That line is on the French label.", "Zinc, chromium, green tea and alpha-lipoic acid: what each one is, in one capsule.", "Chromium contributes to the maintenance of normal blood glucose levels. Quoted from the label.", "Past 35, the simple daily routines are the ones people keep. Here is one.", "Why do so many metabolism ads never say what is actually in the capsule?", "The French edition of a German metabolism offer, on a French label."]};
 var SIZES=[['1080x1080','Square feed'],['1080x1350','Feed 4:5'],['1080x1920','Story and Reels 9:16'],['300x250','Banner'],['728x90','Leaderboard'],['160x600','Skyscraper']];
@@ -1101,7 +1135,7 @@ document.addEventListener('click',function(e){
 document.getElementById('copyAll').addEventListener('click',function(){
   if(!clean(affEl.value))return needId();
   var out=[];OFFERS.forEach(function(o){out.push(o.name);o.links.forEach(function(l){out.push(l[0]+' '+l[1]+': '+build(l[2]));});out.push('');});
-  copyText(out.join('\n').trim(),'All 16 French links are copied');
+  copyText(out.join('\n').trim(),'All 20 French links are copied');
 });
 document.getElementById('copySlim').addEventListener('click',function(){
   if(!clean(affEl.value))return needId();
@@ -1121,6 +1155,19 @@ var tb=document.getElementById('themeBtn');tb.addEventListener('click',function(
 // mobile cta
 var m=document.getElementById('mcta'),lk=document.getElementById('links');
 window.addEventListener('scroll',function(){var y=window.scrollY,r=lk.getBoundingClientRect();m.classList.toggle('show',y>700&&!(r.top<window.innerHeight&&r.bottom>0));},{passive:true});
+})();
+</script>
+<script>
+/* v8.66: French offer row: sticky offsets and the pill of the card in view */
+(function(){
+  var top=document.querySelector('.top'),rail=document.getElementById('frail');if(!top||!rail)return;
+  function sz(){document.documentElement.style.setProperty('--top-h',top.getBoundingClientRect().height+'px');document.documentElement.style.setProperty('--frail-h',rail.getBoundingClientRect().height+'px');}
+  sz();addEventListener('resize',sz);
+  var pills=[].slice.call(rail.querySelectorAll('.rpill:not(.soonpill)')),map={};
+  pills.forEach(function(p){map[p.getAttribute('href').slice(1)]=p;});
+  if(!('IntersectionObserver' in window))return;
+  var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&map[e.target.id]){pills.forEach(function(p){p.classList.remove('active');});var p=map[e.target.id];p.classList.add('active');var r=p.parentNode,x=p.offsetLeft-r.offsetLeft;if(x<r.scrollLeft+150||x+p.offsetWidth>r.scrollLeft+r.clientWidth)r.scrollTo({left:Math.max(0,x-150),behavior:'smooth'});}});},{rootMargin:'-35% 0px -55% 0px'});
+  Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)spy.observe(el);});
 })();
 </script>
 </body>

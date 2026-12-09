@@ -1141,6 +1141,39 @@
     .lanemorebtn{cursor:pointer;width:100%;border-radius:999px;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);padding:13px 20px;font-size:15px;font-weight:700;line-height:1.3}
     .lanemorebtn span{font-size:12px;margin-left:4px}
   }
+  /* v8.66 (10.12.2026): offer rail in product columns, full colour on hover, slimmer top bar */
+  .rrow .rpill .sn{display:none}
+  .rrow .rpill{transition:background-color .12s ease,color .12s ease,border-color .12s ease}
+  .rrow .rpill:hover,.rrow .rpill.active:hover{background:var(--m);border-color:var(--m);color:var(--m-ink);box-shadow:none}
+  .rrow .rpill:hover i,:root[data-theme="dark"] .rrow .rpill:hover i{background:color-mix(in srgb,var(--m-ink) 16%,transparent);color:var(--m-ink)}
+  .rrow .soongrp .rpill.soonpill:hover{border-style:solid}
+  @media(min-width:701px){
+    .topbar .wrap{padding-top:3px;padding-bottom:3px}
+    .frpill{height:31px;font-size:14px;padding:0 13px 0 4px}
+    .frpill .fl{width:23px;height:23px}
+    .topbar .idwrap input{padding-top:3px;padding-bottom:3px}
+    .topbar .idwrap .btn{padding-top:4px;padding-bottom:4px}
+    .opbtn{padding:4px 12px}
+    .themebtn svg{width:22px;height:22px}
+    .rail .wrap,.rail.stuck .wrap{display:grid;grid-template-columns:140px repeat(11,max-content) 1fr;column-gap:5px;row-gap:0;max-width:none;overflow-x:auto;scrollbar-width:none}
+    .rail .wrap::-webkit-scrollbar{display:none}
+    .rail .wrap>.railtoggle{display:none}
+    .rrow{grid-column:1/-1;display:grid;grid-template-columns:subgrid;overflow:visible}
+    .rrow .rpill{justify-self:stretch;min-width:0}
+    .rrow>*,.rrow .soongrp>*{grid-row:1}
+    .rrow .soongrp{display:contents}
+    .rrow .soongrp .sglab{display:none}
+    .rrow .rpill.soonpill,.rail.stuck .rrow .rpill.soonpill{border-style:dashed;color:var(--dim);font-weight:700;padding-left:4px}
+    .rrow .rpill .sn{display:inline-flex;width:auto;border-radius:999px;padding:0 5px;font-family:var(--sans);font-size:10px;font-weight:700;margin-right:2px;background:transparent;border:1px dashed color-mix(in srgb,var(--m) 55%,var(--line2));color:var(--dim)}
+    :root[data-theme="dark"] .rrow .rpill .sn{background:transparent;color:var(--dim)}
+    .rrow .rpill.soonpill:hover .sn{border-color:currentColor}
+  }
+  @media(min-width:701px) and (max-width:1599px){
+    .rail .wrap,.rail.stuck .wrap{grid-template-columns:108px repeat(11,max-content) 1fr;column-gap:4px;padding-left:12px;padding-right:12px}
+    .rrow button.rgrp,.rrow button.rgrp:first-child{padding:0 9px;font-size:12px}
+    .rrow .rpill,.rail.stuck .rrow .rpill{padding:2px 6px 2px 3px;font-size:12px;gap:4px}
+    .rrow .rpill.soonpill,.rail.stuck .rrow .rpill.soonpill{padding-left:3px}
+  }
   /* v8.65 (09.12.2026): one product order in all three markets; "Coming soon" in rail, index and matrix */
   .ixlist li.ixsoon{justify-content:flex-start}
   .ixlist li.ixsoon a{display:inline-block;border:1.25px dashed var(--line2);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700;color:var(--dim);text-decoration:none;white-space:normal}
@@ -1179,7 +1212,7 @@
 <div class="topbar" id="topbar">
   <div class="wrap">
     <div class="brand">SanaSocials<small>Affiliate Hub · Digistore24</small></div>
-    <a class="frpill" href="/french-offers/" aria-label="French Offers page" title="Open the French Offers page: 4 French-language offers, market facts and launch kit"><span class="fl" aria-hidden="true"><i style="background:#0055A4"></i><i style="background:#fff"></i><i style="background:#EF4135"></i></span><span class="fp-l">French Offers page · 4 offers in French →</span><span class="fp-s">French Offers →</span><span class="fp-x">FR</span></a>
+    <a class="frpill" href="/french-offers/" aria-label="French Offers page" title="Open the French Offers page: 5 French-language offers, market facts and launch kit"><span class="fl" aria-hidden="true"><i style="background:#0055A4"></i><i style="background:#fff"></i><i style="background:#EF4135"></i></span><span class="fp-l">French Offers page · 5 offers in French →</span><span class="fp-s">French Offers →</span><span class="fp-x">FR</span></a>
     <nav class="navlinks" aria-label="Sections">
       <a href="#cards">Offers</a>
       <a href="#why">Why German</a>
@@ -1212,35 +1245,35 @@
   <div class="wrap">
     <button class="railtoggle" id="railToggle" type="button" aria-expanded="false">Jump to an offer <em>German &middot; US &middot; French &middot; 23 offers</em><svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
     <div class="rrow" data-m="de"><button class="rgrp" type="button" data-tab="lang-de">German offers</button>
-      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-1"><i>1</i> SlimSana</a>
-      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-2"><i>2</i> KetoSana</a>
-      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-3"><i>3</i> MetaboSana</a>
-      <a class="rpill" style="--catc:var(--c-gut)" href="#offer-4"><i>4</i> CleanseSana</a>
-      <a class="rpill" style="--catc:var(--c-blood)" href="#offer-5"><i>5</i> GlucoSana</a>
-      <a class="rpill" style="--catc:var(--c-nerve)" href="#offer-6"><i>6</i> NerveSana</a>
-      <a class="rpill" style="--catc:var(--c-men)" href="#offer-7"><i>7</i> VigorSana</a>
-      <a class="rpill" style="--catc:var(--c-men)" href="#offer-11"><i>8</i> HeroSana</a>
-      <a class="rpill" style="--catc:var(--c-nerve)" href="#offer-17"><i>9</i> PeakPeaceSana</a>
-      <a class="rpill" style="--catc:var(--c-bundle)" href="#offer-8"><i>10</i> VitaSana</a>
-      <a class="rpill" style="--catc:var(--c-blood)" href="#offer-9"><i>11</i> GlucoTrust</a>
+      <a class="rpill" style="--catc:var(--c-weight);grid-column:2" href="#offer-1"><i>1</i> SlimSana</a>
+      <a class="rpill" style="--catc:var(--c-weight);grid-column:3" href="#offer-2"><i>2</i> KetoSana</a>
+      <a class="rpill" style="--catc:var(--c-weight);grid-column:4" href="#offer-3"><i>3</i> MetaboSana</a>
+      <a class="rpill" style="--catc:var(--c-gut);grid-column:5" href="#offer-4"><i>4</i> CleanseSana</a>
+      <a class="rpill" style="--catc:var(--c-blood);grid-column:6" href="#offer-5"><i>5</i> GlucoSana</a>
+      <a class="rpill" style="--catc:var(--c-nerve);grid-column:7" href="#offer-6"><i>6</i> NerveSana</a>
+      <a class="rpill" style="--catc:var(--c-men);grid-column:8" href="#offer-7"><i>7</i> VigorSana</a>
+      <a class="rpill" style="--catc:var(--c-men);grid-column:9" href="#offer-11"><i>8</i> HeroSana</a>
+      <a class="rpill" style="--catc:var(--c-nerve);grid-column:10" href="#offer-17"><i>9</i> PeakPeaceSana</a>
+      <a class="rpill" style="--catc:var(--c-bundle);grid-column:11" href="#offer-8"><i>10</i> VitaSana</a>
+      <a class="rpill" style="--catc:var(--c-blood);grid-column:12" href="#offer-9"><i>11</i> GlucoTrust</a>
     </div>
     <div class="rrow" data-m="en"><button class="rgrp" type="button" data-tab="lang-en">US offers</button>
-      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-19"><i>12</i> SlimSana US</a>
-      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-13"><i>13</i> KetoSana US</a>
-      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-18"><i>14</i> MetaboSana US</a>
-      <a class="rpill" style="--catc:var(--c-gut)" href="#offer-16"><i>15</i> CleanseSana US</a>
-      <a class="rpill" style="--catc:var(--c-blood)" href="#offer-21"><i>16</i> GlucoSana US</a>
-      <a class="rpill" style="--catc:var(--c-nerve)" href="#offer-22"><i>17</i> NerveSana US</a>
-      <a class="rpill" style="--catc:var(--c-men)" href="#offer-20"><i>18</i> VigorSana US</a>
-      <span class="soongrp">Coming soon: <a class="rpill soonpill" href="#us-soon">HeroSana US</a> <a class="rpill soonpill" href="#us-soon">PeakPeaceSana US</a></span>
+      <a class="rpill" style="--catc:var(--c-weight);grid-column:2" href="#offer-19"><i>12</i> SlimSana US</a>
+      <a class="rpill" style="--catc:var(--c-weight);grid-column:3" href="#offer-13"><i>13</i> KetoSana US</a>
+      <a class="rpill" style="--catc:var(--c-weight);grid-column:4" href="#offer-18"><i>14</i> MetaboSana US</a>
+      <a class="rpill" style="--catc:var(--c-gut);grid-column:5" href="#offer-16"><i>15</i> CleanseSana US</a>
+      <a class="rpill" style="--catc:var(--c-blood);grid-column:6" href="#offer-21"><i>16</i> GlucoSana US</a>
+      <a class="rpill" style="--catc:var(--c-nerve);grid-column:7" href="#offer-22"><i>17</i> NerveSana US</a>
+      <a class="rpill" style="--catc:var(--c-men);grid-column:8" href="#offer-20"><i>18</i> VigorSana US</a>
+      <span class="soongrp"><span class="sglab">Coming soon: </span><a class="rpill soonpill" style="grid-column:9" href="#us-soon"><i class="sn">soon</i>HeroSana US</a> <a class="rpill soonpill" style="grid-column:10" href="#us-soon"><i class="sn">soon</i>PeakPeaceSana US</a></span>
     </div>
     <div class="rrow" data-m="fr"><button class="rgrp" type="button" data-tab="lang-fr">French offers</button>
-      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-10"><i>19</i> SlimSana FR</a>
-      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-15"><i>20</i> LigneSana FR</a>
-      <a class="rpill" style="--catc:var(--c-weight)" href="#offer-23"><i>21</i> MetaboSana FR</a>
-      <a class="rpill" style="--catc:var(--c-gut)" href="#offer-12"><i>22</i> FloraVitaSana FR</a>
-      <a class="rpill" style="--catc:var(--c-men)" href="#offer-14"><i>23</i> VigorSana FR</a>
-      <span class="soongrp">Coming soon: <a class="rpill soonpill" href="#fr-soon">GlucoSana FR</a> <a class="rpill soonpill" href="#fr-soon">NeuroSana FR</a> <a class="rpill soonpill" href="#fr-soon">HeroSana FR</a> <a class="rpill soonpill" href="#fr-soon">PeakPeaceSana FR</a></span>
+      <a class="rpill" style="--catc:var(--c-weight);grid-column:2" href="#offer-10"><i>19</i> SlimSana FR</a>
+      <a class="rpill" style="--catc:var(--c-weight);grid-column:3" href="#offer-15"><i>20</i> LigneSana FR</a>
+      <a class="rpill" style="--catc:var(--c-weight);grid-column:4" href="#offer-23"><i>21</i> MetaboSana FR</a>
+      <a class="rpill" style="--catc:var(--c-gut);grid-column:5" href="#offer-12"><i>22</i> FloraVitaSana FR</a>
+      <a class="rpill" style="--catc:var(--c-men);grid-column:8" href="#offer-14"><i>23</i> VigorSana FR</a>
+      <span class="soongrp"><span class="sglab">Coming soon: </span><a class="rpill soonpill" style="grid-column:6" href="#fr-soon"><i class="sn">soon</i>GlucoSana FR</a> <a class="rpill soonpill" style="grid-column:7" href="#fr-soon"><i class="sn">soon</i>NeuroSana FR</a> <a class="rpill soonpill" style="grid-column:9" href="#fr-soon"><i class="sn">soon</i>HeroSana FR</a> <a class="rpill soonpill" style="grid-column:10" href="#fr-soon"><i class="sn">soon</i>PeakPeaceSana FR</a></span>
     </div>
   </div>
 </nav>
@@ -2998,7 +3031,7 @@
 
 <footer>
   <div class="wrap">
-    <div><b>SanaSocials Affiliate Hub</b> · v8.65 · run by the SanaSocials partner team · affiliate manager: <b>Stefan Richter</b> · <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a></div>
+    <div><b>SanaSocials Affiliate Hub</b> · v8.66 · run by the SanaSocials partner team · affiliate manager: <b>Stefan Richter</b> · <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a></div>
     <nav class="legallinks" aria-label="Hub pages">
       <a href="tracking/">Tracking Guide</a>
       <a href="claims/">Claims Center</a>
