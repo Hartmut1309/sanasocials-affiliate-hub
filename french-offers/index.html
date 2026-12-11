@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <!-- Microsoft Clarity: SanaSocials Affiliate Hub, French offers page -->
-<script>(function(){if(location.hostname!=='affiliate-hub.sana-socials.com')return;(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zjdp9juhj6");var C=function(){window.clarity.apply(null,arguments)},E=function(n){C('event',n)};C('set','page','sana-products-french-offers');var q=new URLSearchParams(location.search);if(q.get('utm_source'))C('set','utm_source',q.get('utm_source'));if(q.get('utm_medium'))C('set','utm_medium',q.get('utm_medium'));document.addEventListener('click',function(e){var t=e.target;if(!t||!t.closest)return;var b=t.closest('button');if(b){var k=b.className||'';if(b.id==='copyAll')E('fr_copy_all');else if(/morebtn/.test(k))E('fr_more_links');else if(/kcopy/.test(k))E('fr_kit_copy');else if(/hcopy/.test(k))E('fr_hook_copy');else if(/atab/.test(k))E('fr_tab_'+(b.getAttribute('data-k')||'x'));else if(/copy/.test(k)){E('fr_copy_link');var o=b.getAttribute('data-card');if(o)E('fr_copy_'+o);}}var s=t.closest('summary');if(s)E('fr_open_'+((s.closest('section')||{}).id||'x'));var a=t.closest('a');if(!a)return;if(a.hasAttribute('download'))E(/\.zip$/.test(a.getAttribute('href'))?'fr_asset_zip':'fr_asset_download');if(a.id==='hubLink')E('fr_hub_card');var u=a.href||'',hn=a.hostname||'';if(a.id==='heroGo')E('fr_hero_go');if(/^mailto:/.test(u))E('fr_mail_click');else if(hn===location.hostname&&!/^\/(french-offers|fr|sana-products-french-offers)\//.test(a.pathname))E('fr_hub_click');else if(/digistore24/.test(hn))E('fr_ds24_click');else if(/(drive|docs)[.]google[.]com$/.test(hn))E('fr_drive_click');else if(/^(my)?\w+sana[.]com$/.test(hn))E('fr_affpage_click');},true);var seen=0;document.addEventListener('change',function(e){var t=e.target;if(!seen&&t&&(t.id==='aff'||t.id==='aff2')&&t.value&&t.value.trim()){seen=1;E(t.id==='aff2'?'fr_id_entered_hero':'fr_id_entered')}},true);})();</script>
+<script>(function(){if(location.hostname!=='affiliate-hub.sana-socials.com')return;try{var tq=new URLSearchParams(location.search).get('team');if(tq==='1')localStorage.setItem('sana_team','1');else if(tq==='0')localStorage.removeItem('sana_team');if(localStorage.getItem('sana_team')==='1')return;}catch(e){}(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zjdp9juhj6");var C=function(){window.clarity.apply(null,arguments)},E=function(n){C('event',n)};C('set','page','sana-products-french-offers');var q=new URLSearchParams(location.search);if(q.get('utm_source'))C('set','utm_source',q.get('utm_source'));if(q.get('utm_medium'))C('set','utm_medium',q.get('utm_medium'));document.addEventListener('click',function(e){var t=e.target;if(!t||!t.closest)return;var b=t.closest('button');if(b){var k=b.className||'';if(b.id==='copyAll')E('fr_copy_all');else if(/morebtn/.test(k))E('fr_more_links');else if(/kcopy/.test(k))E('fr_kit_copy');else if(/hcopy/.test(k))E('fr_hook_copy');else if(/atab/.test(k))E('fr_tab_'+(b.getAttribute('data-k')||'x'));else if(/copy/.test(k)){E('fr_copy_link');var o=b.getAttribute('data-card');if(o)E('fr_copy_'+o);}}var s=t.closest('summary');if(s)E('fr_open_'+((s.closest('section')||{}).id||'x'));var a=t.closest('a');if(!a)return;if(a.hasAttribute('download'))E(/\.zip$/.test(a.getAttribute('href'))?'fr_asset_zip':'fr_asset_download');if(a.id==='hubLink')E('fr_hub_card');var u=a.href||'',hn=a.hostname||'';if(a.id==='heroGo')E('fr_hero_go');if(/^mailto:/.test(u))E('fr_mail_click');else if(hn===location.hostname&&!/^\/(french-offers|fr|sana-products-french-offers)\//.test(a.pathname))E('fr_hub_click');else if(/digistore24/.test(hn))E('fr_ds24_click');else if(/(drive|docs)[.]google[.]com$/.test(hn))E('fr_drive_click');else if(/^(my)?\w+sana[.]com$/.test(hn))E('fr_affpage_click');},true);var seen=0;document.addEventListener('change',function(e){var t=e.target;if(!seen&&t&&(t.id==='aff'||t.id==='aff2')&&t.value&&t.value.trim()){seen=1;E(t.id==='aff2'?'fr_id_entered_hero':'fr_id_entered')}},true);})();</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cut">
 <title>Sana Products French Offers · SanaSocials</title>
 <meta name="description" content="Five French-language supplement offers on Digistore24 for France, Belgium, Switzerland and Luxembourg: 65–75% RevShare, the authorised French claims, ready ad images and your links in one click.">
@@ -739,6 +739,46 @@ footer b.fb{color:#fff}
 }
 /* v8.69 (10.12.2026): hub and French Offers page open each other in a new tab */
 </style>
+
+<style>
+/* v8.71 (11.12.2026): hero copies, numbers link, link text copies, offers under the hero */
+.heroslim{display:inline-block;margin:8px 0 0;padding:0;border:0;background:none;color:#D3DDF5;font:700 14px/1.3 var(--sans);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.heroslim:hover{color:#fff}
+@media (max-width:560px){.idcard .r{grid-template-columns:1fr}}
+.htlink{color:inherit;text-decoration:none}
+.htlink:hover{text-decoration:underline}
+a.kpilink{color:inherit;text-decoration:none;display:block}
+a.kpilink:hover .l{text-decoration:underline}
+.lrow .url{cursor:copy}
+.lrow.copied71{border-color:var(--go,#22c55e)}
+</style>
+<script>
+/* v8.71 (11.12.2026): hero buttons copy the French links; link text copies its link; events */
+(function(){
+  function ev(n){try{if(window.clarity)window.clarity('event',n);}catch(e){}}
+  function toast(m){var t=document.getElementById('toast');if(!t)return;t.textContent=m;t.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(function(){t.classList.remove('show');},2600);}
+  function hero(which){
+    var a2=document.getElementById('aff2');
+    if(a2&&!a2.value.trim()){toast('Enter your Digistore24 ID first, otherwise the links are not tracked');a2.focus();ev('fr_hero_noid');return;}
+    var b=document.getElementById(which==='all'?'copyAll':'copySlim');if(b)b.click();
+    ev(which==='all'?'fr_hero_copy_all':'fr_hero_copy_slim');
+  }
+  document.addEventListener('click',function(e){
+    var t=e.target;if(!t||!t.closest)return;
+    if(t.closest('#heroGo')){e.preventDefault();hero('all');return;}
+    if(t.closest('#heroSlim')){e.preventDefault();hero('slim');return;}
+    var u=t.closest('.lrow .url, .lrow .lt');
+    if(u){
+      var sel=window.getSelection&&String(window.getSelection());
+      if(sel&&sel.length>2)return;
+      var row=u.closest('.lrow'),btn=row&&row.querySelector('button.copy');
+      if(btn){btn.click();ev('fr_copy_row');row.classList.add('copied71');setTimeout(function(){row.classList.remove('copied71');},1500);}
+      return;
+    }
+    var a=t.closest('a[data-ev]');if(a)ev(a.getAttribute('data-ev'));
+  },true);
+})();
+</script>
 </head>
 <body>
 
@@ -785,10 +825,11 @@ footer b.fb{color:#fff}
       <div>
         <div class="idcard">
           <label for="aff2">Your Digistore24 ID: every link on this page becomes yours</label>
-          <div class="r"><input id="aff2" autocomplete="off" spellcheck="false" placeholder="your ID" aria-label="Your Digistore24 ID"><a class="btn btn-go" id="heroGo" href="#offer-slimsana">Get my links</a></div>
+          <div class="r"><input id="aff2" autocomplete="off" spellcheck="false" placeholder="your ID" aria-label="Your Digistore24 ID"><button class="btn btn-go" id="heroGo" type="button">Copy all 20 French links</button></div>
+          <button class="heroslim" id="heroSlim" type="button">or only the SlimSana FR links, the first test</button>
           <small>Your ID stays in your browser. No account yet? <a href="https://www.digistore24.com/" rel="noopener" target="_blank">Sign up free at Digistore24</a>.</small>
         </div>
-        <ul class="heroterms" aria-label="Terms"><li><b>$140–180</b> CPA for volume (€120–150)</li><li><b>$75–321</b> orders (€69–294)</li><li><b>180 days</b> cookie</li><li><b>EU</b> shipping</li></ul>
+        <ul class="heroterms" aria-label="Terms"><li><a class="htlink" href="#support" data-ev="fr_hero_cpa"><b>$140–180</b> CPA for volume (€120–150)</a></li><li><b>$75–321</b> orders (€69–294)</li><li><b>180 days</b> cookie</li><li><b>EU</b> shipping</li></ul>
       </div>
       <div class="hero-visual">
         <div class="halo"></div>
@@ -800,45 +841,7 @@ footer b.fb{color:#fff}
       <div class="kpi" role="listitem"><div class="n g">$144</div><div class="l">average commission per German KetoSana customer (€132), upsells included; LigneSana FR is its French edition</div></div>
       <div class="kpi" role="listitem"><div class="n">49<small>%</small></div><div class="l">lower Meta cost per 1,000 health and wellness impressions in France than in the US: $8.25 vs $16.16, 12-month median</div></div>
       <div class="kpi" role="listitem"><div class="n">9<small>vs ~132</small></div><div class="l">French vs English supplement offers on Digistore24, 9 December 2026</div></div>
-      <div class="kpi" role="listitem"><div class="n g">$35.42</div><div class="l">per cart visitor on German KetoSana, #1 of 56 supplements; LigneSana FR is its French edition</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- PROOF -->
-<section id="proof" class="proofsec">
-  <div class="wrap">
-    <span class="eyebrow">German figures, French editions</span>
-    <h2 style="margin-top:14px">Affiliates already earn on the German originals</h2>
-    <p class="lead" style="margin-top:16px">Each French offer is the French edition of a German offer that sells on Digistore24 today, with the same story and funnel logic, transcreated for French readers. These are the German results. Ask Stefan Richter for the current EPC on any offer, with its time window.</p>
-    <div class="stats4">
-      <div class="stat"><span class="gt">German offer</span><div class="n g">$35.42</div><p>German KetoSana: earnings per cart visitor (about €32), #1 of 56 supplements, 4.5× the competing median. LigneSana FR is its French edition.</p></div>
-      <div class="stat"><span class="gt cmpx">For comparison</span><div class="n">$5.61</div><p>What the most popular Digistore24 supplement earns per cart visitor (about €5)</p></div>
-      <div class="stat"><span class="gt">German offers</span><div class="n">4 of 10</div><p>of the top 10 supplements by earnings per cart visitor are our German offers</p></div>
-      <div class="stat"><span class="gt">German offer</span><div class="n">0.82%</div><p>German MetaboSana refund and chargeback rate, the lowest of 56 supplements</p></div>
-      <p class="src" style="grid-column:1/-1;margin:0">Digistore24 Food Supplements data read 3 December 2026: 56 supplement offers with statistics. Anyone can check them in the <a href="https://www.digistore24-app.com/app/en/marketplace" rel="noopener" target="_blank">Digistore24 affiliate marketplace</a>.</p>
-    </div>
-    <h3 class="mpxh">Why the Marketplace card shows $46.15, and the German average is $144</h3>
-    <p class="lead" style="margin-top:10px;font-size:17px">Digistore24's card works out your commission from the 1-bottle price. Most customers take more bottles, and your RevShare covers every upsell they add.</p>
-    <div class="mpx">
-      <div><b class="n">$46.15</b><p>What our French Marketplace cards show per sale: 65% of the $71.00 1-bottle price (Marketplace, 3 December 2026).</p></div>
-      <div><b class="n">80%</b><p>of German KetoSana customers order three or six bottles. LigneSana FR is its French edition, with the same 1-, 2-, 3- and 6-bottle options.</p></div>
-      <div class="hl"><b class="n">$144</b><p>average commission per German KetoSana customer (€132), upsells included, our Digistore24 account, 1 January to 8 October 2026.</p></div>
-    </div>
-    <p class="src" style="margin-top:10px">The German figures are KetoSana's, not a forecast for the French editions. Euros converted at the ECB rate of 25 November 2026 (1 Euro = 1.0935 US Dollars). Marketplace figures use Digistore24's own rate.</p>
-  </div>
-</section>
-
-<!-- STEPS -->
-<section id="start" style="padding:64px 0 30px">
-  <div class="wrap">
-    <span class="eyebrow">Start today</span>
-    <h2 style="margin-top:14px">Four steps to your first French sale</h2>
-    <div class="steps">
-      <div class="step"><h4>Get a free Digistore24 account</h4><p>Already have one? Skip this. Otherwise <a href="https://www.digistore24.com/" rel="noopener" target="_blank">sign up free</a>: Digistore24 handles tracking, payouts and VAT.</p></div>
-      <div class="step"><h4>Enter your ID once</h4><p>All 20 French links on this page become yours. No application, no waiting.</p></div>
-      <div class="step"><h4>Grab your launch kit</h4><p>Copy your SlimSana FR link and download its <a href="#assets">launch kit</a>: ad images, hooks and the French claims.</p></div>
-      <div class="step"><h4>Optional: a 28-hour safety check</h4><p>Protect your ad account before you spend: send <a href="mailto:affiliates@sana-socials.com?subject=French%20offers%3A%20pre-sell%20check">Stefan Richter</a> your pre-sell and first ads for a French label check within 28 hours.</p></div>
+      <a class="kpi kpilink" role="listitem" href="#offer-lignesana" data-ev="fr_hero_ligne"><div class="n g">$35.42</div><div class="l">per cart visitor on German KetoSana, #1 of 56 supplements; LigneSana FR is its French edition &rarr;</div></a>
     </div>
   </div>
 </section>
@@ -877,6 +880,44 @@ footer b.fb{color:#fff}
     <div class="offers" id="offerGrid"></div>
 
     <div class="soon" id="fr-soon"><b>New:</b> <a href="#offer-metabosana">MetaboSana FR</a>, with its links and launch kit on this page. <b>Coming soon:</b> GlucoSana FR, NeuroSana FR, HeroSana FR and PeakPeaceSana FR, on the same terms. French VSLs follow too. Email <a href="mailto:affiliates@sana-socials.com?subject=French%20offers%20early%20list">affiliates@sana-socials.com</a> to hear the day they go live.</div>
+  </div>
+</section>
+
+<!-- PROOF -->
+<section id="proof" class="proofsec">
+  <div class="wrap">
+    <span class="eyebrow">German figures, French editions</span>
+    <h2 style="margin-top:14px">Affiliates already earn on the German originals</h2>
+    <p class="lead" style="margin-top:16px">Each French offer is the French edition of a German offer that sells on Digistore24 today, with the same story and funnel logic, transcreated for French readers. These are the German results. Ask Stefan Richter for the current EPC on any offer, with its time window.</p>
+    <div class="stats4">
+      <div class="stat"><span class="gt">German offer</span><div class="n g">$35.42</div><p>German KetoSana: earnings per cart visitor (about €32), #1 of 56 supplements, 4.5× the competing median. LigneSana FR is its French edition.</p></div>
+      <div class="stat"><span class="gt cmpx">For comparison</span><div class="n">$5.61</div><p>What the most popular Digistore24 supplement earns per cart visitor (about €5)</p></div>
+      <div class="stat"><span class="gt">German offers</span><div class="n">4 of 10</div><p>of the top 10 supplements by earnings per cart visitor are our German offers</p></div>
+      <div class="stat"><span class="gt">German offer</span><div class="n">0.82%</div><p>German MetaboSana refund and chargeback rate, the lowest of 56 supplements</p></div>
+      <p class="src" style="grid-column:1/-1;margin:0">Digistore24 Food Supplements data read 3 December 2026: 56 supplement offers with statistics. Anyone can check them in the <a href="https://www.digistore24-app.com/app/en/marketplace" rel="noopener" target="_blank">Digistore24 affiliate marketplace</a>.</p>
+    </div>
+    <h3 class="mpxh">Why the Marketplace card shows $46.15, and the German average is $144</h3>
+    <p class="lead" style="margin-top:10px;font-size:17px">Digistore24's card works out your commission from the 1-bottle price. Most customers take more bottles, and your RevShare covers every upsell they add.</p>
+    <div class="mpx">
+      <div><b class="n">$46.15</b><p>What our French Marketplace cards show per sale: 65% of the $71.00 1-bottle price (Marketplace, 3 December 2026).</p></div>
+      <div><b class="n">80%</b><p>of German KetoSana customers order three or six bottles. LigneSana FR is its French edition, with the same 1-, 2-, 3- and 6-bottle options.</p></div>
+      <div class="hl"><b class="n">$144</b><p>average commission per German KetoSana customer (€132), upsells included, our Digistore24 account, 1 January to 8 October 2026.</p></div>
+    </div>
+    <p class="src" style="margin-top:10px">The German figures are KetoSana's, not a forecast for the French editions. Euros converted at the ECB rate of 25 November 2026 (1 Euro = 1.0935 US Dollars). Marketplace figures use Digistore24's own rate.</p>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section id="start" style="padding:64px 0 30px">
+  <div class="wrap">
+    <span class="eyebrow">Start today</span>
+    <h2 style="margin-top:14px">Four steps to your first French sale</h2>
+    <div class="steps">
+      <div class="step"><h4>Get a free Digistore24 account</h4><p>Already have one? Skip this. Otherwise <a href="https://www.digistore24.com/" rel="noopener" target="_blank">sign up free</a>: Digistore24 handles tracking, payouts and VAT.</p></div>
+      <div class="step"><h4>Enter your ID once</h4><p>All 20 French links on this page become yours. No application, no waiting.</p></div>
+      <div class="step"><h4>Grab your launch kit</h4><p>Copy your SlimSana FR link and download its <a href="#assets">launch kit</a>: ad images, hooks and the French claims.</p></div>
+      <div class="step"><h4>Optional: a 28-hour safety check</h4><p>Protect your ad account before you spend: send <a href="mailto:affiliates@sana-socials.com?subject=French%20offers%3A%20pre-sell%20check">Stefan Richter</a> your pre-sell and first ads for a French label check within 28 hours.</p></div>
+    </div>
   </div>
 </section>
 
@@ -1067,14 +1108,14 @@ footer b.fb{color:#fff}
         <h3>Volume operator application</h3>
         <p>Everyone starts at 65% RevShare through the whole funnel. Prove your traffic and it rises toward 75%, or you move to a CPA of $140–180 (€120–150), depending on volume and traffic quality. Four fields:</p>
         <form class="opform" id="opform">
-          <label for="opTraffic">Traffic sources</label><input id="opTraffic" placeholder="e.g. Meta, native, Google">
+          <label for="opTraffic">Traffic sources</label><input id="opTraffic" placeholder="e.g. Meta, native, Google" aria-required="true">
           <div class="two">
             <div><label for="opSpend">Monthly spend range</label><select id="opSpend"><option>Under €10k</option><option>€10–50k</option><option>€50–150k</option><option>€150k+</option></select></div>
             <div><label for="opFunnel">Preferred funnel</label><select id="opFunnel"><option>Pre-sell first (quiz, listicle, advertorial)</option><option>Product page</option><option>Direct-to-cart page</option><option>Mixed</option></select></div>
           </div>
           <label for="opModel">Optimization model</label><select id="opModel"><option>Purchase events</option><option>Initiate-checkout and other early events</option><option>Blended</option></select>
           <button class="btn btn-go" type="submit" id="opSend">Apply as a volume operator</button>
-          <small class="note2">Opens your mail app with the details filled in, or write to affiliates@sana-socials.com.</small>
+          <small class="note2">Opens your mail app with the details filled in and copies them as well, or write to affiliates@sana-socials.com.</small>
         </form>
       </div>
     </div>
@@ -1247,9 +1288,13 @@ document.getElementById('copySlim').addEventListener('click',function(){
 document.getElementById('opform').addEventListener('submit',function(e){
   e.preventDefault();
   var v=function(id){return document.getElementById(id).value;};
-  var body='Volume operator application (French offers)\n\nDigistore24 ID: '+(clean(affEl.value)||'-')+'\nTraffic sources: '+v('opTraffic')+'\nMonthly spend range: '+v('opSpend')+'\nPreferred funnel: '+v('opFunnel')+'\nOptimization model: '+v('opModel')+'\n';
+  /* v8.71: traffic field required; the application is also copied */
+  if(!v('opTraffic').trim()){say('Tell us your traffic sources first');document.getElementById('opTraffic').focus();if(window.clarity)window.clarity('event','fr_op_invalid');return;}
+  var body='Volume operator application (French offers)\n\nDigistore24 ID: '+(clean(affEl.value)||'not yet')+'\nTraffic sources: '+v('opTraffic').trim()+'\nMonthly spend range: '+v('opSpend')+'\nPreferred funnel: '+v('opFunnel')+'\nOptimization model: '+v('opModel')+'\n';
   if(window.clarity)window.clarity('event','fr_operator_apply');
-  location.href='mailto:affiliates@sana-socials.com?subject='+encodeURIComponent('French offers: volume operator application')+'&body='+encodeURIComponent(body);
+  copyText(body,'Application copied');
+  var n2=document.querySelector('#opform .note2');if(n2){n2.innerHTML='<b>Your application is copied.</b> If your mail app opens empty or not at all, paste it into an email to <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a>.';}
+  setTimeout(function(){location.href='mailto:affiliates@sana-socials.com?subject='+encodeURIComponent('French offers: volume operator application')+'&body='+encodeURIComponent(body);},250);
 });
 // theme
 var tb=document.getElementById('themeBtn');tb.addEventListener('click',function(){var t=document.documentElement.getAttribute('data-theme')==='light'?'dark':'light';document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('pnq_theme_fr',t);}catch(e){}if(window.clarity)window.clarity('event','fr_theme_'+t);});
