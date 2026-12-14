@@ -1207,6 +1207,59 @@
   @media(max-width:900px){.tclist{grid-template-columns:1fr}}
   @media(max-width:640px){.topcopy{padding:10px 12px 4px}.tchead b{font-size:15px}.tchead span{font-size:12.5px}.tclist li{padding:7px 0}}
 /* v8.69 (10.12.2026): hub and French Offers page open each other in a new tab */
+
+/* v8.72 (15.12.2026): one offer card per laptop screen, from 1100 px */
+@media(min-width:1100px){
+  .langsec .cards{grid-template-columns:minmax(0,1fr);gap:26px;width:calc(100vw - 2 * var(--edge,12px) - var(--sbw,0px));margin-left:calc(50% - (100vw - var(--sbw,0px)) / 2 + var(--edge,12px))}
+  .langsec .card header{grid-template-columns:auto auto minmax(0,1fr) auto;grid-template-rows:auto;column-gap:18px;row-gap:0;padding:16px 24px 10px;align-items:center}
+  .langsec .card header>.rank{grid-column:1;grid-row:1;align-self:center;font-size:38px;min-width:36px}
+  .langsec .card header>.bottle,.langsec .card header>.bottle.wide{grid-column:2;grid-row:1;height:84px;width:auto;max-width:190px;justify-self:center;align-self:center}
+  .langsec .card header>.hgroup{grid-column:3;grid-row:1}
+  .langsec .card header>.badge{grid-column:4;grid-row:1;align-self:start;max-width:190px}
+  .langsec .card .eyebrow2{font-size:13px;margin-bottom:4px}
+  .langsec .card h3{font-size:21px;line-height:1.18;margin:0 0 5px;text-wrap:pretty}
+  .langsec .card .subhead{font-size:14.5px;line-height:1.4}
+  .langsec .kpis{grid-template-columns:minmax(0,2.8fr) repeat(4,minmax(0,1fr))}
+  .langsec .kpi{padding:7px 14px 6px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+  .langsec .kpi b{font-size:17px}
+  .langsec .kpi span{font-size:11.5px}
+  .langsec .card .body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"links ck" "fmt ck" "fmt pid" "fmt ." "res res" "tog foot" "more more";grid-template-rows:auto auto auto 1fr auto auto auto;column-gap:22px;row-gap:0;align-items:start;padding:12px 24px 12px}
+  .langsec .card .body>.linkrows{grid-area:links;gap:5px}
+  .langsec .card .body>.ckgroup{grid-area:ck;margin-top:0;gap:5px;padding:8px 11px 9px}
+  .langsec .card .body>.pidwrap{grid-area:pid;margin:7px 0 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px;font-size:13px}
+  .langsec .card .body>.pidwrap .pids{flex:0 1 auto}
+  .langsec .card .body>.pidwrap .pids[open]{flex-basis:100%}
+  .langsec .card .body>.fmtline{grid-area:fmt;margin:8px 0 0;padding:7px 12px;font-size:13px;line-height:1.45}
+  .langsec .card .body>.resources{grid-area:res;margin-top:10px;gap:6px}
+  .langsec .card .body>.moretoggle{grid-area:tog;justify-self:start;align-self:center;margin:10px 0 0;padding:5px 12px;font-size:13.5px}
+  .langsec .card .body>.cardfoot{grid-area:foot;justify-content:flex-end;flex-wrap:nowrap;margin-top:10px;gap:12px}
+  .langsec .card .body>.cardfoot .note{font-size:12.5px;line-height:1.35;text-align:right}
+  .langsec .card .body>.cardfoot .btn{flex:0 0 auto}
+  .langsec .card .body>.more{grid-area:more;margin:12px 0 0}
+  .langsec .card .body:not(:has(.ckgroup)){grid-template-areas:"links links" "fmt fmt" "res res" "tog foot" "more more";grid-template-rows:auto}
+  .langsec .card .lrow{gap:8px}
+  .langsec .card .lrow .tag{flex-basis:96px;font-size:12px}
+  .langsec .card .lrow .tag .sub{font-size:10.5px;margin-top:0}
+  .langsec .card .lrow .url{font-size:12.5px;padding:4px 10px}
+  .langsec .card .lrow .copy{padding:3px 12px}
+  .langsec .card .ckhead{font-size:13.5px}
+  .langsec .card .ckhead span{font-size:12px}
+  .langsec .card .resources a{font-size:12px;padding:5px 10px}
+}
+@media(min-width:1100px) and (max-height:720px){
+  .langsec .card header{padding:12px 22px 8px}
+  .langsec .card header>.bottle,.langsec .card header>.bottle.wide{height:66px}
+  .langsec .card header>.rank{font-size:32px}
+  .langsec .card h3{font-size:19px;margin-bottom:3px}
+  .langsec .card .subhead{font-size:13.5px}
+  .langsec .kpi{padding:5px 14px 4px}
+  .langsec .kpi b{font-size:15.5px}
+  .langsec .card .body{padding:10px 22px 10px}
+  .langsec .card .lrow .url{padding:2px 10px}
+  .langsec .card .lrow .copy{padding:2px 12px}
+  .langsec .card .body>.fmtline{font-size:12.5px;line-height:1.4;padding:6px 11px}
+  .langsec .card .body>.resources,.langsec .card .body>.moretoggle,.langsec .card .body>.cardfoot{margin-top:8px}
+}
 </style>
 
 
@@ -3066,7 +3119,7 @@
 
 <footer>
   <div class="wrap">
-    <div><b>SanaSocials Affiliate Hub</b> · v8.71 · run by the SanaSocials partner team · affiliate manager: <b>Stefan Richter</b> · <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a></div>
+    <div><b>SanaSocials Affiliate Hub</b> · v8.72 · run by the SanaSocials partner team · affiliate manager: <b>Stefan Richter</b> · <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a></div>
     <nav class="legallinks" aria-label="Hub pages">
       <a href="tracking/">Tracking Guide</a>
       <a href="claims/">Claims Center</a>
@@ -3536,3 +3589,4 @@
   },true);
 })();
 </script>
+<script>/* v8.72: scrollbar width and the stuck offer rows' left edge, so the cards line up with the rows */(function(){var d=document.documentElement,last='';function f(){var r=document.querySelector('.rail'),w=r&&r.querySelector('.rrow'),e=(r&&w&&r.classList.contains('stuck'))?Math.round(w.getBoundingClientRect().left)+'px':'',v=(innerWidth-d.clientWidth)+'px|'+e;if(v===last)return;last=v;d.style.setProperty('--sbw',(innerWidth-d.clientWidth)+'px');if(e&&parseInt(e)>0)d.style.setProperty('--edge',e)}f();addEventListener('resize',function(){last='';var r=document.querySelector('.rail');if(r&&!r.classList.contains('stuck'))d.style.removeProperty('--edge');f()});addEventListener('scroll',f,{passive:true});addEventListener('load',f)})();</script>
