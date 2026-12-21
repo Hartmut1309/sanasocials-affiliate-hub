@@ -1178,6 +1178,7 @@
   .ixlist li.ixsoon{justify-content:flex-start}
   .ixlist li.ixsoon a{display:inline-block;border:1.25px dashed var(--line2);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700;color:var(--dim);text-decoration:none;white-space:normal}
   .ixlist li.ixsoon a:hover{color:var(--ink)}
+  /* v8.84 (22.12.2026): most copied strip = top 5 with ranks, full names, button next to the name; order from Clarity, 30 days to 22.12. */
   /* v8.83 (21.12.2026): hero round 2 of 2026-12-21-hub-hero-headlines: new pre-headline, H1 with unit, #1 of 56 as gold pill, hook paragraph, smaller H1, more space above the navy band */
   /* v8.82 (21.12.2026): launch kits for GlucoSana FR and NeuroSana FR, all seven French offers have one */
   /* v8.81 (21.12.2026): HeroSana US (offer-24, 19), GlucoSana FR (offer-25, 24), NeuroSana FR (offer-26, 25) live; French 20-26; 26 offers */
@@ -1357,12 +1358,19 @@
     </div>
     <p class="srcnote" id="heroSrc">Digistore24 Food Supplements data read 3 December 2026: 56 supplement offers with statistics. Anyone can check the figures in the <a href="https://www.digistore24-app.com/app/en/affiliate/account/marketplace/all" target="_blank" rel="noopener">Digistore24 affiliate marketplace</a>. Ask Stefan Richter at <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a> for the current EPC on any offer and its time window.</p>
     <div class="herocta"><button class="btn primary" type="button" id="ctaId">Enter your Digistore24 ID to copy all links</button><a class="btn opcta" href="#apply">Apply for volume CPA terms &rarr;</a></div>
+    <style>.topcopy{padding:14px 18px 10px}.topcopy .tchead{margin-bottom:8px}.topcopy .tchead b{font-family:var(--disp);font-size:20px;font-weight:800;line-height:1.2}.topcopy .tchead span{font-size:14.5px}
+.topcopy .tclist li{gap:10px;padding:10px 0 6px}.topcopy .tcname{flex:0 0 auto;font-size:18px}.topcopy .tccopy.btn.small{font-size:14px;padding:6px 14px;margin-left:4px}
+.tcrank{flex:0 0 auto;width:34px;height:34px;border-radius:50%;display:inline-grid;place-items:center;font-family:var(--disp);font-size:18px;font-weight:800;color:#10264a;box-shadow:0 1px 3px rgba(60,40,0,.25)}.tcrank.r1{background:linear-gradient(180deg,#fbdc7c,#f0bd3e 55%,#e3a727)}.tcrank.r2{background:linear-gradient(180deg,#eef1f5,#c3cad4)}.tcrank.r4,.tcrank.r5{background:color-mix(in srgb,var(--head) 12%,var(--card));color:var(--ink);box-shadow:none;border:1.5px solid var(--line2)}.topcopy .tcall a{font-weight:800;font-size:16px;color:var(--acc);line-height:34px}.tcrank.r3{background:linear-gradient(180deg,#f0c49a,#d1925a)}
+@media(max-width:1180px){.topcopy .tclist{grid-template-columns:1fr 1fr}}@media(max-width:760px){.topcopy .tclist{grid-template-columns:1fr}.topcopy .tcname{min-width:192px}}@media(max-width:640px){.topcopy{padding:12px 14px 6px}.topcopy .tchead b{font-size:18px}.topcopy .tchead span{font-size:13.5px}.topcopy .tcname{font-size:16.5px;min-width:175px}.topcopy .tclist li{gap:8px}.topcopy .tcrank{width:30px;height:30px;font-size:16px}.topcopy .tccopy.btn.small{padding:6px 12px;margin-left:0}.topcopy .tclist li{padding:7px 0}}@media(max-width:380px){.topcopy{padding:12px 10px 6px}.topcopy .tcname{font-size:15.5px;min-width:165px}}</style>
     <div class="topcopy" role="region" aria-label="Most copied offers">
-      <div class="tchead"><b>Most copied by affiliates</b><span>One click copies every link of the offer with your ID</span></div>
-      <ul class="tclist">
-        <li data-mk="en"><a class="tcname" href="#offer-13"><i>13</i>KetoSana US</a><span class="tcmk">US</span><button class="btn small tccopy" type="button" data-card="offer-13" aria-label="Copy the KetoSana US links">Copy links</button></li>
-        <li data-mk="de"><a class="tcname" href="#offer-1"><i>1</i>SlimSana</a><span class="tcmk">German</span><button class="btn small tccopy" type="button" data-card="offer-1" aria-label="Copy the SlimSana links">Copy links</button></li>
-        <li data-mk="de"><a class="tcname" href="#offer-2"><i>2</i>KetoSana</a><span class="tcmk">German</span><button class="btn small tccopy" type="button" data-card="offer-2" aria-label="Copy the KetoSana links">Copy links</button></li>
+      <div class="tchead"><b>The 5 Most Copied Affiliate Offers</b><span>30 days to December 22 &middot; One click copies every link of the offer with your ID</span></div>
+      <ul class="tclist" role="list">
+        <li data-mk="de"><span class="tcrank r1" aria-hidden="true">1</span><a class="tcname" href="#offer-1">SlimSana German</a><button class="btn small tccopy" type="button" data-card="offer-1" aria-label="Copy the SlimSana German links">Copy links</button></li>
+        <li data-mk="de"><span class="tcrank r2" aria-hidden="true">2</span><a class="tcname" href="#offer-2">KetoSana German</a><button class="btn small tccopy" type="button" data-card="offer-2" aria-label="Copy the KetoSana German links">Copy links</button></li>
+        <li data-mk="en"><span class="tcrank r3" aria-hidden="true">3</span><a class="tcname" href="#offer-13">KetoSana US</a><button class="btn small tccopy" type="button" data-card="offer-13" aria-label="Copy the KetoSana US links">Copy links</button></li>
+        <li data-mk="en"><span class="tcrank r4" aria-hidden="true">4</span><a class="tcname" href="#offer-19">SlimSana US</a><button class="btn small tccopy" type="button" data-card="offer-19" aria-label="Copy the SlimSana US links">Copy links</button></li>
+        <li data-mk="de"><span class="tcrank r5" aria-hidden="true">5</span><a class="tcname" href="#offer-4">CleanseSana German</a><button class="btn small tccopy" type="button" data-card="offer-4" aria-label="Copy the CleanseSana German links">Copy links</button></li>
+        <li class="tcall"><a href="#offer-index">See all 26 offers &darr;</a></li>
       </ul>
     </div>
     <p class="lede"><strong>26 live offers across German, English and French markets</strong> on Digistore24. Earn <strong>65&ndash;75% RevShare</strong> through the whole funnel, including the thank-you page, or <strong>€120&ndash;150 CPA</strong> for proven volume.</p>
@@ -3295,7 +3303,7 @@
 
 <footer>
   <div class="wrap">
-    <div><b>SanaSocials Affiliate Hub</b> · v8.83 · run by the SanaSocials partner team · affiliate manager: <b>Stefan Richter</b> · <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a></div>
+    <div><b>SanaSocials Affiliate Hub</b> · v8.84 · run by the SanaSocials partner team · affiliate manager: <b>Stefan Richter</b> · <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a></div>
     <nav class="legallinks" aria-label="Hub pages">
       <a href="tracking/">Tracking Guide</a>
       <a href="claims/">Claims Center</a>
