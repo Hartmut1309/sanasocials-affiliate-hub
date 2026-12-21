@@ -19,7 +19,7 @@ else:
     new_date = f"{d.strftime('%B')} {d.day}, {d.year}"
 
 t = open(path, encoding="utf-8").read()
-pat = re.compile(r'(<div class="flagpill">● <b>)(\d+)( offers live</b>[^<]*?updated )([^<]+)(</div>)')
+pat = re.compile(r'(<div class="flagpill">● (?:<a[^>]*>)?<b>)(\d+)( offers live</b>(?:</a>)?[^<]*?updated )([^<]+)(</div>)')
 hits = pat.findall(t)
 if len(hits) != 1:
     sys.exit(f"STOP: expected one hero pill, found {len(hits)}")
