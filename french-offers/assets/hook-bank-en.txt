@@ -1,5 +1,5 @@
 Sana Products French Offers: English hook bank for your French ads
-Version 9 December 2026 · affiliate-hub.sana-socials.com/french-offers/
+Version 21 December 2026 · affiliate-hub.sana-socials.com/french-offers/
 
 Starting points checked against the French label rules. Translate them into French for your ads.
 Keep every health statement to the exact French wording in french-claims-sheet.txt.
@@ -44,3 +44,19 @@ MetaboSana FR (metabolism, 35+, authorised zinc and chromium claims)
  4. Past 35, the simple daily routines are the ones people keep. Here is one.
  5. Why do so many metabolism ads never say what is actually in the capsule?
  6. The French edition of a German metabolism offer, on a French label.
+
+GlucoSana FR (blood sugar, 35+, authorised chromium claim)
+ 1. Chromium contributes to the maintenance of normal blood glucose levels. That line is on the French label.
+ 2. Turmeric, cocoa bean, cinnamon, olive leaf, gymnema and chromium picolinate. Here is what each one is, in one capsule.
+ 3. One capsule with food, 13 botanicals inside.
+ 4. Why do so many supplement ads never say what is in the capsule? Read the GlucoSana FR label.
+ 5. Past 35, a simple routine is the one people keep. One capsule a day with food.
+ 6. German GlucoSana, now on a French label.
+
+NeuroSana FR (nerve health, 35+, authorised magnesium claim)
+ 1. Magnesium contributes to normal functioning of the nervous system. That line is on the French label.
+ 2. Magnesium, alpha-lipoic acid, butcher's broom, L-carnitine, turmeric and coenzyme Q10. Here is what each one is, in one capsule.
+ 3. Why is butcher's broom on this French label?
+ 4. Why do supplement ads skip the label? Look at the six ingredients in NeuroSana FR.
+ 5. A simple daily routine for women and men 35 and over. One capsule a day.
+ 6. German NerveSana? Meet the French edition, NeuroSana FR.
