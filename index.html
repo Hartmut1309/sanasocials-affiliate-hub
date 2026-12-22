@@ -1178,6 +1178,7 @@
   .ixlist li.ixsoon{justify-content:flex-start}
   .ixlist li.ixsoon a{display:inline-block;border:1.25px dashed var(--line2);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700;color:var(--dim);text-decoration:none;white-space:normal}
   .ixlist li.ixsoon a:hover{color:var(--ink)}
+  /* v8.87 (22.12.2026): Top 5 headline, podium colours, tighter first screen. */
   /* v8.86 (22.12.2026): podium for the top 5, stronger hero text, one-line source note. */
   /* v8.85 (22.12.2026): only rank 1 is gold, ranks 2 to 5 share one neutral badge. */
   /* v8.84 (22.12.2026): most copied strip = top 5 with ranks, full names, button next to the name; order from Clarity, 30 days to 22.12. */
@@ -1351,8 +1352,8 @@
 @media(max-width:640px){.hero .fpx{display:none}.hero .flagpill{margin-bottom:8px;padding:5px 13px}.hero .eyebrow{font-size:17px!important}.hero h1{font-size:28px!important;line-height:1.12!important}.hero .h1sub{font-size:18px!important;line-height:1.28!important}.hero .hookp{font-size:18px;line-height:1.38;margin-top:7px;letter-spacing:-.01em}.hero .statstrip{margin-top:16px!important}}</style>
 <header class="hero">
   <div class="wrap">
-    <div class="flagpill">● <a class="flaglink" href="#offer-index"><b>26 offers live</b></a><span class="fpx">&nbsp;· German, English and French&nbsp;</span>&nbsp;·&nbsp;&nbsp;updated December 22, 2026</div>
-    <div class="eyebrow"><a class="herolink" href="#heroSrc" data-ev="hero_src">You buy the click either way. The most popular Digistore24 supplement earns <b>$5.61</b> per cart visitor</a></div>
+    <div class="toprow"><div class="flagpill">● <a class="flaglink" href="#offer-index"><b>26 offers live</b></a><span class="fpx">&nbsp;· German, English and French&nbsp;</span>&nbsp;·&nbsp;&nbsp;updated December 22, 2026</div>
+    <div class="eyebrow"><a class="herolink" href="#heroSrc" data-ev="hero_src">You buy the click either way. The most popular Digistore24 supplement earns <b>$5.61</b> per cart visitor</a></div></div>
     <h1><a class="herolink" href="#offer-2" data-ev="hero_keto">KetoSana Earns Affiliates $35.42 per Cart Visitor&nbsp;&mdash; <span class="l2"><span class="r1">#1 of 56</span> Supplements on the Official Digistore24 Marketplace</span></a></h1>
     <p class="h1sub"><a class="herolink" href="#doctor" data-ev="hero_doctor">A real Harvard-trained doctor out front, unlike typical Digistore24 and ClickBank offers</a></p>
     <p class="hookp">Your ad account is learning on some offer right now. On average, 100 cart visitors earn <b>$561</b> on the most popular supplement and <b class="win">$3,542</b> on KetoSana. January is the biggest weight-loss window of the year, so copy your links today and choose what your ads learn on.</p>
@@ -1363,8 +1364,8 @@
       <div class="stat" role="listitem"><b>4 of top 10</b><span>Supplements by earnings per cart visitor are ours</span></div>
       <div class="stat" role="listitem"><b>0.82%</b><span>MetaboSana refund and chargeback rate · lowest of 56 supplements</span></div>
     </div>
-    <p class="srcnote" id="heroSrc">Digistore24 Food Supplements data read 3 December 2026, 56 offers with statistics. Check it in the <a href="https://www.digistore24-app.com/app/en/affiliate/account/marketplace/all" target="_blank" rel="noopener">Digistore24 affiliate marketplace</a>. Current EPC of any offer and its time window: Stefan Richter, <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a></p>
-    <div class="herocta"><button class="btn primary" type="button" id="ctaId">Enter your Digistore24 ID to copy all links</button><a class="btn opcta" href="#apply">Apply for volume CPA terms &rarr;</a></div>
+    <div class="ctarow"><p class="srcnote" id="heroSrc">Digistore24 Food Supplements data read 3 December 2026, 56 offers with statistics. Check it in the <a href="https://www.digistore24-app.com/app/en/affiliate/account/marketplace/all" target="_blank" rel="noopener">Digistore24 affiliate marketplace</a>. Current EPC of any offer and its time window: Stefan Richter, <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a></p>
+    <div class="herocta"><button class="btn primary" type="button" id="ctaId">Enter your Digistore24 ID to copy all links</button><a class="btn opcta" href="#apply">Apply for volume CPA terms &rarr;</a></div></div>
     <style>.topcopy{padding:14px 18px 10px}.topcopy .tchead{margin-bottom:8px}.topcopy .tchead b{font-family:var(--disp);font-size:20px;font-weight:800;line-height:1.2}.topcopy .tchead span{font-size:14.5px}
 .topcopy .tclist li{gap:10px;padding:10px 0 6px}.topcopy .tcname{flex:0 0 auto;font-size:18px}.topcopy .tccopy.btn.small{font-size:14px;padding:6px 14px;margin-left:4px}
 .tcrank{flex:0 0 auto;width:34px;height:34px;border-radius:50%;display:inline-grid;place-items:center;font-family:var(--disp);font-size:18px;font-weight:800;color:#10264a;box-shadow:0 1px 3px rgba(60,40,0,.25)}.tcrank.r1{background:linear-gradient(180deg,#fbdc7c,#f0bd3e 55%,#e3a727)}.tcrank.r2,.tcrank.r3,.tcrank.r4,.tcrank.r5{background:color-mix(in srgb,var(--head) 12%,var(--card));color:var(--ink);box-shadow:none;border:1.5px solid var(--line2)}.topcopy .tcall a{font-weight:800;font-size:16px;color:var(--acc);line-height:34px}
@@ -1386,8 +1387,15 @@
 @media(max-width:640px){.topcopy{padding:12px 10px 0!important}.topcopy .tchead b{font-size:21px!important;line-height:1.15}.topcopy .tchead span{font-size:15px!important;line-height:1.35}.pod{gap:0 4px!important}}
 @media(max-width:380px){.pod .p4,.pod .p5{gap:7px}.pod .p4 .tcname,.pod .p5 .tcname{font-size:15px!important}.pod .p4 .tccopy.btn.small,.pod .p5 .tccopy.btn.small{padding:4px 9px!important}.hero h1{font-size:26.5px!important}.hero .eyebrow{font-size:16.5px!important}.hero .h1sub{font-size:17px!important}.hero .hookp{font-size:17px}.pod .p3{height:130px!important}.pod .p1 .tcname,.pod .p2 .tcname,.pod .p3 .tcname{font-size:15px!important}.pod .p1 .tccopy.btn.small,.pod .p2 .tccopy.btn.small,.pod .p3 .tccopy.btn.small{padding:4px 6px!important;font-size:13.5px!important}}
 </style>
-    <div class="topcopy" role="region" aria-label="Most copied offers">
-      <div class="tchead"><b>The 5 Most Copied Affiliate Offers &ndash; last 30 days to Dec. 22</b><span>One click copies every available link to the offer with your ID.</span></div>
+    <style>.pod .p2{background:linear-gradient(180deg,#dbe6f4,#b9cbe2)!important}.pod .p2 .tcname,.pod .p2 .pnum{color:#10264a!important}.pod .p3{background:#8A3A12!important}.pod .p3 .tcname,.pod .p3 .pnum{color:#fff!important}.pod .p4 .pnum,.pod .p5 .pnum{background:var(--card);color:var(--ink);border:2px solid var(--head)}
+@media(min-width:761px){.pod .p1{height:96px!important}.pod .p2{height:74px!important}.pod .p3{height:54px!important}.pod .p1 .pnum{font-size:50px}.pod .p2 .pnum{font-size:40px}.pod .p3 .pnum{font-size:32px}.pod .p4,.pod .p5,.pod .tcall{padding:0!important}.topcopy{padding-top:9px!important;margin-bottom:12px!important}.topcopy .tchead{margin-bottom:4px!important}.pod .p4 .tccopy.btn.small,.pod .p5 .tccopy.btn.small{padding:3px 13px!important}.pod .p4 .pnum,.pod .p5 .pnum{flex-basis:27px;height:27px;font-size:16px}}
+@media(min-width:1101px){.hero{padding-top:12px}.toprow{display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:center;gap:20px}.hero .toprow .flagpill{margin:0!important;white-space:nowrap;flex:0 0 auto}.ctarow{display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:center;gap:22px;margin:12px 0}.ctarow .herocta,.ctarow .srcnote{margin:0!important}.ctarow .herocta{flex:0 0 auto}.ctarow .srcnote{max-width:none}.hero .toprow .fpx{display:none}@media(max-width:1690px){.toprow{gap:10px}.hero .toprow .flagpill{font-size:13px;padding:4px 11px;gap:5px}}.ixhead{display:grid!important;grid-template-columns:auto 1fr;column-gap:14px;align-items:baseline}.ixhead b{grid-area:1/1}.ixhead i{grid-area:1/2;justify-self:end;margin:0!important}.ixhead>span{grid-column:1/-1}}@media(min-width:1101px) and (max-width:1240px){.toprow{display:block}.hero .toprow .flagpill{margin-bottom:8px!important}}@media(min-width:1241px) and (max-width:1330px){.hero .toprow .flagpill{font-size:12px;padding:3px 9px}}
+.hero .lede{color:var(--ink)}.pod .p2{box-shadow:inset 0 0 0 1px #8fa6c4}
+@media(min-width:761px){.topcopy{position:relative}.pod .tcall{position:absolute;right:20px;top:9px}.pod .tcall a{margin:0!important}.pod{grid-template-areas:"b a c . d" "b a c . e"!important}.pod .p4 .tccopy.btn.small,.pod .p5 .tccopy.btn.small{padding:5px 13px!important;min-height:34px}}
+@media(min-width:761px) and (max-width:1100px){.pod{grid-template-areas:"b a c" "d d d" "e e e"!important}.topcopy .tchead{padding-right:170px}.pod .p4,.pod .p5{padding:5px 0!important}}
+@media(min-width:1101px){.hero .statstrip{margin-top:22px!important}.hero .stat{padding:10px 16px 9px}}</style>
+    <div class="topcopy" role="region" aria-label="Top 5 most copied affiliate links">
+      <div class="tchead"><b>The Top 5 Most Copied Affiliate Links &ndash; last 30 days to Dec. 22</b><span>One click copies every available link to the offer with your ID.</span></div>
       <ol class="tclist pod podC" role="list">
         <li class="p1" data-mk="de"><span class="pnum" aria-hidden="true">1</span><a class="tcname" href="#offer-1">SlimSana <span>German</span></a><button class="btn small tccopy" type="button" data-card="offer-1" aria-label="Copy the SlimSana German links">Copy links</button></li>
         <li class="p2" data-mk="de"><span class="pnum" aria-hidden="true">2</span><a class="tcname" href="#offer-2">KetoSana <span>German</span></a><button class="btn small tccopy" type="button" data-card="offer-2" aria-label="Copy the KetoSana German links">Copy links</button></li>
@@ -3327,7 +3335,7 @@
 
 <footer>
   <div class="wrap">
-    <div><b>SanaSocials Affiliate Hub</b> · v8.86 · run by the SanaSocials partner team · affiliate manager: <b>Stefan Richter</b> · <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a></div>
+    <div><b>SanaSocials Affiliate Hub</b> · v8.87 · run by the SanaSocials partner team · affiliate manager: <b>Stefan Richter</b> · <a href="mailto:affiliates@sana-socials.com">affiliates@sana-socials.com</a></div>
     <nav class="legallinks" aria-label="Hub pages">
       <a href="tracking/">Tracking Guide</a>
       <a href="claims/">Claims Center</a>
