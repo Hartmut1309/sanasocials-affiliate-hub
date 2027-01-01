@@ -1163,6 +1163,13 @@ main>section:not(.hero){padding-top:34px!important;padding-bottom:30px!important
 .frhero .idcard .r input{width:clamp(150px,13.6vw,280px)!important;flex:none!important;min-width:0}
 .frhero .kpi{padding:8px 14px 9px!important}.frhero .kpi .l{font-size:clamp(12.5px,.86vw,16px)!important}
 .frhero .idcard .nofr,.frhero .idcard small,.frhero .heroslim,.frhero .herokit{font-size:clamp(12.5px,.86vw,16px)!important}}
+/* v8.108: resource buttons only as wide as their text, real pills; date badge never wider than its frame */
+#offerGrid .hc-card .hc-body .hc-resources{display:flex!important;flex-wrap:wrap!important;justify-content:flex-start;gap:8px!important}
+#offerGrid .hc-card .hc-body .hc-resources a{flex:0 0 auto!important;width:auto!important;margin:0!important;padding:6px 18px!important;border-radius:999px!important}
+#offerGrid .hc-card .hc-resources .hc-rl1{font-size:13.5px!important;white-space:nowrap}
+#offerGrid .hc-card .hc-badge{font-size:13px!important;max-width:none!important;width:max-content}
+@media(max-width:700px){#offerGrid .hc-card .hc-body .hc-resources a{padding:8px 15px!important}}
+@media(max-width:700px){#offerGrid .hc-card .hc-lrow{grid-template-columns:78px minmax(0,1fr) auto!important}#offerGrid .hc-card .hc-ckgroup .hc-lrow{grid-template-columns:128px minmax(0,1fr) auto!important}#offerGrid .hc-card .hc-lrow .hc-tag,#offerGrid .hc-card .hc-ckgroup .hc-lrow .hc-tag{min-width:0!important;font-size:13px!important}#offerGrid .hc-card .hc-lrow .hc-tag .hc-sub{font-size:13px!important}}
 </style>
 </head>
 <body>
@@ -1934,7 +1941,7 @@ main>section:not(.hero){padding-top:34px!important;padding-bottom:30px!important
         <div><a href="/" target="_blank" rel="noopener">All 27 offers on the main affiliate hub</a> · <a href="/tracking/">Tracking guide</a> · <a href="https://avaluequestconsulting.com/impressum-ds24-aff" rel="noopener">Imprint</a> · <a href="https://avaluequestconsulting.com/disclaimer-ds24-aff" rel="noopener">Disclaimer</a></div>
     <p class="disc">Market figures are third-party benchmarks with the sources named on this page; Marketplace counts are our own reads with their dates. German figures are results of our German offers, not a forecast for the French editions or a promise of individual results. Commission and CPA terms are confirmed individually and may change per traffic source. All promotion must follow the rules on this page and applicable law. These products are food supplements and are not intended to diagnose, treat, cure or prevent any disease. Images of France are illustrations.</p>
     <p class="disc"><b>Affiliates are responsible for their own funnels, advertising and bridge pages,</b> and for following the law in the markets they target.</p>
-    <span class="ver">French offers page · hub v8.107 · 1 January 2027</span>
+    <span class="ver">French offers page · hub v8.108 · 1 January 2027</span>
   </div>
 </footer>
 
