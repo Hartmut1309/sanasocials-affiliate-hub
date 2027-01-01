@@ -1189,6 +1189,13 @@ main>section:not(.hero){padding-top:34px!important;padding-bottom:30px!important
 .frhero .soon3 span{display:block;text-align:center;white-space:nowrap;margin:0 0 7px;font:700 clamp(13px,1.05vw,16px)/1 var(--sans);color:#fff;text-shadow:0 1px 6px rgba(5,12,32,.9)}
 :root[data-theme="light"] .frhero .soon3{border-left-color:#8A94AD}:root[data-theme="light"] .frhero .soon3 span{color:#0F1B3D;text-shadow:none}
 @media(max-width:900px){.frhero .frline{--row:100%;gap:10px}.frhero .soon3{padding-left:10px}.frhero .soon3 span{font-size:12px;margin-bottom:4px}}</style>
+<style>/* v8.119: first offer card inside the first screen, as on the German hub */
+.idcard .camd{display:inline-block;margin:8px 0 0;font-size:14px}.idcard .camd summary{cursor:pointer;color:#fff;text-decoration:underline;text-underline-offset:3px;list-style:none}.idcard .camd summary::-webkit-details-marker{display:none}
+.idcard .camd input{min-height:42px;width:230px;max-width:100%;margin-top:6px;border:1.5px solid rgba(255,255,255,.5);background:#fff!important;color:#0F1B3D!important;border-radius:10px;padding:0 12px;font:600 14.5px/1 var(--mono)}
+@media(max-width:700px){.idcard .camd input{font-size:16px}}
+@media(min-width:901px){.ushero .idcard{column-gap:14px!important}.ushero .heroslim,.ushero .camd,.ushero .idcard small{font-size:13.5px!important;letter-spacing:-.01em}}
+.epcline{font-size:14px;margin:4px 0 10px;color:var(--dim)}.epcline a{color:inherit;font-weight:700}
+:root[data-theme="light"] .frhero .camd summary{color:var(--ink)}.slimlinks{grid-template-columns:1fr!important}@media(min-width:1101px){.frhero .idcard>.camd{grid-column:1;grid-row:3;justify-self:end;text-align:right;margin:7px 0 0;font-size:13.5px}.frhero .idcard>.heroslim{align-self:start}.frhero .kpi{padding:7px 16px 8px!important}}</style>
 </head>
 <body>
 
@@ -1237,10 +1244,11 @@ main>section:not(.hero){padding-top:34px!important;padding-bottom:30px!important
     <div class="idcard" id="links">
           <label for="aff2">Your Digistore24 ID<span class="lg">: every link on this page becomes yours</span><span class="sm">: every link becomes yours</span></label>
           <div class="r"><input id="aff2" autocomplete="off" spellcheck="false" placeholder="your ID" aria-label="Your Digistore24 ID"><button class="btn btn-go" id="heroGo" type="button">Copy links for all 7 French offers</button></div>
+          <details class="camd" id="camd"><summary>Add a campaign key</summary><input id="cam" autocomplete="off" spellcheck="false" placeholder="e.g. fr-meta" aria-label="Campaign key, optional"></details>
           <button class="heroslim" id="heroSlim" type="button">or only the SlimSana FR links</button>
           <a class="herokit" href="assets/sana-french-offers-ad-set.zip" download>Download all seven launch kits (ZIP): ad images, hooks, French claims</a>
           <p class="nofr"><b>No French needed:</b> each kit has English hooks and the exact French claims to quote.</p>
-          <small>Your ID stays in your browser. No account yet? <a href="https://www.digistore24.com/" rel="noopener" target="_blank">Sign up free at Digistore24</a>.</small>
+          <small>No account yet? <a href="https://www.digistore24.com/" rel="noopener" target="_blank">Sign up free at Digistore24</a>.</small>
         </div>
     <ul class="heroterms" aria-label="Terms"><li><a class="htlink" href="#support" data-ev="fr_hero_cpa"><b>$140–180</b> CPA for volume<span class="lg"> (€120–150)</span></a></li><li><b>$75–321</b> order value<span class="lg"> (€69–294)</span></li><li><b>180 days</b> cookie</li><li><b>EU</b> shipping</li></ul>
     <div class="kpis" role="list">
@@ -1258,11 +1266,8 @@ main>section:not(.hero){padding-top:34px!important;padding-bottom:30px!important
     <span class="eyebrow">The seven live offers</span>
     <h2>Pick your niche, copy your link</h2>
 
-    <div class="getlinks slimlinks">
-      <p class="firsttest"><b>Where to start:</b> SlimSana FR. It carries an authorised EU health claim, so your ads have a line they may use, and weight loss is the broadest French demand. Already running German KetoSana? Add LigneSana FR, its French edition. Ask Stefan Richter (<a href="mailto:affiliates@sana-socials.com?subject=French%20offers%20EPC">affiliates@sana-socials.com</a>) for the current EPC on any offer, with its time window.</p>
-      <div class="camrow"><label for="cam">Campaign key (optional)</label><input id="cam" autocomplete="off" spellcheck="false" placeholder="e.g. fr-meta"><button class="btn btn-yel" id="copySlim" type="button">Copy the SlimSana FR links</button></div>
-      <input id="aff" type="hidden"><button id="copyAll" type="button" hidden>Copy all 28 French links</button>
-    </div>
+    <p class="epcline">Current EPC of any offer, with its time window: <a href="mailto:affiliates@sana-socials.com?subject=French%20offers%20EPC">ask Stefan</a>. Postback and pixel: <a href="/tracking/">tracking guide</a>.</p>
+    <div hidden><input id="aff"><button id="copyAll" type="button">all</button><button id="copySlim" type="button">slimsana</button></div>
 
     <div class="hcx"><div class="hc-langsec"><div class="offers" id="offerGrid">
 <article class="hc-card" data-cat="weight" id="offer-slimsana" style="--catc:var(--c-weight)">
@@ -1804,6 +1809,8 @@ main>section:not(.hero){padding-top:34px!important;padding-bottom:30px!important
       </article>
     </div>
 
+    <div class="getlinks slimlinks"><p class="firsttest"><b>Where to start:</b> SlimSana FR. It carries an authorised EU health claim, so your ads have a line they may use, and weight loss is the broadest French demand. Already running German KetoSana? Add LigneSana FR, its French edition.</p></div>
+
     <div class="cmpt">
       <table>
         <thead><tr><th class="k">Matched figures</th><th class="f">French</th><th class="de">German</th><th class="us">US</th></tr></thead>
@@ -2028,7 +2035,7 @@ function render(){
 }
 try{affEl.value=localStorage.getItem('pnq_aff')||'';camEl.value=localStorage.getItem('pnq_cam')||'';}catch(e){}
 var q=new URLSearchParams(location.search);if(q.get('aff')){affEl.value=clean(q.get('aff'));}
-affEl.addEventListener('input',render);if(aff2){aff2.addEventListener('input',function(){affEl.value=aff2.value;render();});aff2.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();document.getElementById('heroGo').click();}});}camEl.addEventListener('input',render);render();
+affEl.addEventListener('input',render);if(aff2){aff2.addEventListener('input',function(){affEl.value=aff2.value;render();});aff2.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();document.getElementById('heroGo').click();}});}camEl.addEventListener('input',render);render();if(camEl.value)document.getElementById('camd').open=true;
 function say(m){toast.textContent=m;toast.classList.add('show');clearTimeout(say.t);say.t=setTimeout(function(){toast.classList.remove('show');},2600);}
 function needId(){say('Enter your Digistore24 ID first, otherwise the links are not tracked');document.getElementById('links').scrollIntoView({behavior:'smooth',block:'center'});setTimeout(function(){aff2.focus({preventScroll:true});},450);}
 function copyText(t,msg){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){say(msg);},function(){fallback(t,msg);});}else fallback(t,msg);}
