@@ -1196,6 +1196,13 @@ main>section:not(.hero){padding-top:34px!important;padding-bottom:30px!important
 @media(min-width:901px){.ushero .idcard{column-gap:14px!important}.ushero .heroslim,.ushero .camd,.ushero .idcard small{font-size:13.5px!important;letter-spacing:-.01em}}
 .epcline{font-size:14px;margin:4px 0 10px;color:var(--dim)}.epcline a{color:inherit;font-weight:700}
 :root[data-theme="light"] .frhero .camd summary{color:var(--ink)}.slimlinks{grid-template-columns:1fr!important}@media(min-width:1101px){.frhero .idcard>.camd{grid-column:1;grid-row:3;justify-self:end;text-align:right;margin:7px 0 0;font-size:13.5px}.frhero .idcard>.heroslim{align-self:start}.frhero .kpi{padding:7px 16px 8px!important}}</style>
+<style>/* v8.120: first offer name inside the first screen */
+#offers{padding-top:12px!important}#offers .offhead h2{margin:0!important;font-size:clamp(23px,1.9vw,30px)!important;line-height:1.15!important}#offers .offhead .epcline{margin:0}
+@media(min-width:901px){#offers .offhead{display:flex;align-items:baseline;justify-content:space-between;gap:6px 28px;flex-wrap:wrap}#offers .hcx .offers{margin-top:10px!important}}
+@media(max-width:900px){#offers .offhead .epcline{margin-top:4px}}
+@media(min-width:1101px){.frhero{padding-bottom:12px!important}.frhero .wrap{padding-bottom:0!important}.frhero h1{font-size:clamp(34px,3.1vw,58px)!important;line-height:1.1!important}.frhero .kpi .l{line-height:1.3!important}.frhero .kpi{padding:6px 14px 7px!important}.frhero .kpi .n{font-size:clamp(24px,1.9vw,34px)!important}}
+/* low laptop screens: bottles 16% smaller, the same on all three hubs */@media(min-width:1101px) and (max-height:860px){.frhero .frline{--row:calc(min(74%,1180px)*.84)!important;margin-top:8px!important}}
+</style>
 </head>
 <body>
 
@@ -1252,8 +1259,8 @@ main>section:not(.hero){padding-top:34px!important;padding-bottom:30px!important
         </div>
     <ul class="heroterms" aria-label="Terms"><li><a class="htlink" href="#support" data-ev="fr_hero_cpa"><b>$140–180</b> CPA for volume<span class="lg"> (€120–150)</span></a></li><li><b>$75–321</b> order value<span class="lg"> (€69–294)</span></li><li><b>180 days</b> cookie</li><li><b>EU</b> shipping</li></ul>
     <div class="kpis" role="list">
-      <div class="kpi" role="listitem"><div class="n g">$144</div><div class="l">average commission per German KetoSana customer (€132), upsells included, January to 8&nbsp;October 2026</div></div>
-      <div class="kpi" role="listitem"><div class="n">49<small>%</small></div><div class="l">lower Meta cost per 1,000 health and wellness impressions in France than in the US: $8.25 vs $16.16, 12-month median, monthly costs vary</div></div>
+      <div class="kpi" role="listitem"><div class="n g">$144</div><div class="l">average commission per German KetoSana customer with upsells, January to 8&nbsp;October&nbsp;2026</div></div>
+      <div class="kpi" role="listitem"><div class="n">49<small>%</small></div><div class="l">lower Meta CPM in health and wellness, France vs US: $8.25 vs $16.16, 12-month median</div></div>
       <div class="kpi" role="listitem"><div class="n">10<small>vs about 132</small></div><div class="l">French vs English supplement offers on Digistore24, 21 December 2026</div></div>
       <a class="kpi kpilink" role="listitem" href="#offer-lignesana" data-ev="fr_hero_ligne"><div class="n g">$35.42</div><div class="l">per cart visitor on German KetoSana, #1 of 56 supplements; LigneSana FR is its French&nbsp;edition&nbsp;&rarr;</div></a>
     </div>
@@ -1263,10 +1270,7 @@ main>section:not(.hero){padding-top:34px!important;padding-bottom:30px!important
 <!-- OFFERS -->
 <section id="offers">
   <div class="wrap">
-    <span class="eyebrow">The seven live offers</span>
-    <h2>Pick your niche, copy your link</h2>
-
-    <p class="epcline">Current EPC of any offer, with its time window: <a href="mailto:affiliates@sana-socials.com?subject=French%20offers%20EPC">ask Stefan</a>. Postback and pixel: <a href="/tracking/">tracking guide</a>.</p>
+    <div class="offhead"><h2>Pick your niche, copy your link</h2><p class="epcline">Current EPC of any offer, with its time window: <a href="mailto:affiliates@sana-socials.com?subject=French%20offers%20EPC">ask Stefan</a>. Postback and pixel: <a href="/tracking/">tracking guide</a>.</p></div>
     <div hidden><input id="aff"><button id="copyAll" type="button">all</button><button id="copySlim" type="button">slimsana</button></div>
 
     <div class="hcx"><div class="hc-langsec"><div class="offers" id="offerGrid">

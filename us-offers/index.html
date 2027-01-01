@@ -1135,6 +1135,19 @@ main h2{font-size:clamp(26px,2.9vw,42px)}main .eyebrow+h2{margin-top:4px!importa
 @media(min-width:901px){.ushero .idcard{column-gap:14px!important}.ushero .heroslim,.ushero .camd,.ushero .idcard small{font-size:13.5px!important;letter-spacing:-.01em}}
 .epcline{font-size:14px;margin:4px 0 10px;color:var(--dim)}.epcline a{color:inherit;font-weight:700}
 </style>
+<style>/* v8.120: first offer name inside the first screen */
+#offers{padding-top:12px!important}#offers .offhead h2{margin:0!important;font-size:clamp(23px,1.9vw,30px)!important;line-height:1.15!important}#offers .offhead .epcline{margin:0}
+@media(min-width:901px){#offers .offhead{display:flex;align-items:baseline;justify-content:space-between;gap:6px 28px;flex-wrap:wrap}#offers .hcx .offers{margin-top:10px!important}}
+@media(max-width:900px){#offers .offhead .epcline{margin-top:4px}}
+@media(min-width:901px){.ushero{padding-bottom:14px!important}.ushero .wrap{padding-bottom:0!important}
+.ushero .idcard{grid-template-rows:auto;padding:12px 18px!important}.ushero .idcard label{margin-bottom:7px!important}
+.ushero .duo{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px;margin-top:9px;align-items:center}
+.ushero .duo .heroterms{display:grid!important;gap:4px!important;margin:0!important;justify-items:start}.ushero .duo .heroterms li{font-size:13px!important;padding:3px 10px!important}
+.ushero .duo .usnext{margin:0!important;padding:0 0 0 18px!important;border-top:0!important;border-left:1px solid rgba(255,255,255,.22);height:100%;display:flex;flex-direction:column;justify-content:space-between}
+.ushero .duo .usnext li{font-size:13.5px!important;line-height:1.3!important;margin:0!important}
+.ushero .uschart{padding:12px 20px!important}.ushero .uschart h2{margin:0 0 7px!important}.ushero .uschart .ub{margin-bottom:5px!important}.ushero .uschart p{margin:6px 0 0!important;font-size:12.5px!important;line-height:1.35!important}}
+/* low laptop screens: bottles 16% smaller, the same on all three hubs */@media(min-width:1101px) and (max-height:860px){.ushero .line{width:calc(min(74%,1180px)*.735)!important;margin-top:10px!important}}
+</style>
 </head>
 <body>
 
@@ -1180,8 +1193,7 @@ main h2{font-size:clamp(26px,2.9vw,42px)}main .eyebrow+h2{margin-top:4px!importa
         <details class="camd" id="camd"><summary>Add a campaign key</summary><input id="cam" autocomplete="off" spellcheck="false" placeholder="e.g. us-meta" aria-label="Campaign key, optional"></details>
         <button class="heroslim" id="heroSlim" type="button">or only PeakPeaceSana, the highest payout</button>
         <small>No account yet? <a href="https://www.digistore24.com/" rel="noopener" target="_blank">Sign up free at Digistore24</a>.</small>
-        <ul class="heroterms" aria-label="Terms"><li><b>65–75%</b> RevShare</li><li><a class="htlink" href="#support" data-ev="us_hero_cpa"><b>$140–180</b> CPA for volume</a></li><li><b>Up to 365 days</b> US cookie</li></ul>
-        <ul class="usnext"><li><b>Highest payout:</b> PeakPeaceSana, about $268 on 12 bottles, up to $593 with every upsell</li><li><b>Men’s traffic:</b> HeroSana, about $234 on the 8-jar order</li><li><b>Weight, blood sugar, nerves:</b> about $175 on the 6-bottle order</li></ul>
+        <div class="duo"><ul class="heroterms" aria-label="Terms"><li><b>65–75%</b> RevShare</li><li><a class="htlink" href="#support" data-ev="us_hero_cpa"><b>$140–180</b> CPA for volume</a></li><li><b>Up to 365 days</b> US cookie</li></ul><ul class="usnext"><li><b>Highest payout:</b> PeakPeaceSana, $268 on 12 bottles, up to $593 with every upsell</li><li><b>Men’s traffic:</b> HeroSana, about $234 on the 8-jar order</li><li><b>Weight, blood sugar, nerves:</b> about $175 on the 6-bottle order</li></ul></div>
       </div>
       <div class="uschart" id="chart">
         <h2>What one customer can pay you</h2>
@@ -1195,11 +1207,9 @@ main h2{font-size:clamp(26px,2.9vw,42px)}main .eyebrow+h2{margin-top:4px!importa
   </div>
 </section>
 
-<section id="offers" style="padding-top:40px">
+<section id="offers">
   <div class="wrap">
-    <span class="eyebrow">The nine live offers</span>
-    <h2 style="margin-top:14px">Pick your niche, copy your link</h2>
-    <p class="epcline">Current EPC of any offer, with its time window: <a href="mailto:affiliates@sana-socials.com?subject=US%20EPC">ask Stefan</a>. Postback and pixel: <a href="/tracking/">tracking guide</a>.</p>
+    <div class="offhead"><h2>Pick your niche, copy your link</h2><p class="epcline">Current EPC of any offer, with its time window: <a href="mailto:affiliates@sana-socials.com?subject=US%20EPC">ask Stefan</a>. Postback and pixel: <a href="/tracking/">tracking guide</a>.</p></div>
     <div hidden><input id="aff"><button id="copyAll" type="button">all</button><button id="copySlim" type="button">peakpeace</button></div>
     <div class="hcx"><div class="hc-langsec"><div class="offers" id="offerGrid">
 <article data-open="https://peakpeacesana.com/en/peakpeacesana-affiliate-page-ds24" class="hc-card" data-cat="nerve" id="offer-peakpeacesana" style="--catc:var(--c-nerve)">
