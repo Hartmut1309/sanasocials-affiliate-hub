@@ -1153,7 +1153,8 @@ main h2{font-size:clamp(26px,2.9vw,42px)}main .eyebrow+h2{margin-top:4px!importa
 @media(max-width:700px){.ushero .r3{flex-wrap:wrap;gap:8px}.ushero .r3 input{flex:1 1 40%!important;font-size:16px!important}.ushero .r3 #cam{padding:0 10px}.ushero .r3 .btn{flex:1 1 100%}}
 #offerGrid .hc-bottle.hc-wide{max-width:230px;object-fit:contain}
 #offerGrid .hc-card .hc-note{font-size:13px;color:var(--dim)}
-</style></head>
+</style><style>/* v8.114 */#links{scroll-margin-top:110px}@media(min-width:1101px){.ushero h1{font-size:clamp(28px,3.05vw,56px)!important;white-space:nowrap}}.ushero .camd{display:inline-block;margin:8px 0 0;font-size:14px}@media(min-width:901px){.ushero .idcard{column-gap:14px!important}.ushero .heroslim,.ushero .camd,.ushero .idcard small{font-size:13.5px!important;letter-spacing:-.01em}}.ushero .camd summary{cursor:pointer;color:#fff;text-decoration:underline;text-underline-offset:3px;list-style:none}.ushero .camd summary::-webkit-details-marker{display:none}.ushero .camd input{min-height:42px;width:230px;max-width:100%;margin-top:6px;border:1.5px solid rgba(255,255,255,.5);background:#fff!important;color:#0F1B3D!important;border-radius:10px;padding:0 12px;font:600 14.5px/1 var(--mono)}:root[data-theme="light"] .ushero .camd summary{color:#fff}</style>
+</head>
 <body>
 
 <header class="top">
@@ -1190,13 +1191,14 @@ main h2{font-size:clamp(26px,2.9vw,42px)}main .eyebrow+h2{margin-top:4px!importa
 <section class="ushero">
   <div class="wrap">
     <p class="preh"><span class="lg">German KetoSana is #1 of 56 supplements on the Digistore24 marketplace</span><span class="sm">German KetoSana, #1 of 56 supplements</span></p>
-    <h1 id="h1"><span class="lg"><em>$35.42</em> per cart visitor. The most popular earns $5.61</span><span class="sm"><em>$35.42</em> vs $5.61 per cart visitor</span></h1>
-    <p class="sub"><span class="lg">11 native German offers at 65–75% RevShare on every upsell, or a $140–180 CPA for volume. You need no German</span><span class="sm">65–75% RevShare, or $140–180 CPA</span></p>
-    <img class="line" src="img/de-lineup-v1.png" width="2000" height="302" alt="The German offers: KetoSana, SlimSana, MetaboSana, CleanseSana, GlucoSana, VigorSana, NerveSana, HeroSana Caliber, PeakPeaceSana and GlucoTrust">
+    <h1 id="h1"><span class="lg"><em>$35.42</em> per cart visitor vs $5.61 on the most popular supplement</span><span class="sm"><em>$35.42</em> vs $5.61 per cart visitor</span></h1>
+    <p class="sub"><span class="lg">11 native German offers at 65–75% RevShare on every upsell, or a $140–180 CPA for volume. No German needed</span><span class="sm">65–75% RevShare. No German needed</span></p>
+    <img class="line" src="img/de-lineup-v2.png" width="2120" height="330" alt="The German offers: KetoSana, SlimSana, MetaboSana, CleanseSana, GlucoSana, VigorSana, NerveSana, HeroSana Caliber, PeakPeaceSana, CurcumaSana from the VitaSana collection, and GlucoTrust">
     <div class="usgrid">
       <div class="idcard" id="links">
         <label for="aff2">Enter your Digistore24 ID, every link becomes yours</label>
-        <div class="r r3"><input id="aff2" autocomplete="off" spellcheck="false" placeholder="your ID" aria-label="Your Digistore24 ID"><input id="cam" autocomplete="off" spellcheck="false" placeholder="campaign key" aria-label="Campaign key, optional"><button class="btn btn-go" id="heroGo" type="button">Copy all 11 German links</button></div>
+        <div class="r r3"><input id="aff2" autocomplete="off" spellcheck="false" placeholder="your ID" aria-label="Your Digistore24 ID"><button class="btn btn-go" id="heroGo" type="button">Copy links for all 11 German offers</button></div>
+        <details class="camd" id="camd"><summary>Add a campaign key</summary><input id="cam" autocomplete="off" spellcheck="false" placeholder="e.g. de-meta" aria-label="Campaign key, optional"></details>
         <button class="heroslim" id="heroSlim" type="button">or only the KetoSana links, the top earner</button>
         <small>No account yet? <a href="https://www.digistore24.com/" rel="noopener" target="_blank">Sign up free at Digistore24</a>.</small>
         <ul class="heroterms" aria-label="Terms"><li><b>65–75%</b> RevShare</li><li><a class="htlink" href="#support" data-ev="de_hero_cpa"><b>$140–180</b> CPA for volume</a></li><li><b>180 days</b> cookie</li></ul>
@@ -1851,7 +1853,7 @@ function render(){
 }
 try{affEl.value=localStorage.getItem('pnq_aff')||'';camEl.value=localStorage.getItem('pnq_cam')||'';}catch(e){}
 var q=new URLSearchParams(location.search);if(q.get('aff')){affEl.value=clean(q.get('aff'));}
-affEl.addEventListener('input',render);if(aff2){aff2.addEventListener('input',function(){affEl.value=aff2.value;render();});aff2.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();document.getElementById('heroGo').click();}});}camEl.addEventListener('input',render);render();
+affEl.addEventListener('input',render);if(aff2){aff2.addEventListener('input',function(){affEl.value=aff2.value;render();});aff2.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();document.getElementById('heroGo').click();}});}camEl.addEventListener('input',render);render();if(camEl.value)document.getElementById('camd').open=true;
 function say(m){toast.textContent=m;toast.classList.add('show');clearTimeout(say.t);say.t=setTimeout(function(){toast.classList.remove('show');},2600);}
 function needId(){say('Enter your Digistore24 ID first, otherwise the links are not tracked');document.getElementById('links').scrollIntoView({behavior:'smooth',block:'center'});setTimeout(function(){aff2.focus();},450);}
 function copyText(t,msg){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){say(msg);},function(){fallback(t,msg);});}else fallback(t,msg);}
