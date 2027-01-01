@@ -1182,6 +1182,13 @@ main>section:not(.hero){padding-top:34px!important;padding-bottom:30px!important
 @media(min-width:701px){.frline .live7{width:73.5vw!important;max-width:1290px!important}}
 @media(max-width:700px){.frhero .wrap{display:flex!important;flex-direction:column}.frhero .frline{order:1!important;margin-top:12px!important}.frhero .heroterms{order:2!important}.frhero .kpis{order:3!important}.frhero .idcard{margin-top:10px!important}}</style>
 <style>/* v8.115 */.frhero h1{font-size:clamp(36px,4.1vw,84px)!important}@media(max-width:1100px){.frhero h1{font-size:clamp(23px,7.1vw,72px)!important}}</style>
+<style>/* v8.118: bottles as tall as on the German hub, coming soon smaller */.frhero .frline{--row:min(74%,1180px);display:flex!important;align-items:flex-end;gap:clamp(10px,1.5vw,28px)}
+.frhero .frline .live7{width:calc(var(--row)*0.5717)!important;max-width:none!important;flex:0 0 auto}
+.frhero .soon3{flex:0 0 auto;width:calc(var(--row)*0.1601);padding-left:clamp(10px,1.5vw,28px);border-left:1px solid rgba(255,255,255,.45);box-sizing:content-box}
+.frhero .soon3 img{display:block;width:100%;height:auto;filter:drop-shadow(0 10px 14px rgba(0,0,0,.45))}
+.frhero .soon3 span{display:block;text-align:center;white-space:nowrap;margin:0 0 7px;font:700 clamp(13px,1.05vw,16px)/1 var(--sans);color:#fff;text-shadow:0 1px 6px rgba(5,12,32,.9)}
+:root[data-theme="light"] .frhero .soon3{border-left-color:#8A94AD}:root[data-theme="light"] .frhero .soon3 span{color:#0F1B3D;text-shadow:none}
+@media(max-width:900px){.frhero .frline{--row:100%;gap:10px}.frhero .soon3{padding-left:10px}.frhero .soon3 span{font-size:12px;margin-bottom:4px}}</style>
 </head>
 <body>
 
@@ -1224,7 +1231,8 @@ main>section:not(.hero){padding-top:34px!important;padding-bottom:30px!important
     <h1 id="h1"><span class="lg">In French, only <em>three</em> rival supplement offers</span><span class="sm">In French, only <em>three</em> rivals</span></h1>
     <p class="sub" id="sub"><span class="lg">The other seven are ours: 65–75% RevShare through the whole funnel, or a $140–180 CPA for volume, in a $3.3&nbsp;bn market</span><span class="sm">The other seven are ours: 65–75% RevShare</span></p>
     <div class="frline">
-      <img class="live7" src="img/hero-line-7-v2.png" alt="Bottles of the seven French offers: SlimSana, LigneSana, MetaboSana, FloraVitaSana, GlucoSana, NeuroSana and VigorSana" width="1838" height="330">
+      <img class="live7" src="img/hero-line-7-v3.png" alt="Bottles of the seven French offers: SlimSana, LigneSana, MetaboSana, FloraVitaSana, GlucoSana, NeuroSana and VigorSana" width="1212" height="330">
+      <div class="soon3"><span>Coming soon</span><img src="img/hero-soon-v3.png" alt="Coming soon in French: HeroSana Caliber and PeakPeaceSana (CogniPeakSana and CogniPeaceSana)" width="363" height="240"></div>
     </div>
     <div class="idcard" id="links">
           <label for="aff2">Your Digistore24 ID<span class="lg">: every link on this page becomes yours</span><span class="sm">: every link becomes yours</span></label>
