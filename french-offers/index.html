@@ -1036,6 +1036,121 @@ a.kpilink:hover .l{text-decoration:underline}
 @media(max-width:480px){.top .hubpill,.top .mkpill{height:34px;font-size:13.5px!important;padding:0 10px 0 4px!important;gap:6px}.top .hubpill .dot,.top .mkpill .fl{width:24px;height:24px}}
 @media(max-width:900px){.top .mkpill{margin-right:auto}}
 @media(max-width:400px){.top .wrap{gap:8px;padding-left:10px;padding-right:10px}.hubpill{font-size:13px!important;padding-right:10px!important}}</style>
+<style id="compact-v8105">
+/* v8.105 (01.01.2027): one-line headlines, everything that sells above the fold, tighter sections */
+.frhero .sm{display:none}.frhero .preh,.frhero h1,.frhero .sub{white-space:nowrap;max-width:none!important;margin:0!important}
+.frhero{container-type:normal!important;height:auto!important;padding:12px 0 16px!important}
+.frhero .wrap{display:block!important;position:relative!important;width:auto!important;max-width:none!important;height:auto!important;padding:0 clamp(20px,3.6vw,72px)!important}
+.frhero .preh{color:#FFC94D;font-weight:800;font-size:clamp(15px,1.45vw,26px);line-height:1.35}
+.frhero h1{font-size:clamp(38px,4.35vw,88px)!important;line-height:1.1!important}
+.frhero .sub{font-size:clamp(14.5px,1.4vw,27px)!important;line-height:1.4!important;margin-top:4px!important;color:#fff!important}
+.frhero .preh,.frhero h1,.frhero .sub{text-shadow:0 2px 14px rgba(5,12,32,.8)}
+.frline{display:flex;align-items:flex-end;gap:clamp(18px,2.2vw,44px);margin:10px 0 0}
+.frline .live7{display:block;width:44vw;max-width:900px;height:auto;filter:drop-shadow(0 14px 18px rgba(0,0,0,.45))}
+.soon1{display:flex;flex-direction:column;align-items:center;gap:6px;border-left:1px solid rgba(255,255,255,.4);padding-left:clamp(14px,1.6vw,32px)}
+.soon1 img{display:block;width:12.5vw;max-width:255px;height:auto;aspect-ratio:796/520;object-fit:cover;filter:drop-shadow(0 10px 14px rgba(0,0,0,.45))}
+.soon1 .soon-lab{font:700 13px/1 var(--sans);color:#fff;background:rgba(10,21,48,.78);border:1px dashed rgba(255,255,255,.6);border-radius:999px;padding:6px 12px;white-space:nowrap}
+.frhero .idcard{max-width:none!important;padding:12px 18px!important;margin-top:12px;background:rgba(10,21,48,.78)}
+.frhero .idcard label{margin-bottom:7px!important;font-size:14.5px!important}
+.frhero .idcard small{display:block!important;margin:0!important}.frhero .idcard .nofr{margin:0!important}.frhero .heroslim,.frhero .herokit{margin:0!important}
+.frhero .heroterms{margin-top:10px!important}.frhero .heroterms li{font-size:15px;padding:7px 14px}
+.frhero .kpis{max-width:none!important;margin-top:10px!important;border-radius:14px!important;background:rgba(10,21,48,.74)}
+.frhero .kpi{padding:10px 16px 11px!important;border-bottom:0!important}
+.frhero .kpi .n{font-size:clamp(26px,2.3vw,44px)!important}.frhero .kpi .l{font-size:clamp(14px,1vw,18px)!important;line-height:1.35!important;margin-top:4px!important}
+@media(min-width:1101px){
+.frhero:before{width:auto!important;left:0;background:linear-gradient(180deg,rgba(10,21,48,.86) 0%,rgba(10,21,48,.55) 24%,rgba(10,21,48,0) 44%),linear-gradient(90deg,rgba(10,21,48,.94) 0%,rgba(10,21,48,.72) 45%,rgba(10,21,48,.1) 74%),url(img/fr-eiffel-v2.jpg) right 30%/cover no-repeat!important}
+:root[data-theme="light"] .frhero:before{background:linear-gradient(180deg,rgba(255,255,255,.95) 0%,rgba(255,255,255,.78) 22%,rgba(255,255,255,0) 44%),linear-gradient(90deg,rgba(255,255,255,.94) 0%,rgba(255,255,255,.72) 45%,rgba(255,255,255,.08) 74%),url(img/fr-eiffel-v2.jpg) right 30%/cover no-repeat!important}
+.frhero .idcard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);column-gap:24px;row-gap:3px;width:min(100%,1180px);box-sizing:border-box}
+.frhero .idcard>label{grid-column:1;grid-row:1}.frhero .idcard>.r{grid-column:1;grid-row:2/span 3;align-self:start}
+.frhero .idcard>.heroslim{grid-column:2;grid-row:1;justify-self:start}.frhero .idcard>.herokit{grid-column:2;grid-row:2}.frhero .idcard>.nofr{grid-column:2;grid-row:3}.frhero .idcard>small{grid-column:2;grid-row:4}.frhero .idcard .nofr,.frhero .idcard small{white-space:nowrap;letter-spacing:-.01em}
+.frhero .kpis{grid-template-columns:repeat(4,minmax(0,1fr))!important}.frhero .kpi:not(:last-child){border-right:1px solid rgba(255,255,255,.14)!important}
+}
+:root[data-theme="light"] .frhero .preh{color:var(--fr)}:root[data-theme="light"] .frhero .sub{color:var(--ink)!important}
+:root[data-theme="light"] .frhero .preh,:root[data-theme="light"] .frhero h1,:root[data-theme="light"] .frhero .sub{text-shadow:0 0 12px rgba(255,255,255,.9)}
+:root[data-theme="light"] .frhero .idcard,:root[data-theme="light"] .frhero .kpis{background:rgba(255,255,255,.93)}
+:root[data-theme="light"] .soon1{border-left-color:var(--line2)}
+@media(max-width:1100px){.frhero .lg{display:none}.frhero .sm{display:inline}.frhero .preh{font-size:clamp(15px,4.5vw,30px)}.frhero h1{font-size:clamp(28px,9.2vw,76px)!important}.frhero .sub{font-size:clamp(14px,4.15vw,28px)!important}
+.frhero .wrap{padding:0 20px!important}.frline{display:block}.frline .live7{width:100%;max-width:none}.soon1{flex-direction:row;justify-content:center;border:0;padding:0;margin-top:8px;gap:12px}.soon1 img{width:auto;height:64px}.frhero .kpis{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+.frhero .idcard>.heroslim,.frhero .idcard>.herokit,.frhero .idcard>.nofr,.frhero .idcard>small{margin-top:7px!important}}
+@media(max-width:700px){.frhero .wrap{padding:0 14px!important}.frhero .kpis{grid-template-columns:1fr 1fr!important}.frhero .kpi:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.14)!important}.frhero .kpi{padding:9px 12px!important}.frhero .kpi .n{font-size:25px!important}.frhero .heroterms{gap:6px!important}.frhero .heroterms li{font-size:13px;padding:6px 10px}.frhero .idcard{padding:11px 13px!important}}
+/* sections */
+section{padding:38px 0}.wrap{max-width:1400px}main .lead{max-width:none!important;font-size:clamp(16px,1.25vw,19px)!important;line-height:1.5;margin:6px 0 0!important}
+main h2{font-size:clamp(26px,2.9vw,42px)!important;margin-top:4px!important;max-width:none!important}
+#offers{padding:24px 0 20px}
+.getlinks{padding:14px 22px!important;margin-top:14px!important;gap:10px 26px!important;border-radius:18px!important}.getlinks h3{font-size:23px!important}.getlinks p{margin:4px 0 0!important;font-size:15.5px!important;line-height:1.42!important}.getlinks .src{font-size:13.5px!important}.idform{gap:8px!important}.idform input{padding:11px 14px!important}.getlinks .btn{padding:12px 18px!important;font-size:15px!important}.firsttest{padding:9px 14px!important}
+#offers .hcx .offers{margin-top:14px!important;gap:14px!important}#offers .hcx,#offers .hc-langsec{margin-bottom:0!important;padding-bottom:0!important}
+#offerGrid .hc-card header{padding:12px 20px 10px!important}#offerGrid .hc-card .hc-subhead{line-height:1.4!important;margin-top:4px!important;max-width:none!important}
+#offerGrid .hc-kpi{padding:6px 12px!important;line-height:1.3!important}#offerGrid .hc-kpi span{line-height:1.3!important}
+#offerGrid .hc-body{padding:10px 20px 12px!important}#offerGrid .hc-fmtline{line-height:1.42!important;margin:8px 0 2px!important;padding-top:8px!important;padding-bottom:8px!important}
+#offerGrid .hc-resources{margin-top:8px!important;gap:8px!important}#offerGrid .hc-resources a{padding-top:6px!important;padding-bottom:6px!important;line-height:1.25!important}
+.soon{margin-top:14px!important;padding:12px 16px!important}
+.stats4{margin-top:14px!important;gap:12px!important}.stat{padding:12px 16px!important}.stat .gt{margin-bottom:6px!important}.stat .n{font-size:30px!important}.stat p,.mpx p{margin-top:4px!important;font-size:14.5px!important;line-height:1.4!important}
+.mpxh{margin-top:20px!important;font-size:21px!important}.mpx{margin-top:10px!important}.mpx>div{padding:12px 16px!important}.mpx b.n{font-size:29px!important}
+.steps{margin-top:14px!important;gap:12px!important}.step{padding:13px 16px 13px 58px!important}.step:before{position:absolute;left:14px;top:14px;width:32px!important;height:32px!important;border-radius:10px!important;margin:0!important;font-size:16px!important}.step h4{margin-bottom:3px!important;font-size:17px!important}.step p{line-height:1.42!important}
+.allzip.top{margin:12px 0 0!important;padding:10px 18px!important}.atabs{margin-top:12px!important}.atab{padding:8px 14px!important}.apanel{margin-top:12px!important;padding:14px 18px!important}.kitzip{padding:8px 12px!important;margin-bottom:8px!important}
+.hooks{gap:6px!important}.hooks li{padding:6px 8px 6px 12px!important;line-height:1.35!important}.hooks button{border-radius:999px!important}.apanel h4{margin-bottom:6px!important}.aclaim{margin-top:8px!important}
+.alist{margin-top:8px!important}.alist li{padding:5px 0!important}
+.why-head{gap:28px!important}.whyph{min-height:150px!important}
+.claims{margin-top:14px!important}.claims th{padding:8px 14px!important}.claims td{padding:7px 14px!important;line-height:1.4}.claims .fr-q{margin-bottom:2px!important;line-height:1.35!important}.claims .free{margin-bottom:1px!important}
+.say3,.tr3{margin-top:12px!important;gap:12px!important}.say3>div,.tr3>div{padding:12px 16px!important}.say3 h4,.tr3 h4{margin-bottom:4px!important}.say3 ul,.tr3 ul{line-height:1.42}.dl{margin-top:12px!important}
+.track4{margin-top:12px!important}.track4>div{padding:10px 16px!important}.track4 span{display:block;line-height:1.4}
+#rules{padding-top:10px!important}.wfacts{margin-top:12px!important;gap:10px!important}.wfact{padding:11px 14px!important}.wfact p{margin-top:4px!important;line-height:1.4!important}.wfact .n{font-size:26px!important}details.more{margin-top:14px!important}details.more>summary{padding:12px 0!important}
+.sgrid{margin-top:14px!important;gap:16px!important}.scard{padding:14px 20px!important}.scard .big{font-size:36px!important}.scard h3{margin:4px 0!important;font-size:21px!important}.scard p,.scard li{line-height:1.42}.scard p{margin-top:6px!important;margin-bottom:6px!important}.opform{gap:7px!important;margin-top:8px!important}.opform input,.opform select{min-height:42px!important}
+.ed-table{margin-top:12px!important}.ed-table th,.ed-table td{padding:6px 14px!important}.ed-wrap{margin-top:0!important}.hubcard{margin-top:14px!important;padding:13px 20px!important}.hubcard h3{font-size:20px!important}
+#faq{padding-top:10px!important}.faq{margin-top:12px!important;gap:8px!important}.faq summary{padding:11px 0!important;font-size:16px!important}
+.band .wrap{padding-top:36px!important;padding-bottom:36px!important}.closer .btns{margin-top:14px!important}footer{padding:26px 0!important}
+@media(min-width:901px){.faq{grid-template-columns:1fr 1fr;align-items:start}.claims td:nth-child(2){width:50%}.agrid{grid-template-columns:.9fr 1.1fr!important;gap:22px!important}.athumbs{grid-template-columns:1fr .8fr .5625fr 1.2fr!important}.alist{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}}
+@media(min-width:1180px){#offerGrid .hc-body{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;grid-template-areas:"links ck" "fmt ck" "fmt pid" "tog frx" "res res" "more more"!important;grid-template-rows:auto auto 1fr auto auto auto!important;column-gap:20px}
+#offerGrid .hc-body>.hc-moretoggle{grid-area:tog!important;justify-self:start!important;margin:6px 0 0!important}#offerGrid .hc-body>.hc-cardfoot{grid-area:tog!important;justify-self:end!important;align-self:center!important;margin:6px 0 0!important}#offerGrid .hc-body>.hc-frxbox{margin-top:6px!important;align-self:center}}
+@media(max-width:700px){section{padding:28px 0}.wrap{padding:0 14px}main h2{font-size:clamp(19px,5.75vw,25px)!important}main .lead{font-size:16px!important;line-height:1.45}
+.getlinks{padding:14px!important}.cbtns .btn{width:100%;white-space:nowrap;padding:12px 8px!important;font-size:14px!important}.idform label{font-size:13px!important;white-space:nowrap;letter-spacing:-.02em}
+#offerGrid .hc-card header{padding:12px 14px 10px!important;gap:8px!important}#offerGrid .hc-card h3{font-size:19px!important;line-height:1.2!important}#offerGrid .hc-eyebrow2{font-size:13px!important;line-height:1.35!important}#offerGrid .hc-subhead{font-size:15.5px!important}#offerGrid .hc-kpi{padding:7px 9px!important}#offerGrid .hc-body{padding:10px 14px 14px!important}#offerGrid .hc-fmtline{font-size:14.5px!important}
+#offerGrid .hc-lrow{grid-template-columns:84px minmax(0,1fr) auto!important;align-items:center}#offerGrid .hc-lrow .hc-tag{grid-column:auto!important;font-size:12px!important}#offerGrid .hc-ckgroup{gap:5px!important;padding:9px 10px!important}#offerGrid .hc-linkrows{gap:5px!important}#offerGrid .hc-ckhead span{display:none}#offerGrid .hc-resources a:last-child{grid-column:1/-1}
+.stats4{grid-template-columns:1fr 1fr!important;gap:8px!important}.stat{padding:10px 12px!important}.stat .n{font-size:25px!important}.steps{gap:8px!important}.whyph:not(.big){display:none}.wfacts{grid-template-columns:1fr 1fr!important}.wfact{padding:9px 11px!important}.ed-table{font-size:14px}.ed-table th,.ed-table td{padding:6px 7px!important}}
+@media(min-width:901px){.agrid>div:first-child{display:block}.abanners>div{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:center}.abanners img[style]{width:auto!important;max-width:100%!important;margin:0!important}.abanners>img{height:126px!important}.abanners>div>img:first-child{height:126px!important}.athumbs img{width:auto;max-width:100%;height:190px;object-fit:contain;object-position:left}}
+.wfact p,.whyph p{max-width:none}
+#why .why-head{align-items:stretch}#why .whyph.big{aspect-ratio:auto!important;min-height:200px}#why h2{font-size:clamp(24px,2.35vw,36px)!important;white-space:nowrap}@media(max-width:700px){#why h2{font-size:clamp(15px,4.9vw,24px)!important}#why .whyph.big{min-height:150px!important}}
+/* second pass */
+main>section:not(.hero){padding-top:34px!important;padding-bottom:30px!important}main>section.band{padding:0!important}#offers{padding-top:22px!important}#rules,#faq{padding-top:8px!important}
+.wrap,.top .wrap,footer .wrap{max-width:none!important;padding-left:clamp(20px,3.6vw,72px)!important;padding-right:clamp(20px,3.6vw,72px)!important}
+#offers .hcx{margin-left:0!important;margin-right:0!important;padding-left:0!important;padding-right:0!important}
+@media(min-width:1101px) and (max-width:1299px){.frhero .idcard .nofr,.frhero .idcard small{white-space:normal}}
+@media(min-width:901px){#rules .say3{grid-template-columns:.8fr 1.7fr .8fr}#rules .say3 ul{columns:1}}
+.alist a{white-space:nowrap}
+@media(max-width:700px){.wrap,.top .wrap,footer .wrap{padding-left:14px!important;padding-right:14px!important}main>section:not(.hero){padding-top:24px!important;padding-bottom:22px!important}main>section.band{padding:0!important}
+#offerGrid .hc-card .hc-kpis{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important}#offerGrid .hc-kpi:first-child{grid-column:1/-1}#offerGrid .hc-kpi b{font-size:14px!important;letter-spacing:-.04em;white-space:nowrap}#offerGrid .hc-kpi span{font-size:12px!important}#offerGrid .hc-kpi:not(:first-child) span{display:block}
+#offerGrid .hc-card header{position:relative}#offerGrid .hc-bottle{position:absolute!important;left:8px;top:48px;width:38px!important;height:auto!important;max-height:none!important;margin:0!important}#offerGrid .hc-badge{margin-left:36px!important;padding:4px 10px!important}
+.ed-table{font-size:12.5px!important}.ed-table th,.ed-table td{padding:5px!important}.ed-table th{font-size:11.5px!important;letter-spacing:0!important}.why-head h2{letter-spacing:-.03em}}
+/* third pass: design unit and full screen width */
+#offers .hcx .offers{width:auto!important;margin-left:0!important;margin-right:0!important}
+.wrap,.top .wrap,footer .wrap,.frail .wrap,.frhero .wrap{max-width:none!important;padding-left:clamp(14px,1.5vw,28px)!important;padding-right:clamp(14px,1.5vw,28px)!important}
+#links{scroll-margin-top:110px}
+.frhero .idcard{width:auto!important}.frhero .kpis,.frhero .idcard{background:rgba(10,21,48,.84)}
+.slimlinks{grid-template-columns:minmax(0,1fr) auto!important;padding:10px 14px!important}.slimlinks .firsttest{grid-column:auto!important;border:0!important;background:none!important;padding:0!important}
+.camrow{display:flex;align-items:center;gap:10px}.camrow label{font:700 14px/1.2 var(--sans);color:#E4EBFA;white-space:nowrap}.camrow input{width:150px;min-height:44px;border:2px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;border-radius:12px;padding:0 12px;font:700 15px/1 var(--mono)}
+:root[data-theme="light"] .camrow label{color:var(--ink)}:root[data-theme="light"] .camrow input{background:#fff;border-color:var(--line2);color:var(--ink)}
+.foldbtn{display:none}
+.src,.getlinks .src,footer .disc,footer .ver,.frhero .idcard small,.claims td.o small,.scard small.note2,.stat .gt,.claims .rec,.soon1 .soon-lab{font-size:14px!important}.frhero .idcard small{color:#C9D5F0}
+#offerGrid .hc-card .hc-lrow .hc-tag,#offerGrid .hc-card .hc-lrow .hc-url,#offerGrid .hc-card .hc-kpi span,#offerGrid .hc-card .hc-frxbox,#offerGrid .hc-card .hc-pidwrap,#offerGrid .hc-card .hc-pidwrap *,#offerGrid .hc-card .hc-fmtline,#offerGrid .hc-card .hc-ckhead,#offerGrid .hc-card .hc-ckhead span,#offerGrid .hc-card .hc-eyebrow2{font-size:14px!important}
+#offerGrid .hc-card .hc-lrow .hc-tag .hc-sub{display:inline!important;font-size:14px!important;margin:0 0 0 4px!important}#offerGrid .hc-card .hc-lrow .hc-tag{display:block!important;align-self:center;white-space:nowrap;flex-basis:auto!important;min-width:104px}#offerGrid .hc-ckgroup .hc-lrow .hc-tag{min-width:146px!important}
+#offerGrid .hc-card .hc-resources .hc-rl1{font-size:14px!important}#offerGrid .hc-card .hc-resources .hc-rl2{display:none}
+#offerGrid .hc-card .hc-cardfoot .hc-copyall{background:#FFA41C!important;border:1px solid #FF8F00!important;color:#0F1111!important;border-radius:999px!important;padding:8px 18px!important;font-weight:800}
+#offerGrid .hc-card .hc-resources a[download]{background:#FFD814!important;border-color:#FCD200!important}
+#offerGrid .hc-card .hc-moretoggle,#offerGrid .hc-card .hc-copy{border-radius:999px!important}
+#offerGrid .hc-badge{white-space:nowrap}
+@media(max-width:1100px){.slimlinks{grid-template-columns:minmax(0,1fr)!important}}
+@media(max-width:700px){.camrow{flex-wrap:wrap}.camrow input{flex:1;min-width:120px}.camrow .btn{width:100%}
+.frhero .heroterms{display:grid!important;grid-template-columns:auto auto;justify-content:start}.frhero .heroterms li{font-size:14px;padding:6px 11px}
+.foldbtn{display:flex;justify-content:center;align-items:center;gap:6px;width:100%;min-height:46px;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);border-radius:999px;font:800 15px/1 var(--sans);cursor:pointer}
+#offerGrid .hc-body{display:flex!important;flex-direction:column;gap:8px}#offerGrid .hc-body>*{margin:0!important}
+#offerGrid .hc-body>.hc-cardfoot{order:-3}#offerGrid .hc-cardfoot .hc-copyall{width:100%;min-height:46px;font-size:15.5px!important}#offerGrid .hc-body>.hc-frxbox{order:-2}#offerGrid .hc-body>.foldbtn{order:-1}
+#offerGrid .hc-body:not(.unfold)>*:not(.foldbtn):not(.hc-cardfoot):not(.hc-frxbox){display:none!important}#offerGrid .hc-kpi span{font-size:13px!important}
+.pics .foldbtn{margin-bottom:10px}.pics:not(.unfold)>*:not(.foldbtn){display:none!important}
+.claims tr:not(.unfold) td:last-child{display:none}.claims .foldbtn{width:auto;min-height:38px;padding:0 14px;margin:2px 0 8px;font-size:14px}.claims td.o{padding-top:8px!important}}
+:root[data-theme="light"] .frhero .heroslim,:root[data-theme="light"] .frhero .nofr,:root[data-theme="light"] .frhero .nofr b{color:var(--ink)!important}:root[data-theme="light"] .frhero .herokit{color:#8A4B00!important}:root[data-theme="light"] .frhero .idcard small{color:var(--mut)}:root[data-theme="light"] .firsttest b{color:#8A4B00!important}
+.eyebrow,#offerGrid .hc-card .hc-badge,#offerGrid .hc-card .hc-moretoggle,.hooks button,.claims th,.ed-table th,.opform label,.mcard .tag,.mcard small,.cmpt small,.cmpt th,.cmpt td.k,.eur,.who,#offerGrid .hc-kpi span{font-size:14px!important}
+@media(max-width:700px){.ed-table,.ed-table td{font-size:14px!important}.mcta{z-index:60}}
+</style>
 </head>
 <body>
 
@@ -1074,67 +1189,44 @@ a.kpilink:hover .l{text-decoration:underline}
 <main id="top">
 
 <!-- HERO -->
-<section class="hero">
+<section class="hero frhero">
   <div class="wrap">
-    <div class="pill"><span class="pl">Digistore24 Food Supplements ·</span> <b>7 French offers live</b></div>
-    <h1 id="h1">Only <em>10</em> supplement offers are in French</h1>
-    <p class="sub" id="sub">Seven of the ten are ours: the French editions of our German offers, live at 65–75% RevShare through the whole funnel, in a $3.3&nbsp;bn (€3&nbsp;bn) French market</p>
-    <div class="grid">
-      <div>
-        <div class="idcard">
-          <label for="aff2">Your Digistore24 ID: every link on this page becomes yours</label>
+    <p class="preh"><span class="lg">About 132 supplement offers on Digistore24 are in English</span><span class="sm">~132 supplement offers are in English</span></p>
+    <h1 id="h1"><span class="lg">Only <em>10</em> supplement offers are in French</span><span class="sm">Only <em>10</em> are in French</span></h1>
+    <p class="sub" id="sub"><span class="lg">Seven of the ten are ours: 65–75% RevShare through the whole funnel, or a $140–180 CPA for volume, in a $3.3&nbsp;bn market</span><span class="sm">Seven of the ten are ours: 65–75% RevShare</span></p>
+    <div class="frline">
+      <img class="live7" src="img/hero-line-7.png" alt="Bottle mockups of GlucoSana, NeuroSana, FloraVitaSana, LigneSana, SlimSana, MetaboSana and VigorSana, the seven French-language offers" width="1194" height="320">
+      <div class="soon1"><span class="soon-lab">Coming soon in French</span><img src="img/hero-bottles-soon-2.png" alt="Bottle mockups of HeroSana Caliber and PeakPeaceSana (CogniPeakSana and CogniPeaceSana), two French offers coming soon" width="1345" height="520" loading="lazy"></div>
+    </div>
+    <div class="idcard" id="links">
+          <label for="aff2">Your Digistore24 ID<span class="lg">: every link on this page becomes yours</span><span class="sm">: every link becomes yours</span></label>
           <div class="r"><input id="aff2" autocomplete="off" spellcheck="false" placeholder="your ID" aria-label="Your Digistore24 ID"><button class="btn btn-go" id="heroGo" type="button">Copy all 28 French links</button></div>
           <button class="heroslim" id="heroSlim" type="button">or only the SlimSana FR links, the first test</button>
           <a class="herokit" href="assets/sana-french-offers-ad-set.zip" download>Download all seven launch kits (ZIP): ad images, hooks, French claims</a>
           <p class="nofr"><b>No French needed:</b> each kit has English hooks and the exact French claims to quote.</p>
           <small>Your ID stays in your browser. No account yet? <a href="https://www.digistore24.com/" rel="noopener" target="_blank">Sign up free at Digistore24</a>.</small>
         </div>
-        <ul class="heroterms" aria-label="Terms"><li><a class="htlink" href="#support" data-ev="fr_hero_cpa"><b>$140–180</b> CPA for volume (€120–150)</a></li><li><b>$75–321</b> orders (€69–294)</li><li><b>180 days</b> cookie</li><li><b>EU</b> shipping</li></ul>
-      </div>
-      <div class="hero-visual">
-        <div class="halo"></div>
-        <img class="bottles" src="img/hero-bottles-7-stack.png" alt="Bottle mockups of GlucoSana, NeuroSana, FloraVitaSana, LigneSana, SlimSana, MetaboSana and VigorSana, the seven French-language offers" width="1120" height="760">
-        <div class="soon-row"><span class="soon-lab">Coming soon in French</span><img src="img/hero-bottles-soon-2.png" alt="Bottle mockups of HeroSana Caliber and PeakPeaceSana (CogniPeakSana and CogniPeaceSana), two French offers coming soon" width="1345" height="520" loading="lazy"></div>
-      </div>
-    </div>
+    <ul class="heroterms" aria-label="Terms"><li><a class="htlink" href="#support" data-ev="fr_hero_cpa"><b>$140–180</b> CPA for volume<span class="lg"> (€120–150)</span></a></li><li><b>$75–321</b> orders<span class="lg"> (€69–294)</span></li><li><b>180 days</b> cookie</li><li><b>EU</b> shipping</li></ul>
     <div class="kpis" role="list">
-      <div class="kpi" role="listitem"><div class="n g">$144</div><div class="l">average commission per German KetoSana customer (€132), upsells included; LigneSana FR is its French edition</div></div>
+      <div class="kpi" role="listitem"><div class="n g">$144</div><div class="l">average commission per German KetoSana customer (€132), upsells included</div></div>
       <div class="kpi" role="listitem"><div class="n">49<small>%</small></div><div class="l">lower Meta cost per 1,000 health and wellness impressions in France than in the US: $8.25 vs $16.16, 12-month median</div></div>
-      <div class="kpi" role="listitem"><div class="n">10<small>vs ~132</small></div><div class="l">French vs English supplement offers on Digistore24, 21 December 2026</div></div>
-      <a class="kpi kpilink" role="listitem" href="#offer-lignesana" data-ev="fr_hero_ligne"><div class="n g">$35.42</div><div class="l">per cart visitor on German KetoSana, #1 of 56 supplements; LigneSana FR is its French edition &rarr;</div></a>
+      <div class="kpi" role="listitem"><div class="n">10<small>vs about 132</small></div><div class="l">French vs English supplement offers on Digistore24, 21 December 2026</div></div>
+      <a class="kpi kpilink" role="listitem" href="#offer-lignesana" data-ev="fr_hero_ligne"><div class="n g">$35.42</div><div class="l">per cart visitor on German KetoSana, #1 of 56 supplements; LigneSana FR is its French&nbsp;edition&nbsp;&rarr;</div></a>
     </div>
   </div>
 </section>
 
 <!-- OFFERS -->
-<section id="offers" style="padding-top:40px">
+<section id="offers">
   <div class="wrap">
     <span class="eyebrow">The seven live offers</span>
-    <h2 style="margin-top:14px">Pick your niche, copy your link</h2>
-    <p class="lead" style="margin-top:16px">Each offer is the French edition of one of our German offers, with French sales pages, a French label and French checkout. Every one runs on its own Digistore24 products in one French vendor account, so its sales show up separately in your reports.</p>
+    <h2>Pick your niche, copy your link</h2>
+    <p class="lead">Each offer is the French edition of one of our German offers, with French sales pages, a French label and French checkout. Every one runs on its own Digistore24 products in one French vendor account, so its sales show up separately in your reports.</p>
 
-    <div class="tstrip" aria-label="Terms on every offer">
-      <div><b>65–75%</b><span>RevShare through the entire funnel</span></div>
-      <div><b>$140–180</b><span>CPA (€120–150) for qualified volume, case by case</span></div>
-      <div><b>$75–321</b><span>Order values (€69–294), 1-, 2-, 3- and 6-bottle options</span></div>
-      <div><b>180 days</b><span>Cookie in Europe, last click wins</span></div>
-      <div><b>EU</b><span>Ships from inside the EU: no customs stop for EU customers</span></div>
-    </div>
-
-    <div class="getlinks" id="links">
-      <div>
-        <h3>Your French links in one step</h3>
-        <p>Enter your Digistore24 ID. Every product page and direct-to-cart link below becomes your own. Add a campaign key if you track by campaign.</p>
-                <p class="src">Your ID stays in your browser. Postback and pixel set-up: see the <a href="/tracking/">tracking guide</a>.</p>
-      </div>
-      <div class="idform">
-        <div class="row2">
-          <div><label for="aff">Digistore24 ID</label><input id="aff" autocomplete="off" spellcheck="false" placeholder="your ID"></div>
-          <div><label for="cam">Campaign key (optional)</label><input id="cam" autocomplete="off" spellcheck="false" placeholder="e.g. fr-meta"></div>
-        </div>
-        <div class="cbtns"><button class="btn btn-go" id="copySlim" type="button">Copy the SlimSana FR links · first test</button><button class="btn btn-yel" id="copyAll" type="button">Copy all 28 French links</button></div>
-      </div>
+    <div class="getlinks slimlinks">
       <p class="firsttest"><b>Your first test:</b> SlimSana FR. It carries an authorised EU health claim, so your ads have a line they may use, and weight loss is the broadest French demand. Already running German KetoSana? Add LigneSana FR, its French edition. Ask Stefan Richter (<a href="mailto:affiliates@sana-socials.com?subject=French%20offers%20EPC">affiliates@sana-socials.com</a>) for the current EPC on any offer, with its time window.</p>
+      <div class="camrow"><label for="cam">Campaign key (optional)</label><input id="cam" autocomplete="off" spellcheck="false" placeholder="e.g. fr-meta"><button class="btn btn-yel" id="copySlim" type="button">Copy the SlimSana FR links</button></div>
+      <input id="aff" type="hidden"><button id="copyAll" type="button" hidden>Copy all 28 French links</button>
     </div>
 
     <div class="hcx"><div class="hc-langsec"><div class="offers" id="offerGrid">
@@ -1147,16 +1239,16 @@ a.kpilink:hover .l{text-decoration:underline}
           <p class="hc-subhead">SlimSana's French edition for France, Belgium, Switzerland and Luxembourg &mdash; written in French rather than machine-translated, on its own Digistore24 products in a separate vendor account.</p>
         </div>
         <img class="hc-bottle" width="160" height="320" src="/img/slimsana-fr.png" alt="SlimSana bottle, French label" loading="lazy" onerror="this.style.display='none'">
-        <span class="hc-badge">New Market</span>
+        <span class="hc-badge">Recommended first test</span>
       </header>
       <div class="hc-kpis">
-        <div class="hc-kpi"><b class="hc-na">Very promising</b><span>New-market edition &middot; no public stats yet &middot; EPC: ask Stefan</span></div>
-        <div class="hc-kpi"><b>&euro;69&ndash;294</b><span>Order &middot; 1&ndash;6 bottles</span></div>
+        <div class="hc-kpi"><b class="hc-na">EPC</b><span>Ask Stefan for the current figure, with its time window</span></div>
+        <div class="hc-kpi"><b>$75&ndash;321</b><span>Order &middot; &euro;69&ndash;294</span></div>
         <div class="hc-kpi"><b>65&ndash;75%</b><span>RevShare</span></div>
-        <div class="hc-kpi"><b>&euro;120&ndash;150</b><span>CPA &middot; $140&ndash;180</span></div>
+        <div class="hc-kpi"><b>$140&ndash;180</b><span>CPA &middot; &euro;120&ndash;150</span></div>
         <div class="hc-kpi"><b>35&ndash;60+</b><span>Women &amp; Men</span></div>
       </div>
-      <div class="hc-body"><button type="button" class="hc-moretoggle" aria-expanded="false">More about SlimSana: pitch, angles &amp; audience <span class="hc-chev" aria-hidden="true">&#9662;</span></button><div class="hc-more" hidden><p class="hc-pitch">The same 11-ingredient weight-loss funnel as our German SlimSana, built for French-speaking Europe by French copywriters &mdash; <strong>not a translation layer over the German pages</strong>. It runs on its own Digistore24 products in a separate vendor account, so its sales and commissions show up separately in your Digistore24 reports; RevShare is the same 65&ndash;75%.</p><ul class="hc-hooks">
+      <div class="hc-body"><button type="button" class="foldbtn" aria-expanded="false">Show all 8 links and details <span aria-hidden="true">&#9662;</span></button><button type="button" class="hc-moretoggle" aria-expanded="false">More about SlimSana: pitch, angles &amp; audience <span class="hc-chev" aria-hidden="true">&#9662;</span></button><div class="hc-more" hidden><p class="hc-pitch">The same 11-ingredient weight-loss funnel as our German SlimSana, built for French-speaking Europe by French copywriters &mdash; <strong>not a translation layer over the German pages</strong>. It runs on its own Digistore24 products in a separate vendor account, so its sales and commissions show up separately in your Digistore24 reports; RevShare is the same 65&ndash;75%.</p><ul class="hc-hooks">
         <li>A market our German offers <b>cannot</b> reach</li>
         <li>Native French funnel, not machine-translated</li>
         <li>Separate Digistore24 vendor account &mdash; its own stats</li>
@@ -1201,16 +1293,16 @@ a.kpilink:hover .l{text-decoration:underline}
           <p class="hc-subhead">Our keto drops for French-speaking Europe, sold as LigneSana on its own Digistore24 products in the French vendor account &mdash; 60-day money-back guarantee.</p>
         </div>
         <img class="hc-bottle" width="102" height="320" src="/img/lignesana-fr.png" alt="LigneSana bottle, French label" loading="lazy" onerror="this.style.display='none'">
-        <span class="hc-badge hc-green">New Market &middot; live since 6 November 2026</span>
+        <span class="hc-badge hc-green">Live since 6 November 2026</span>
       </header>
       <div class="hc-kpis">
-        <div class="hc-kpi"><b class="hc-na">Very promising</b><span>New-market edition &middot; no public stats yet &middot; EPC: ask Stefan</span></div>
-        <div class="hc-kpi"><b>&euro;69&ndash;294</b><span>Order &middot; 1&ndash;6 bottles</span></div>
+        <div class="hc-kpi"><b class="hc-na">EPC</b><span>Ask Stefan for the current figure, with its time window</span></div>
+        <div class="hc-kpi"><b>$75&ndash;321</b><span>Order &middot; &euro;69&ndash;294</span></div>
         <div class="hc-kpi"><b>65&ndash;75%</b><span>RevShare</span></div>
-        <div class="hc-kpi"><b>&euro;120&ndash;150</b><span>CPA &middot; $140&ndash;180</span></div>
+        <div class="hc-kpi"><b>$140&ndash;180</b><span>CPA &middot; &euro;120&ndash;150</span></div>
         <div class="hc-kpi"><b>30&ndash;65</b><span>Women &amp; Men</span></div>
       </div>
-      <div class="hc-body"><button type="button" class="hc-moretoggle" aria-expanded="false">More about LigneSana: pitch, angles &amp; audience <span class="hc-chev" aria-hidden="true">&#9662;</span></button><div class="hc-more" hidden><p class="hc-pitch">The &ldquo;three locks&rdquo; story behind KetoSana, our #1 German offer by orders, for French-speaking buyers &mdash; renamed for the French market and running on its own Digistore24 products in a separate vendor account, so <strong>its sales and commissions show up separately in your Digistore24 reports</strong>; RevShare is the same 65&ndash;75%. The funnel continues with LigneSana, SlimSana, MetaboSana and CurcumaSana upsells, all inside your commission. PDP and DTC page are live, each in 1&middot;3&middot;6 and 2&middot;3&middot;6.</p><ul class="hc-hooks">
+      <div class="hc-body"><button type="button" class="foldbtn" aria-expanded="false">Show all 8 links and details <span aria-hidden="true">&#9662;</span></button><button type="button" class="hc-moretoggle" aria-expanded="false">More about LigneSana: pitch, angles &amp; audience <span class="hc-chev" aria-hidden="true">&#9662;</span></button><div class="hc-more" hidden><p class="hc-pitch">The &ldquo;three locks&rdquo; story behind KetoSana, our #1 German offer by orders, for French-speaking buyers &mdash; renamed for the French market and running on its own Digistore24 products in a separate vendor account, so <strong>its sales and commissions show up separately in your Digistore24 reports</strong>; RevShare is the same 65&ndash;75%. The funnel continues with LigneSana, SlimSana, MetaboSana and CurcumaSana upsells, all inside your commission. PDP and DTC page are live, each in 1&middot;3&middot;6 and 2&middot;3&middot;6.</p><ul class="hc-hooks">
           <li>A market our German offers <b>cannot</b> reach</li>
           <li>Built on our #1 German offer by orders</li>
           <li>French upsell chain, all inside your commission</li>
@@ -1255,16 +1347,16 @@ a.kpilink:hover .l{text-decoration:underline}
           <p class="hc-subhead">The French edition of MetaboSana: French sales pages, a French upsell chain and the French label, on its own Digistore24 products in the French vendor account &mdash; 60-day money-back guarantee.</p>
         </div>
         <img class="hc-bottle" width="160" height="320" src="/img/metabosana-fr.png" alt="MetaboSana bottle, French label" loading="lazy" onerror="this.style.display='none'">
-        <span class="hc-badge hc-green">New Market &middot; live since 9 December 2026</span>
+        <span class="hc-badge hc-green">Live since 9 December 2026</span>
       </header>
       <div class="hc-kpis">
-        <div class="hc-kpi"><b class="hc-na">Very promising</b><span>New-market edition &middot; no public stats yet &middot; EPC: ask Stefan</span></div>
-        <div class="hc-kpi"><b>&euro;69&ndash;234</b><span>Order &middot; 1&ndash;6 bottles</span></div>
+        <div class="hc-kpi"><b class="hc-na">EPC</b><span>Ask Stefan for the current figure, with its time window</span></div>
+        <div class="hc-kpi"><b>$75&ndash;256</b><span>Order &middot; &euro;69&ndash;234</span></div>
         <div class="hc-kpi"><b>65&ndash;75%</b><span>RevShare</span></div>
-        <div class="hc-kpi"><b>&euro;120&ndash;150</b><span>CPA &middot; $140&ndash;180</span></div>
+        <div class="hc-kpi"><b>$140&ndash;180</b><span>CPA &middot; &euro;120&ndash;150</span></div>
         <div class="hc-kpi"><b>35+</b><span>Women &amp; Men</span></div>
       </div>
-      <div class="hc-body"><button type="button" class="hc-moretoggle" aria-expanded="false">More about MetaboSana: pitch, angles &amp; audience <span class="hc-chev" aria-hidden="true">&#9662;</span></button><div class="hc-more" hidden><p class="hc-pitch">The metabolism offer behind German MetaboSana, now for French-speaking buyers: our doctor tells the story behind his formula with zinc, chromium, green tea and alpha-lipoic acid. It runs on its own Digistore24 products in the French vendor account, so <strong>its sales and commissions show up separately in your Digistore24 reports</strong>; RevShare is the same 65&ndash;75%. The funnel continues with MetaboSana, SlimSana, FloraVitaSana and CurcumaSana upsells, all inside your commission. PDP and DTC page are live, each in 1&middot;3&middot;6 and 2&middot;3&middot;6.</p><ul class="hc-hooks">
+      <div class="hc-body"><button type="button" class="foldbtn" aria-expanded="false">Show all 8 links and details <span aria-hidden="true">&#9662;</span></button><button type="button" class="hc-moretoggle" aria-expanded="false">More about MetaboSana: pitch, angles &amp; audience <span class="hc-chev" aria-hidden="true">&#9662;</span></button><div class="hc-more" hidden><p class="hc-pitch">The metabolism offer behind German MetaboSana, now for French-speaking buyers: our doctor tells the story behind his formula with zinc, chromium, green tea and alpha-lipoic acid. It runs on its own Digistore24 products in the French vendor account, so <strong>its sales and commissions show up separately in your Digistore24 reports</strong>; RevShare is the same 65&ndash;75%. The funnel continues with MetaboSana, SlimSana, FloraVitaSana and CurcumaSana upsells, all inside your commission. PDP and DTC page are live, each in 1&middot;3&middot;6 and 2&middot;3&middot;6.</p><ul class="hc-hooks">
           <li>A market our German offers <b>cannot</b> reach</li>
           <li>Two authorised claims on the French label: <b>zinc and chromium</b></li>
           <li>French upsell chain, all inside your commission</li>
@@ -1309,16 +1401,16 @@ a.kpilink:hover .l{text-decoration:underline}
           <p class="hc-subhead">Our gut-health offer for French-speaking Europe, sold as FloraVitaSana on its own Digistore24 products in the French vendor account &mdash; 60-day money-back guarantee.</p>
         </div>
         <img class="hc-bottle" width="160" height="320" src="/img/floravitasana-fr.png" alt="FloraVitaSana bottle" loading="lazy" onerror="this.style.display='none'">
-        <span class="hc-badge hc-green">New Market &middot; live since October 2026</span>
+        <span class="hc-badge hc-green">Live since October 2026</span>
       </header>
       <div class="hc-kpis">
-        <div class="hc-kpi"><b class="hc-na">Very promising</b><span>New-market edition &middot; no public stats yet &middot; EPC: ask Stefan</span></div>
-        <div class="hc-kpi"><b>&euro;69&ndash;234</b><span>Order &middot; 1&ndash;6 bottles</span></div>
+        <div class="hc-kpi"><b class="hc-na">EPC</b><span>Ask Stefan for the current figure, with its time window</span></div>
+        <div class="hc-kpi"><b>$75&ndash;256</b><span>Order &middot; &euro;69&ndash;234</span></div>
         <div class="hc-kpi"><b>65&ndash;75%</b><span>RevShare</span></div>
-        <div class="hc-kpi"><b>&euro;120&ndash;150</b><span>CPA &middot; $140&ndash;180</span></div>
+        <div class="hc-kpi"><b>$140&ndash;180</b><span>CPA &middot; &euro;120&ndash;150</span></div>
         <div class="hc-kpi"><b>30+</b><span>Women &amp; Men</span></div>
       </div>
-      <div class="hc-body"><button type="button" class="hc-moretoggle" aria-expanded="false">More about FloraVitaSana: pitch, angles &amp; audience <span class="hc-chev" aria-hidden="true">&#9662;</span></button><div class="hc-more" hidden><p class="hc-pitch">The gut-health funnel behind CleanseSana, for French-speaking buyers &mdash; renamed for the French market and running on its own Digistore24 products in a separate vendor account, so <strong>its sales and commissions show up separately in your Digistore24 reports</strong>; RevShare is the same 65&ndash;75%. PDP and DTC page are live, each in 1&middot;3&middot;6 and 2&middot;3&middot;6.</p><ul class="hc-hooks">
+      <div class="hc-body"><button type="button" class="foldbtn" aria-expanded="false">Show all 8 links and details <span aria-hidden="true">&#9662;</span></button><button type="button" class="hc-moretoggle" aria-expanded="false">More about FloraVitaSana: pitch, angles &amp; audience <span class="hc-chev" aria-hidden="true">&#9662;</span></button><div class="hc-more" hidden><p class="hc-pitch">The gut-health funnel behind CleanseSana, for French-speaking buyers &mdash; renamed for the French market and running on its own Digistore24 products in a separate vendor account, so <strong>its sales and commissions show up separately in your Digistore24 reports</strong>; RevShare is the same 65&ndash;75%. PDP and DTC page are live, each in 1&middot;3&middot;6 and 2&middot;3&middot;6.</p><ul class="hc-hooks">
           <li>A market our German offers <b>cannot</b> reach</li>
           <li>Own French name, own Digistore24 products</li>
           <li>PDP and DTC page, each in 1&middot;3&middot;6 and 2&middot;3&middot;6</li>
@@ -1363,16 +1455,16 @@ a.kpilink:hover .l{text-decoration:underline}
           <p class="hc-subhead">The French edition of GlucoSana: French sales pages, a French upsell chain and the French label, on its own Digistore24 products in the French vendor account &mdash; 60-day money-back guarantee.</p>
         </div>
         <img class="hc-bottle" width="160" height="320" src="/img/glucosana-fr.png" alt="GlucoSana bottle, French label" loading="lazy" onerror="this.style.display='none'">
-        <span class="hc-badge hc-green">New Market &middot; live since 16 December 2026</span>
+        <span class="hc-badge hc-green">Live since 16 December 2026</span>
       </header>
       <div class="hc-kpis">
-        <div class="hc-kpi"><b class="hc-na">Very promising</b><span>New-market edition &middot; no public stats yet &middot; EPC: ask Stefan</span></div>
-        <div class="hc-kpi"><b>&euro;69&ndash;294</b><span>Order &middot; 1&ndash;6 bottles</span></div>
+        <div class="hc-kpi"><b class="hc-na">EPC</b><span>Ask Stefan for the current figure, with its time window</span></div>
+        <div class="hc-kpi"><b>$75&ndash;321</b><span>Order &middot; &euro;69&ndash;294</span></div>
         <div class="hc-kpi"><b>65&ndash;75%</b><span>RevShare</span></div>
-        <div class="hc-kpi"><b>&euro;120&ndash;150</b><span>CPA &middot; $140&ndash;180</span></div>
+        <div class="hc-kpi"><b>$140&ndash;180</b><span>CPA &middot; &euro;120&ndash;150</span></div>
         <div class="hc-kpi"><b>35+</b><span>Women &amp; Men</span></div>
       </div>
-      <div class="hc-body"><button type="button" class="hc-moretoggle" aria-expanded="false">More about GlucoSana: pitch, angles &amp; audience <span class="hc-chev" aria-hidden="true">&#9662;</span></button><div class="hc-more" hidden><p class="hc-pitch">The blood-sugar offer behind German GlucoSana, now for French-speaking buyers: a naturopath with two decades of practice tells the &ldquo;cell key&rdquo; story behind his formula with chromium picolinate, vitamins C and D, magnesium and 13 botanicals, one capsule a day. It runs on its own Digistore24 products in the French vendor account, so <strong>its sales and commissions show up separately in your Digistore24 reports</strong>; RevShare is the same 65&ndash;75%. The funnel continues with GlucoSana, SlimSana, NeuroSana and CurcumaSana upsells, all inside your commission. PDP and DTC page are live, each in 1&middot;3&middot;6 and 2&middot;3&middot;6.</p><ul class="hc-hooks">
+      <div class="hc-body"><button type="button" class="foldbtn" aria-expanded="false">Show all 8 links and details <span aria-hidden="true">&#9662;</span></button><button type="button" class="hc-moretoggle" aria-expanded="false">More about GlucoSana: pitch, angles &amp; audience <span class="hc-chev" aria-hidden="true">&#9662;</span></button><div class="hc-more" hidden><p class="hc-pitch">The blood-sugar offer behind German GlucoSana, now for French-speaking buyers: a naturopath with two decades of practice tells the &ldquo;cell key&rdquo; story behind his formula with chromium picolinate, vitamins C and D, magnesium and 13 botanicals, one capsule a day. It runs on its own Digistore24 products in the French vendor account, so <strong>its sales and commissions show up separately in your Digistore24 reports</strong>; RevShare is the same 65&ndash;75%. The funnel continues with GlucoSana, SlimSana, NeuroSana and CurcumaSana upsells, all inside your commission. PDP and DTC page are live, each in 1&middot;3&middot;6 and 2&middot;3&middot;6.</p><ul class="hc-hooks">
           <li>A market our German offers <b>cannot</b> reach</li>
           <li>An authorised claim on the French label: <b>chromium</b></li>
           <li>French upsell chain, all inside your commission</li>
@@ -1417,16 +1509,16 @@ a.kpilink:hover .l{text-decoration:underline}
           <p class="hc-subhead">Our nerve-support offer for French-speaking Europe, sold as NeuroSana on its own Digistore24 products in the French vendor account &mdash; 60-day money-back guarantee.</p>
         </div>
         <img class="hc-bottle" width="160" height="320" src="/img/neurosana-fr.png" alt="NeuroSana bottle, French label" loading="lazy" onerror="this.style.display='none'">
-        <span class="hc-badge hc-green">New Market &middot; live since 17 December 2026</span>
+        <span class="hc-badge hc-green">Live since 17 December 2026</span>
       </header>
       <div class="hc-kpis">
-        <div class="hc-kpi"><b class="hc-na">Very promising</b><span>New-market edition &middot; no public stats yet &middot; EPC: ask Stefan</span></div>
-        <div class="hc-kpi"><b>&euro;69&ndash;294</b><span>Order &middot; 1&ndash;6 bottles</span></div>
+        <div class="hc-kpi"><b class="hc-na">EPC</b><span>Ask Stefan for the current figure, with its time window</span></div>
+        <div class="hc-kpi"><b>$75&ndash;321</b><span>Order &middot; &euro;69&ndash;294</span></div>
         <div class="hc-kpi"><b>65&ndash;75%</b><span>RevShare</span></div>
-        <div class="hc-kpi"><b>&euro;120&ndash;150</b><span>CPA &middot; $140&ndash;180</span></div>
+        <div class="hc-kpi"><b>$140&ndash;180</b><span>CPA &middot; &euro;120&ndash;150</span></div>
         <div class="hc-kpi"><b>35+</b><span>Women &amp; Men</span></div>
       </div>
-      <div class="hc-body"><button type="button" class="hc-moretoggle" aria-expanded="false">More about NeuroSana: pitch, angles &amp; audience <span class="hc-chev" aria-hidden="true">&#9662;</span></button><div class="hc-more" hidden><p class="hc-pitch">The nerve-support offer behind German NerveSana, renamed for the French market: a naturopath with more than 17 years of practice tells the story behind his magnesium formula with alpha-lipoic acid, turmeric, CoQ10, butcher&rsquo;s broom and L-carnitine, one capsule a day. It runs on its own Digistore24 products in the French vendor account, so <strong>its sales and commissions show up separately in your Digistore24 reports</strong>; RevShare is the same 65&ndash;75%. The funnel continues with NeuroSana, CurcumaSana, FloraVitaSana and SlimSana upsells, all inside your commission. PDP and DTC page are live, each in 1&middot;3&middot;6 and 2&middot;3&middot;6.</p><ul class="hc-hooks">
+      <div class="hc-body"><button type="button" class="foldbtn" aria-expanded="false">Show all 8 links and details <span aria-hidden="true">&#9662;</span></button><button type="button" class="hc-moretoggle" aria-expanded="false">More about NeuroSana: pitch, angles &amp; audience <span class="hc-chev" aria-hidden="true">&#9662;</span></button><div class="hc-more" hidden><p class="hc-pitch">The nerve-support offer behind German NerveSana, renamed for the French market: a naturopath with more than 17 years of practice tells the story behind his magnesium formula with alpha-lipoic acid, turmeric, CoQ10, butcher&rsquo;s broom and L-carnitine, one capsule a day. It runs on its own Digistore24 products in the French vendor account, so <strong>its sales and commissions show up separately in your Digistore24 reports</strong>; RevShare is the same 65&ndash;75%. The funnel continues with NeuroSana, CurcumaSana, FloraVitaSana and SlimSana upsells, all inside your commission. PDP and DTC page are live, each in 1&middot;3&middot;6 and 2&middot;3&middot;6.</p><ul class="hc-hooks">
           <li>A market our German offers <b>cannot</b> reach</li>
           <li>An authorised claim on the French label: <b>magnesium</b></li>
           <li>French upsell chain, all inside your commission</li>
@@ -1471,16 +1563,16 @@ a.kpilink:hover .l{text-decoration:underline}
           <p class="hc-subhead">The French edition of VigorSana: French sales pages, a French upsell chain and the French label, on its own Digistore24 products in the French vendor account &mdash; 60-day money-back guarantee.</p>
         </div>
         <img class="hc-bottle" width="160" height="320" src="/img/vigorsana-fr.png" alt="VigorSana bottle, French label" loading="lazy" onerror="this.style.display='none'">
-        <span class="hc-badge hc-green">New Market &middot; live since 2 November 2026</span>
+        <span class="hc-badge hc-green">Live since 2 November 2026</span>
       </header>
       <div class="hc-kpis">
-        <div class="hc-kpi"><b class="hc-na">Very promising</b><span>New-market edition &middot; no public stats yet &middot; EPC: ask Stefan</span></div>
-        <div class="hc-kpi"><b>&euro;69&ndash;294</b><span>Order &middot; 1&ndash;6 bottles</span></div>
+        <div class="hc-kpi"><b class="hc-na">EPC</b><span>Ask Stefan for the current figure, with its time window</span></div>
+        <div class="hc-kpi"><b>$75&ndash;321</b><span>Order &middot; &euro;69&ndash;294</span></div>
         <div class="hc-kpi"><b>65&ndash;75%</b><span>RevShare</span></div>
-        <div class="hc-kpi"><b>&euro;120&ndash;150</b><span>CPA &middot; $140&ndash;180</span></div>
+        <div class="hc-kpi"><b>$140&ndash;180</b><span>CPA &middot; &euro;120&ndash;150</span></div>
         <div class="hc-kpi"><b>40&ndash;65</b><span>Men</span></div>
       </div>
-      <div class="hc-body"><button type="button" class="hc-moretoggle" aria-expanded="false">More about VigorSana: pitch, angles &amp; audience <span class="hc-chev" aria-hidden="true">&#9662;</span></button><div class="hc-more" hidden><p class="hc-pitch">The &ldquo;Bio-Energetic Leak&rdquo; story and the 4-phase formula behind our German VigorSana, for French-speaking men over 40 &mdash; written for the French market and running on its own Digistore24 products in a separate vendor account, so <strong>its sales and commissions show up separately in your Digistore24 reports</strong>; RevShare is the same 65&ndash;75%. The funnel continues with VigorSana, GlucoSana, FloraVitaSana and CurcumaSana upsells, all inside your commission. PDP and DTC page are live, each in 1&middot;3&middot;6 and 2&middot;3&middot;6.</p><ul class="hc-hooks">
+      <div class="hc-body"><button type="button" class="foldbtn" aria-expanded="false">Show all 8 links and details <span aria-hidden="true">&#9662;</span></button><button type="button" class="hc-moretoggle" aria-expanded="false">More about VigorSana: pitch, angles &amp; audience <span class="hc-chev" aria-hidden="true">&#9662;</span></button><div class="hc-more" hidden><p class="hc-pitch">The &ldquo;Bio-Energetic Leak&rdquo; story and the 4-phase formula behind our German VigorSana, for French-speaking men over 40 &mdash; written for the French market and running on its own Digistore24 products in a separate vendor account, so <strong>its sales and commissions show up separately in your Digistore24 reports</strong>; RevShare is the same 65&ndash;75%. The funnel continues with VigorSana, GlucoSana, FloraVitaSana and CurcumaSana upsells, all inside your commission. PDP and DTC page are live, each in 1&middot;3&middot;6 and 2&middot;3&middot;6.</p><ul class="hc-hooks">
           <li>A market our German offers <b>cannot</b> reach</li>
           <li>Fresh &ldquo;Bio-Energetic Leak&rdquo; angle, in French</li>
           <li>French upsell chain, all inside your commission</li>
@@ -1526,8 +1618,8 @@ a.kpilink:hover .l{text-decoration:underline}
 <section id="proof" class="proofsec">
   <div class="wrap">
     <span class="eyebrow">German figures, French editions</span>
-    <h2 style="margin-top:14px">Affiliates already earn on the German originals</h2>
-    <p class="lead" style="margin-top:16px">Each French offer is the French edition of a German offer that sells on Digistore24 today, with the same story and funnel logic, transcreated for French readers. These are the German results. Ask Stefan Richter for the current EPC on any offer, with its time window.</p>
+    <h2>Affiliates already earn on the German originals</h2>
+    <p class="lead">Each French offer is the French edition of a German offer that sells on Digistore24 today, with the same story and funnel logic, transcreated for French readers. These are the German results. Ask Stefan Richter for the current EPC on any offer, with its time window.</p>
     <div class="stats4">
       <div class="stat"><span class="gt">German offer</span><div class="n g">$35.42</div><p>German KetoSana: earnings per cart visitor (about €32), #1 of 56 supplements, 4.5× the competing median. LigneSana FR is its French edition.</p></div>
       <div class="stat"><span class="gt cmpx">For comparison</span><div class="n">$5.61</div><p>What the most popular Digistore24 supplement earns per cart visitor (about €5)</p></div>
@@ -1547,10 +1639,10 @@ a.kpilink:hover .l{text-decoration:underline}
 </section>
 
 <!-- STEPS -->
-<section id="start" style="padding:64px 0 30px">
+<section id="start">
   <div class="wrap">
     <span class="eyebrow">Start today</span>
-    <h2 style="margin-top:14px">Four steps to your first French sale</h2>
+    <h2>Four steps to your first French sale</h2>
     <div class="steps">
       <div class="step"><h4>Get a free Digistore24 account</h4><p>Already have one? Skip this. Otherwise <a href="https://www.digistore24.com/" rel="noopener" target="_blank">sign up free</a>: Digistore24 handles tracking, payouts and VAT.</p></div>
       <div class="step"><h4>Enter your ID once</h4><p>All 28 French links on this page become yours. No application, no waiting.</p></div>
@@ -1564,8 +1656,8 @@ a.kpilink:hover .l{text-decoration:underline}
 <section class="assets" id="assets">
   <div class="wrap">
     <span class="eyebrow">Affiliate launch kit</span>
-    <h2 style="margin-top:14px">Everything to launch one offer, in one download</h2>
-    <p class="lead" style="margin-top:16px">Pick an offer. Its kit holds six text-free ad images with the real French bottle, the offer tile, English hooks checked against the label rules and the exact French wording. You add your own French copy in your ad tool.</p>
+    <h2>Everything to launch one offer, in one download</h2>
+    <p class="lead">Pick an offer. Its kit holds six text-free ad images with the real French bottle, the offer tile, English hooks checked against the label rules and the exact French wording. You add your own French copy in your ad tool.</p>
     <div class="allzip top"><p><b>All seven kits in one download:</b> 42 ad images (7 offers × 6 sizes), 7 offer tiles, the French claims sheet and the English hook bank.</p><a class="btn btn-gold" href="assets/sana-french-offers-ad-set.zip" download>Download all seven kits (ZIP)</a></div>
     <div class="atabs" role="tablist" id="atabs"></div>
     <div id="apanels"></div>
@@ -1579,21 +1671,21 @@ a.kpilink:hover .l{text-decoration:underline}
     <div class="why-head" style="margin-bottom:0">
       <div>
         <span class="eyebrow">Before you write your ads</span>
-        <h2 style="margin-top:14px">What you may say in French</h2>
-        <p class="lead" style="margin-top:16px">The EU allows only health claims from its official register. Here is the exact wording on each French label. Use it word for word, and keep everything else to routine, format and story.</p>
+        <h2>What you may say in French</h2>
+        <p class="lead">The EU allows only health claims from its official register. Here is the exact wording on each French label. Use it word for word, and keep everything else to routine, format and story.</p>
       </div>
       <div class="whyph" style="background-image:url(img/fr-lavender.jpg)"><p>Your ads speak to France, Belgium, Switzerland and Luxembourg: keep them in French and inside these lines.</p></div>
     </div>
     <table class="claims">
       <thead><tr><th>Offer</th><th>Authorised wording on the French label</th><th>Angles that fit</th></tr></thead>
       <tbody>
-        <tr><td class="o">SlimSana FR<small>Capsules, 1 per day</small><span class="rec">Recommended first test</span></td><td><span class="fr-q">« Le chrome contribue au métabolisme normal des macronutriments. »</span>Chromium contributes to normal macronutrient metabolism.</td><td>A simple daily routine for adults 35–60+ who have tried diets before; what is in the formula. No kilos, no time frames.</td></tr>
-        <tr><td class="o">VigorSana FR<small>Capsules, 1 per day</small></td><td><span class="fr-q">« Le zinc contribue au maintien d'un taux normal de testostérone dans le sang. »</span><span class="fr-q">« La niacine aide à réduire la fatigue. »</span>Zinc contributes to the maintenance of normal testosterone levels in the blood. Niacin contributes to the reduction of tiredness and fatigue.</td><td>Men 40–65, a morning routine, energy in daily life in the words of the claim. Nothing about erections or sexual performance.</td></tr>
-        <tr><td class="o">MetaboSana FR<small>Capsules, 30 per bottle</small></td><td><span class="fr-q">« Le zinc contribue à un métabolisme glucidique normal. »</span><span class="fr-q">« Le zinc contribue au métabolisme normal des acides gras. »</span><span class="fr-q">« Le zinc contribue au métabolisme normal des macronutriments. »</span><span class="fr-q">« Le chrome contribue au métabolisme normal des macronutriments. »</span><span class="fr-q">« Le chrome contribue au maintien d'une glycémie normale. »</span>Zinc contributes to normal carbohydrate metabolism, to normal fatty acid metabolism and to normal macronutrient metabolism. Chromium contributes to normal macronutrient metabolism and to the maintenance of normal blood glucose levels.</td><td>Adults 35+, a daily routine and what is in the formula: zinc, chromium, green tea, alpha-lipoic acid. Each claim on its own, never two joined. No kilos, no weight-loss promises, no weight-loss injections.</td></tr>
-        <tr><td class="o">GlucoSana FR<small>Capsules, 1 per day</small></td><td><span class="fr-q">« Le chrome contribue au maintien de niveaux normaux de glucose dans le sang. »</span>Chromium contributes to the maintenance of normal blood glucose levels.</td><td>Adults 35+, one capsule a day and what is in the formula: chromium, vitamins C and D, magnesium, 13 botanicals. Never diabetes, blood-sugar readings or medicines.</td></tr>
-        <tr><td class="o">NeuroSana FR<small>Capsules, 1 per day</small></td><td><span class="fr-q">« Le magnésium contribue au fonctionnement normal du système nerveux. »</span>Magnesium contributes to normal functioning of the nervous system.</td><td>Adults 35+, one capsule a day and what is in the formula: magnesium, alpha-lipoic acid, turmeric, CoQ10. Never pain, neuropathy or inflammation.</td></tr>
-        <tr><td class="o">LigneSana FR<small>Drops, 30 ml</small></td><td><span class="free">Sells on routine and story</span>Three drops in a glass of water each morning, the French edition of German KetoSana.</td><td>Three drops in a glass of water, a keto routine, the French edition of a German favourite. Never a weight-loss result.</td></tr>
-        <tr><td class="o">FloraVitaSana FR<small>Fibre capsules, 1 per day with food</small></td><td><span class="free">Sells on routine and story</span>A daily fibre routine with meals, and what is in the formula.</td><td>A daily fibre routine with meals, the ingredients. Never « détox », cleansing or a digestive result.</td></tr>
+        <tr><td class="o">SlimSana FR<small>Capsules, 1 per day</small><span class="rec">Recommended first test</span></td><td><span class="fr-q">« Le chrome contribue au métabolisme normal des macronutriments. »</span>Chromium contributes to normal macronutrient metabolism.<button type="button" class="foldbtn" aria-expanded="false">Show angles that fit <span aria-hidden="true">&#9662;</span></button></td><td>A simple daily routine for adults 35–60+ who have tried diets before; what is in the formula. No kilos, no time frames.</td></tr>
+        <tr><td class="o">VigorSana FR<small>Capsules, 1 per day</small></td><td><span class="fr-q">« Le zinc contribue au maintien d'un taux normal de testostérone dans le sang. »</span><span class="fr-q">« La niacine aide à réduire la fatigue. »</span>Zinc contributes to the maintenance of normal testosterone levels in the blood. Niacin contributes to the reduction of tiredness and fatigue.<button type="button" class="foldbtn" aria-expanded="false">Show angles that fit <span aria-hidden="true">&#9662;</span></button></td><td>Men 40–65, a morning routine, energy in daily life in the words of the claim. Nothing about erections or sexual performance.</td></tr>
+        <tr><td class="o">MetaboSana FR<small>Capsules, 30 per bottle</small></td><td><span class="fr-q">« Le zinc contribue à un métabolisme glucidique normal. »</span><span class="fr-q">« Le zinc contribue au métabolisme normal des acides gras. »</span><span class="fr-q">« Le zinc contribue au métabolisme normal des macronutriments. »</span><span class="fr-q">« Le chrome contribue au métabolisme normal des macronutriments. »</span><span class="fr-q">« Le chrome contribue au maintien d'une glycémie normale. »</span>Zinc contributes to normal carbohydrate metabolism, to normal fatty acid metabolism and to normal macronutrient metabolism. Chromium contributes to normal macronutrient metabolism and to the maintenance of normal blood glucose levels.<button type="button" class="foldbtn" aria-expanded="false">Show angles that fit <span aria-hidden="true">&#9662;</span></button></td><td>Adults 35+, a daily routine and what is in the formula: zinc, chromium, green tea, alpha-lipoic acid. Each claim on its own, never two joined. No kilos, no weight-loss promises, no weight-loss injections.</td></tr>
+        <tr><td class="o">GlucoSana FR<small>Capsules, 1 per day</small></td><td><span class="fr-q">« Le chrome contribue au maintien de niveaux normaux de glucose dans le sang. »</span>Chromium contributes to the maintenance of normal blood glucose levels.<button type="button" class="foldbtn" aria-expanded="false">Show angles that fit <span aria-hidden="true">&#9662;</span></button></td><td>Adults 35+, one capsule a day and what is in the formula: chromium, vitamins C and D, magnesium, 13 botanicals. Never diabetes, blood-sugar readings or medicines.</td></tr>
+        <tr><td class="o">NeuroSana FR<small>Capsules, 1 per day</small></td><td><span class="fr-q">« Le magnésium contribue au fonctionnement normal du système nerveux. »</span>Magnesium contributes to normal functioning of the nervous system.<button type="button" class="foldbtn" aria-expanded="false">Show angles that fit <span aria-hidden="true">&#9662;</span></button></td><td>Adults 35+, one capsule a day and what is in the formula: magnesium, alpha-lipoic acid, turmeric, CoQ10. Never pain, neuropathy or inflammation.</td></tr>
+        <tr><td class="o">LigneSana FR<small>Drops, 30 ml</small></td><td><span class="free">Sells on routine and story</span>Three drops in a glass of water each morning, the French edition of German KetoSana.<button type="button" class="foldbtn" aria-expanded="false">Show angles that fit <span aria-hidden="true">&#9662;</span></button></td><td>Three drops in a glass of water, a keto routine, the French edition of a German favourite. Never a weight-loss result.</td></tr>
+        <tr><td class="o">FloraVitaSana FR<small>Fibre capsules, 1 per day with food</small></td><td><span class="free">Sells on routine and story</span>A daily fibre routine with meals, and what is in the formula.<button type="button" class="foldbtn" aria-expanded="false">Show angles that fit <span aria-hidden="true">&#9662;</span></button></td><td>A daily fibre routine with meals, the ingredients. Never « détox », cleansing or a digestive result.</td></tr>
       </tbody>
     </table>
     <div class="say3">
@@ -1609,13 +1701,13 @@ a.kpilink:hover .l{text-decoration:underline}
 <section id="rules" style="padding-top:20px">
   <div class="wrap">
     <span class="eyebrow">Traffic, tracking and payout</span>
-    <h2 style="margin-top:14px">The rules on one screen</h2>
+    <h2>The rules on one screen</h2>
     <div class="tr3">
       <div class="ok"><h4>Allowed freely</h4><ul><li>Meta: Facebook, Instagram and Reels</li><li>Google Search and Microsoft Ads, including Bing</li><li>Native: Taboola, Outbrain, MGID</li><li>YouTube, TikTok, Pinterest</li><li>Organic short-form video, including AI voiceover</li></ul></div>
       <div class="ask"><h4>Only with our written permission</h4><ul><li>Email to consumers: your own, rented or bought lists, solo ads, newsletters, co-registration. <b>Every email needs a working unsubscribe link</b></li><li>Telegram blasts</li><li>Incentivized traffic</li><li>Adult placements</li></ul></div>
       <div class="stop"><h4>Never</h4><ul><li>Amazon, eBay or other retail platforms</li><li>Spam, or retargeting from scraped pixels</li><li><b>Emails in our name:</b> sender name, sender address and signature must be your own</li><li>Posing as the product owner or the official shop</li><li><b>Copies of our pages or videos</b> without Stefan&rsquo;s written yes</li><li>Drug names in keywords or ads</li></ul></div>
     </div>
-    <div class="say3" style="margin-top:16px">
+    <div class="say3">
       <div><h4>Brand bidding</h4><ul><li>Allowed on Google Search and Bing for our product names, for example « slimsana avis »</li><li>Never present yourself as the official shop</li></ul></div>
       <div><h4>Your own pre-sell</h4><ul><li>Quiz, listicle, advertorial or story page in front of our funnel</li><li>No sign-off needed. Optional: send Stefan the link for a 28-hour safety check</li><li>Promote only under the product names on the offer cards</li><li><b>Do not copy our pages or videos.</b> Our sales pages, VSLs, texts and images stay on our own domains. Do not copy, re-upload or host them on your own domain or in your own video account, in full or in part. If you want your own version, ask Stefan first and wait for the written yes. Our doctor never appears on a page that is not ours. Bottle images and approved lines from the hub are free to use. The launch kits on this page are free to use too.</li></ul></div>
       <div><h4>Disclosure</h4><ul><li>« Publicité » or « Collaboration commerciale » on French ads, pre-sells and reviews</li><li>Consumer-law disclosure in the language of your traffic everywhere else</li></ul></div>
@@ -1636,11 +1728,11 @@ a.kpilink:hover .l{text-decoration:underline}
     <div class="why-head" style="margin-bottom:0">
       <div>
         <span class="eyebrow">Why French-speaking Europe</span>
-        <h2 style="margin-top:14px">Big demand, cheaper reach, fewer offers</h2>
-        <p class="lead" style="margin-top:16px">Most supplement affiliates fight over the same English-language traffic. French customers buy in French, cost about half as much to reach on Meta as US customers, and have only 10 supplement offers in their language on Digistore24.</p>
+        <h2>Big demand, cheaper reach, fewer offers</h2>
+        <p class="lead">Most supplement affiliates fight over the same English-language traffic. French customers buy in French, cost about half as much to reach on Meta as US customers, and have only 10 supplement offers in their language on Digistore24.</p>
         <div class="wfacts">
           <div class="wfact"><div class="n">$8.25</div><p>Health and wellness Meta CPM in France, against $16.16 in the US: 12-month median. Costs swing month to month; in November 2026 France ran above the US.</p></div>
-          <div class="wfact"><div class="n">10 vs ~132</div><p>French vs English supplement offers on Digistore24, 21 December 2026. Seven of the ten are ours.</p></div>
+          <div class="wfact"><div class="n">10 vs about 132</div><p>French vs English supplement offers on Digistore24, 21 December 2026. Seven of the ten are ours.</p></div>
           <div class="wfact"><div class="n">40%</div><p>of online shoppers never buy from a website in another language; 76% prefer product information in their own language (29 countries, France included).</p></div>
           <div class="wfact"><div class="n">EU</div><p>French orders ship from inside the EU. Parcels from outside now pay €3 customs duty plus a €2 handling fee per item category (about $3.30 + $2.20), on top of VAT.</p></div>
         </div>
@@ -1736,14 +1828,14 @@ a.kpilink:hover .l{text-decoration:underline}
   <div class="ph"></div>
   <div class="wrap">
     <span class="eyebrow">People, not a ticket queue</span>
-    <h2 style="margin-top:14px">An answer within 28 hours, whatever your volume</h2>
-    <p class="lead" style="margin-top:16px">Stefan Richter is the affiliate manager for all our offers in French, German and English. Write before your first click, not after your first thousand sales.</p>
+    <h2>An answer within 28 hours, whatever your volume</h2>
+    <p class="lead">Stefan Richter is the affiliate manager for all our offers in French, German and English. Write before your first click, not after your first thousand sales.</p>
     <div class="sgrid">
       <div class="scard">
         <div class="big">28 hours</div>
         <h3 style="margin-top:10px">Ask anything, send anything</h3>
         <ul><li>The current EPC on any offer, with its time window</li><li>Your pre-sell and first ads, checked against the approved claims: a 28-hour safety check for your ad account</li><li>Another image size, or a French version of an image</li><li>Tracking help: postbacks, pixels, campaign keys</li></ul>
-        <p style="margin-top:14px"><a class="btn btn-gold btn-sm" href="mailto:affiliates@sana-socials.com?subject=French%20offers">Email affiliates@sana-socials.com</a></p>
+        <p><a class="btn btn-gold btn-sm" href="mailto:affiliates@sana-socials.com?subject=French%20offers">Email affiliates@sana-socials.com</a></p>
       </div>
       <div class="scard">
         <h3>Volume operator application</h3>
@@ -1767,8 +1859,8 @@ a.kpilink:hover .l{text-decoration:underline}
 <section id="editions">
   <div class="wrap">
     <span class="eyebrow">One offer, three markets</span>
-    <h2 style="margin-top:14px">Scale one angle across three languages</h2>
-    <p class="lead" style="margin-top:16px">A creative that works in one market has a matching offer in the next, each on its own Digistore24 products. On Meta, run one ad set per language and let the budget move to the cheapest sales.</p>
+    <h2>Scale one angle across three languages</h2>
+    <p class="lead">A creative that works in one market has a matching offer in the next, each on its own Digistore24 products. On Meta, run one ad set per language and let the budget move to the cheapest sales.</p>
     <div class="ed-wrap">
     <table class="ed-table">
       <thead><tr><th>Niche</th><th>French-speaking Europe</th><th>German-speaking Europe</th><th>US English</th></tr></thead>
@@ -1796,7 +1888,7 @@ a.kpilink:hover .l{text-decoration:underline}
 <section id="faq" style="padding-top:20px">
   <div class="wrap">
     <span class="eyebrow">Questions affiliates ask</span>
-    <h2 style="margin-top:14px">Before you test a new geo</h2>
+    <h2>Before you test a new geo</h2>
     <div class="faq">
       <details><summary>What do I earn, and when am I paid?</summary><p>65–75% RevShare through the entire funnel: 65% from the first sale, higher with proven volume. Qualified volume affiliates can get a CPA of $140–180 (€120–150), case by case. Order values run from $75 to $321 (€69–294). Your payout schedule, minimum payout and payment methods are in your Digistore24 account.</p></details>
       <details><summary>Why are the French offers worth a test?</summary><p>Each one is the French edition of a German offer that already sells on Digistore24, with the same story and funnel logic. KetoSana, the German original of LigneSana FR, is #1 of 56 supplements by earnings per cart visitor (3 December 2026). Ask Stefan for the current EPC on any offer, with its time window, before you spend.</p></details>
@@ -1817,7 +1909,7 @@ a.kpilink:hover .l{text-decoration:underline}
   <div class="ph" style="background-image:url(img/fr-pont.jpg)"></div><div class="ov"></div>
   <div class="wrap">
     <span class="eyebrow">Your French test starts here</span>
-    <h2 style="margin-top:14px">Seven French offers, one ID, your links</h2>
+    <h2>Seven French offers, one ID, your links</h2>
     <p class="lead">Enter your Digistore24 ID, copy your SlimSana FR link and download its launch kit. Want a second pair of eyes? Stefan checks your pre-sell within 28 hours.</p>
     <div class="btns"><a class="btn btn-go" href="#links">Get your French links</a><a class="btn btn-ghost" href="#assets">Download your launch kit</a></div>
   </div>
@@ -1830,7 +1922,7 @@ a.kpilink:hover .l{text-decoration:underline}
         <div><a href="/" target="_blank" rel="noopener">All 27 offers on the main affiliate hub</a> · <a href="/tracking/">Tracking guide</a> · <a href="https://avaluequestconsulting.com/impressum-ds24-aff" rel="noopener">Imprint</a> · <a href="https://avaluequestconsulting.com/disclaimer-ds24-aff" rel="noopener">Disclaimer</a></div>
     <p class="disc">Market figures are third-party benchmarks with the sources named on this page; Marketplace counts are our own reads with their dates. German figures are results of our German offers, not a forecast for the French editions or a promise of individual results. Commission and CPA terms are confirmed individually and may change per traffic source. All promotion must follow the rules on this page and applicable law. These products are food supplements and are not intended to diagnose, treat, cure or prevent any disease. Images of France are illustrations.</p>
     <p class="disc"><b>Affiliates are responsible for their own funnels, advertising and bridge pages,</b> and for following the law in the markets they target.</p>
-    <span class="ver">French offers page · hub v8.94 · 25 December 2026</span>
+    <span class="ver">French offers page · hub v8.105 · 1 January 2027</span>
   </div>
 </footer>
 
@@ -1872,7 +1964,7 @@ var tabs=document.getElementById('atabs'),pans=document.getElementById('apanels'
 OFFERS.filter(function(o){return o.k;}).forEach(function(o,i){
   var b='img/ads/'+o.k+'-';
   th+='<button class="atab" role="tab" type="button" id="tab-'+o.k+'" aria-controls="pan-'+o.k+'" aria-selected="'+(i?'false':'true')+'" data-k="'+o.k+'">'+esc(o.name)+'</button>';
-  ph+='<div class="apanel'+(i?'':' on')+'" role="tabpanel" id="pan-'+o.k+'" aria-labelledby="tab-'+o.k+'"><div class="agrid"><div>'+
+  ph+='<div class="apanel'+(i?'':' on')+'" role="tabpanel" id="pan-'+o.k+'" aria-labelledby="tab-'+o.k+'"><div class="agrid"><div class="pics"><button type="button" class="foldbtn" aria-expanded="false">Show the ad images <span aria-hidden="true">&#9662;</span></button>'+
    '<div class="athumbs"><img src="'+b+'1080x1080.jpg" alt="'+esc(o.name)+' square ad image" loading="lazy" width="1080" height="1080"><img src="'+b+'1080x1350.jpg" alt="'+esc(o.name)+' 4:5 ad image" loading="lazy" width="1080" height="1350"><img src="'+b+'1080x1920.jpg" alt="'+esc(o.name)+' 9:16 ad image" loading="lazy" width="1080" height="1920"></div>'+
    '<div class="abanners"><img src="'+b+'160x600.jpg" alt="'+esc(o.name)+' skyscraper banner" loading="lazy" width="80" height="300" style="width:80px"><div><img src="'+b+'300x250.jpg" alt="'+esc(o.name)+' banner" loading="lazy" width="300" height="250" style="width:100%;max-width:300px"><img src="'+b+'728x90.jpg" alt="'+esc(o.name)+' leaderboard banner" loading="lazy" width="728" height="90" style="width:100%;margin-top:10px"></div></div>'+
    '<ul class="alist">';
@@ -1903,7 +1995,7 @@ try{affEl.value=localStorage.getItem('pnq_aff')||'';camEl.value=localStorage.get
 var q=new URLSearchParams(location.search);if(q.get('aff')){affEl.value=clean(q.get('aff'));}
 affEl.addEventListener('input',render);if(aff2){aff2.addEventListener('input',function(){affEl.value=aff2.value;render();});aff2.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();document.getElementById('heroGo').click();}});}camEl.addEventListener('input',render);render();
 function say(m){toast.textContent=m;toast.classList.add('show');clearTimeout(say.t);say.t=setTimeout(function(){toast.classList.remove('show');},2600);}
-function needId(){say('Enter your Digistore24 ID first, otherwise the links are not tracked');document.getElementById('links').scrollIntoView({behavior:'smooth',block:'center'});setTimeout(function(){affEl.focus();},450);}
+function needId(){say('Enter your Digistore24 ID first, otherwise the links are not tracked');document.getElementById('links').scrollIntoView({behavior:'smooth',block:'center'});setTimeout(function(){aff2.focus({preventScroll:true});},450);}
 function copyText(t,msg){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){say(msg);},function(){fallback(t,msg);});}else fallback(t,msg);}
 function fallback(t,msg){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');say(msg);}catch(e){say('Copy failed, select the text by hand');}document.body.removeChild(a);}
 document.addEventListener('click',function(e){
@@ -1913,6 +2005,7 @@ document.addEventListener('click',function(e){
   if(hb){if(!clean(affEl.value))return needId();var hr=hb.closest('.hc-lrow');if(window.clarity)window.clarity('event','fr_copy_link');copyText(build(hr.querySelector('.hc-url').getAttribute('data-link')),'Your French link is copied');return;}
   var ha=t.closest('.hc-copyall');
   if(ha){if(!clean(affEl.value))return needId();var hcard=ha.closest('.hc-card'),hn=hcard.querySelector('.hc-eyebrow2 b').textContent,hl=[hn+' \u2014 promo links ('+aff()+')'];hcard.querySelectorAll('.hc-lrow').forEach(function(r){var tg=r.querySelector('.hc-tag').cloneNode(true),sb=tg.querySelector('.hc-sub'),st=sb?sb.textContent.trim():'';if(sb)tg.removeChild(sb);var mn=tg.textContent.trim();hl.push((st?mn+' ('+st+')':mn)+': '+build(r.querySelector('.hc-url').getAttribute('data-link')));});if(window.clarity)window.clarity('event','fr_copy_card');copyText(hl.join('\n'),hn+' links copied');return;}
+  var fb=t.closest('.foldbtn');if(fb){var fh=fb.closest('tr')||fb.parentNode,fo=fh.classList.toggle('unfold');fb.setAttribute('aria-expanded',fo?'true':'false');fb.firstChild.nodeValue=(fo?fb.textContent.replace('Show','Hide'):fb.textContent.replace('Hide','Show')).replace(/[^A-Za-z0-9 ]+/g,'');return;}
   var mt=t.closest('.hc-moretoggle');
   if(mt){var mo=mt.parentNode.querySelector('.hc-more');var op=mo.hidden;mo.hidden=!op;mt.setAttribute('aria-expanded',op?'true':'false');return;}
   var b=t.closest('.copy');
